@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/local-llm-hardware/": [
+    // [0] hero
+    studioImg(
+      "resources/local-llm-hardware",
+      "local-llm-hardware.webp",
+      "Empty server room with short multi-GPU rack for local LLM hardware inference.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/local-llm-hardware",
+      "local-llm-hardware-hands-health-system-leaders-reviewing.webp",
+      "Hands of health system leaders reviewing model API invoice spreadsheet showing token costs.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/local-llm-hardware",
+      "local-llm-hardware-comparison-unified-memory-desk-30b.webp",
+      "Comparison of unified memory desk for 30B models versus multi-GPU rack for 70B concurrent workloads.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/local-llm-hardware",
+      "local-llm-hardware-six-step-process-compare-capital.webp",
+      "Six-step process to compare capital hardware cost against rented API token invoices over 24-36 months.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/private-ai-for-it-consultants-and-msps/": [
     // [0] hero
     studioImg(

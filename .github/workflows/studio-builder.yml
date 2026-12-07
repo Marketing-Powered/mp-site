@@ -6,12 +6,15 @@ on:
       mode:
         description: Check the queue, prepare a review branch, or report a verified release
         type: choice
-        options: [check, prepare, report]
+        options: [check, prepare, refresh, report]
         default: check
       page_limit:
         description: Maximum pages to prepare (1 to 30)
         type: number
         default: 1
+      refresh_before:
+        description: For refresh mode, only consider existing-page holds present at this UTC timestamp
+        type: string
   schedule:
     - cron: '7,22,37,52 * * * *'
 
@@ -35,7 +38,7 @@ jobs:
           node-version: 22
       - run: node scripts/studio-queue-check.mjs
   prepare:
-    if: inputs.mode == 'prepare' && github.ref == 'refs/heads/main'
+    if: (inputs.mode == 'prepare' || inputs.mode == 'refresh') && github.ref == 'refs/heads/main'
     permissions:
       contents: write
       id-token: write
@@ -57,10 +60,16 @@ jobs:
       - name: Prepare pages
         env:
           STUDIO_PAGE_LIMIT: ${{ inputs.page_limit }}
+          STUDIO_BUILD_MODE: ${{ inputs.mode }}
+          STUDIO_REFRESH_BEFORE: ${{ inputs.refresh_before }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           node scripts/studio-build.mjs prepare
+          if ! git diff --quiet "$GITHUB_SHA" HEAD -- scripts/studio-release.json; then
+            git push origin "HEAD:refs/heads/studio-ship/${GITHUB_RUN_ID}"
+            printf 'Review branch: `studio-ship/%s`\n' "$GITHUB_RUN_ID" >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Validate the prepared site
         if: hashFiles('scripts/studio-release.json') != ''
         shell: bash
@@ -77,8 +86,6 @@ jobs:
           done
           mapfile -t routes < <(node -e 'for (const page of require("./scripts/studio-release.json").pages) console.log(page.route)')
           node scripts/page-ui-check.mjs --base http://127.0.0.1:3000 "${routes[@]}"
-          git push origin "HEAD:refs/heads/studio-ship/${GITHUB_RUN_ID}"
-          printf 'Review branch: `studio-ship/%s`\n' "$GITHUB_RUN_ID" >> "$GITHUB_STEP_SUMMARY"
       - name: Report a failed build check
         if: failure() && hashFiles('scripts/studio-release.json') != ''
         run: node scripts/studio-build.mjs failed

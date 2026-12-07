@@ -86,6 +86,15 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/air-gapped-ai-deployment-checklist/": [
+    // [0] hero
+    studioImg(
+      "resources/air-gapped-ai-deployment-checklist",
+      "air-gapped-ai-deployment.webp",
+      "Flow diagram of the five-step offline MLOps pipeline with mirrored registries, signature verification, vulnerability scanning, SBOM generation, and change control",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/responsible-ai-framework/": [
     // [0] hero
     studioImg(

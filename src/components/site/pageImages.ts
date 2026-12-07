@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/on-premise-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai",
+      "on-premise-ai.webp",
+      "Server rack in a healthcare network room showing owned hardware for on-premise AI processing.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai",
+      "on-premise-ai-network-room-server-hardware-inside.webp",
+      "Network room server hardware inside a behavioral health facility illustrating on-premise AI model placement.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai",
+      "on-premise-ai-two-column-comparison-showing-data.webp",
+      "Two-column comparison showing data control differences between cloud API and local processing for regulated healthcare work.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai",
+      "on-premise-ai-desk-phone-intake-folder-representing.webp",
+      "Desk phone and intake folder representing sensitive call review and reporting work suited to local on-premise AI compute.",
+      "1600 / 1067",
+    ),
+  ],
   "/who-we-help/behavioral-health/private-ai/": [
     // [0] hero
     studioImg(

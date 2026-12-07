@@ -86,6 +86,266 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/ai-model-risk-management-healthcare/": [
+    // [0] hero
+    studioImg(
+      "resources/ai-model-risk-management-healthcare",
+      "ai-governance-platforms-for-healthcare-model.webp",
+      "Healthcare leaders reviewing AI model governance and risk controls.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ai-model-risk-management-healthcare",
+      "ai-governance-platforms-for-healthcare-model-six-step-ai-model-risk-implementation.webp",
+      "Six-step AI model risk implementation pipeline with roles and artifacts.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ai-model-risk-management-healthcare",
+      "ai-governance-platforms-for-healthcare-model-audit-ready-model-card-change-log.webp",
+      "Audit-ready model card and change log showing approvals and versions.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/healthcare-data-sovereignty/": [
+    // [0] hero
+    studioImg(
+      "resources/healthcare-data-sovereignty",
+      "healthcare-data-sovereignty.webp",
+      "Healthcare IT team reviewing secure on-prem systems and data flow map.",
+      "16 / 9",
+    ),
+  ],
+  "/tools/ai-server-tco-calculator/": [
+    // [0] hero
+    studioImg(
+      "tools/ai-server-tco-calculator",
+      "ai-server-cost-calculator.webp",
+      "Health-system office with host quote and model invoice documents on table",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "tools/ai-server-tco-calculator",
+      "ai-server-cost-calculator-infographic-comparing-cloud-api-owned.webp",
+      "Infographic comparing cloud API and owned host TCO components across a multi-year timeline",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "tools/ai-server-tco-calculator",
+      "ai-server-cost-calculator-empty-hospital-corridor-ajar-meeting.webp",
+      "Empty hospital corridor with ajar meeting room door for data boundary discussion",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "tools/ai-server-tco-calculator",
+      "ai-server-cost-calculator-diagram-comparing-what-happens-cloud-api.webp",
+      "Diagram comparing what happens to cloud API versus owned host costs when key factors double",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/sovereign-ai-server/": [
+    // [0] hero
+    studioImg(
+      "resources/sovereign-ai-server",
+      "best-sovereign-ai-server.webp",
+      "Secured server rack in a regulated organization server room showing owned infrastructure hardware.",
+      "16 / 9",
+    ),
+  ],
+  "/resources/private-ai-chatbot/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-chatbot",
+      "private-ai-chatbot.webp",
+      "Server rack in a controlled on-premise data center room with indicator lights.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/private-ai-chatbot",
+      "private-ai-chatbot-empty-admissions-phone-station-hospital.webp",
+      "Empty admissions phone station in a hospital corridor at dusk.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/private-ai-chatbot",
+      "private-ai-chatbot-clinician-standing-hospital-corridor.webp",
+      "Clinician standing in hospital corridor reviewing a printed policy binder.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/private-ai-chatbot",
+      "private-ai-chatbot-two-column-infographic-comparing-owned.webp",
+      "Two-column infographic comparing owned compute costs against subscription costs using only verified budget factors.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/on-premise-ai-server/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-server",
+      "best-on-premise-ai-server.webp",
+      "IT director and systems architect reviewing hardware metrics on displays in a secure server room.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-server",
+      "best-on-premise-ai-server-director-systems-architect-standing.webp",
+      "IT director and systems architect standing between racks viewing firewall and application screens in a data center.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-server",
+      "best-on-premise-ai-server-comparison-diagram-three-premise-server.webp",
+      "Comparison diagram of three on-premise server tiers: locked office node, shared rack, and central node for multiple sites with key characteristics.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai-server",
+      "best-on-premise-ai-server-four-step-flowchart-showing-deployment.webp",
+      "Four-step flowchart showing deployment process: classify data path, place the host, harden the build, segment the network.",
+      "1600 / 1067",
+    ),
+  ],
+  "/who-we-help/mental-health/private-ai/": [
+    // [0] hero
+    studioImg(
+      "who-we-help/mental-health/private-ai",
+      "ai-for-mental-health-practices.webp",
+      "Exterior of a multi-site outpatient clinic building at late afternoon with empty parking lot.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "who-we-help/mental-health/private-ai",
+      "ai-for-mental-health-practices-intake-coordinator-hands-placing-printed.webp",
+      "Intake coordinator hands placing a printed web form into a folder at clinic front desk.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "who-we-help/mental-health/private-ai",
+      "ai-for-mental-health-practices-two-column-comparison-restricted-health.webp",
+      "Two-column comparison of restricted health category measurement versus approved first-party alternatives.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "who-we-help/mental-health/private-ai",
+      "ai-for-mental-health-practices-six-step-process-diagram-joint-marketing.webp",
+      "Six-step process diagram for joint IT and marketing review of inquiry text and measurement.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/on-premise-ai-for-healthcare/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-for-healthcare",
+      "on-premise-ai-for-healthcare.webp",
+      "Hospital server room with racks and cooling units at dawn",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-for-healthcare",
+      "on-premise-ai-for-healthcare-desk-phone-intake-folders-healthcare.webp",
+      "Desk phone and intake folders on a healthcare facility counter",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-for-healthcare",
+      "on-premise-ai-for-healthcare-two-column-comparison-public-cloud-api.webp",
+      "Two-column comparison of public cloud API versus local on-premise model for healthcare data handling",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai-for-healthcare",
+      "on-premise-ai-for-healthcare-timeline-diagram-seven-steps-scope.webp",
+      "Timeline diagram of seven steps to scope a private AI deployment",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/on-premise-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai",
+      "on-premise-ai.webp",
+      "Server rack in a healthcare network room showing owned hardware for on-premise AI processing.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai",
+      "on-premise-ai-network-room-server-hardware-inside.webp",
+      "Network room server hardware inside a behavioral health facility illustrating on-premise AI model placement.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai",
+      "on-premise-ai-two-column-comparison-showing-data.webp",
+      "Two-column comparison showing data control differences between cloud API and local processing for regulated healthcare work.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai",
+      "on-premise-ai-desk-phone-intake-folder-representing.webp",
+      "Desk phone and intake folder representing sensitive call review and reporting work suited to local on-premise AI compute.",
+      "1600 / 1067",
+    ),
+  ],
+  "/who-we-help/behavioral-health/private-ai/": [
+    // [0] hero
+    studioImg(
+      "who-we-help/behavioral-health/private-ai",
+      "ai-for-behavioral-health.webp",
+      "Private AI architecture with data boundary, redaction, RAG, and staff-only copilots.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/private-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai",
+      "private-ai.webp",
+      "Operations room at a multi-location health system showing two monitors for public versus local AI data paths.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/private-ai",
+      "private-ai-desk-phone-intake-folders-representing.webp",
+      "Desk phone and intake folders representing regulated data handling in a private AI environment.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/private-ai",
+      "private-ai-comparison-diagram-public-api-token.webp",
+      "Comparison diagram of public API token costs versus owned inference fixed assets.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/private-ai",
+      "private-ai-four-step-flow-diagram-audit-use-cases.webp",
+      "Four-step flow diagram from audit of use cases to working private AI deployment.",
+      "1600 / 1067",
+    ),
+  ],
   "/who-we-help/hospitals-and-health-systems/private-ai/": [
     // [0] hero
     studioImg(

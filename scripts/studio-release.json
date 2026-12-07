@@ -1,12 +1,117 @@
 {
-  "release": "9f93dc03-1144-488b-9665-9db8641cf14f",
-  "batch": "github-47784206229-1",
+  "release": "39ecd05b-b68b-4857-9deb-d60df338f9f1",
+  "batch": "github-47854350300-1",
   "pages": [
     {
-      "id": "f64546fb-539b-476c-9b28-cf5cdd4c85df",
-      "route": "/who-we-help/hospitals-and-health-systems/private-ai/",
-      "warnings": [],
-      "hub": "no hub found for /who-we-help/hospitals-and-health-systems: add it to HUB_CHILDREN by hand, or create the hub page",
+      "id": "9a94bf4a-15c7-4a29-a221-91a2295aedf5",
+      "route": "/resources/private-ai/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "d42be379-3ac6-4a96-9ee5-16b7a8357cc8",
+      "route": "/who-we-help/behavioral-health/private-ai/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to who-we-help/behavioral-health.md",
+      "work": "page"
+    },
+    {
+      "id": "29f4e6f6-e322-4629-8534-000c9f04b04e",
+      "route": "/resources/data-sovereignty-vs-data-residency/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well.",
+        "16 intro line(s) after the lead moved to the top of the first section \"Why the distinction matters for regulated AI and analytics\" (the hero shows one paragraph). Check the section still opens well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "11f00417-50f8-4b7c-bfd1-01a5ce8a3f48",
+      "route": "/resources/on-premise-ai/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well.",
+        "6 intro line(s) after the lead moved to the top of the first section \"How local inference runs\" (the hero shows one paragraph). Check the section still opens well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "d4ebc29d-380d-4005-8ce7-80659100934d",
+      "route": "/resources/on-premise-ai-for-healthcare/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "c46c070b-f34f-474e-adbc-7b2d2af12980",
+      "route": "/who-we-help/mental-health/private-ai/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to who-we-help/mental-health.md",
+      "work": "page"
+    },
+    {
+      "id": "6a16fb48-24dd-403c-9fcc-4b2938f78347",
+      "route": "/resources/on-premise-ai-server/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "f8b6f882-8068-414c-8192-6b2a8cb39b05",
+      "route": "/resources/private-ai-chatbot/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "33572e17-7c94-42c2-aab7-1d5c3889106e",
+      "route": "/resources/sovereign-ai-server/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well.",
+        "64 intro line(s) after the lead moved to the top of the first section \"Questions operators ask before buying\" (the hero shows one paragraph). Check the section still opens well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "4a8713da-401b-4c5b-a778-23db33bb8c9d",
+      "route": "/tools/ai-server-tco-calculator/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "no hub found for /tools: add it to HUB_CHILDREN by hand, or create the hub page",
+      "work": "page"
+    },
+    {
+      "id": "6cf732b6-bde5-453b-b1cd-cdb23d9bbc37",
+      "route": "/resources/healthcare-data-sovereignty/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well.",
+        "62 intro line(s) after the lead moved to the top of the first section \"How we build for sovereignty in healthcare\" (the hero shows one paragraph). Check the section still opens well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "cc6d29d9-8c83-466d-ae11-eacf9a9db5f3",
+      "route": "/resources/ai-model-risk-management-healthcare/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
       "work": "page"
     }
   ]

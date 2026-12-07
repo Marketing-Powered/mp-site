@@ -475,6 +475,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/who-we-help/behavioral-health/dual-diagnosis", file: "who-we-help/behavioral-health/dual-diagnosis.md" },
     { href: "/who-we-help/behavioral-health/detox-centers", file: "who-we-help/behavioral-health/detox-centers.md" },
     { href: "/who-we-help/behavioral-health/iop-php", file: "who-we-help/behavioral-health/iop-php.md" },
+    { href: "/who-we-help/behavioral-health/private-ai", file: "who-we-help/behavioral-health/private-ai.md" },
   ],
   "who-we-help/mental-health.md": [
     { href: "/who-we-help/mental-health/outpatient-clinics", file: "who-we-help/mental-health/outpatient-clinics.md" },
@@ -482,6 +483,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/who-we-help/mental-health/tele-mental-health", file: "who-we-help/mental-health/tele-mental-health.md" },
     { href: "/who-we-help/mental-health/psychiatric-practices", file: "who-we-help/mental-health/psychiatric-practices.md" },
     { href: "/who-we-help/mental-health/adolescent-mental-health", file: "who-we-help/mental-health/adolescent-mental-health.md" },
+    { href: "/who-we-help/mental-health/private-ai", file: "who-we-help/mental-health/private-ai.md" },
   ],
   "get-started/index.md": [
     { href: "/get-started/request-an-audit", file: "get-started/request-an-audit.md" },
@@ -710,6 +712,15 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/peptide-marketing-in-house-vs-agency", file: "resources/peptide-marketing-in-house-vs-agency.md" },
     { href: "/resources/market-intelligence-brief-template", file: "resources/market-intelligence-brief-template.md" },
     { href: "/resources/peptide-email-marketing", file: "resources/peptide-email-marketing.md" },
+    { href: "/resources/private-ai", file: "resources/private-ai.md" },
+    { href: "/resources/data-sovereignty-vs-data-residency", file: "resources/data-sovereignty-vs-data-residency.md" },
+    { href: "/resources/on-premise-ai", file: "resources/on-premise-ai.md" },
+    { href: "/resources/on-premise-ai-for-healthcare", file: "resources/on-premise-ai-for-healthcare.md" },
+    { href: "/resources/on-premise-ai-server", file: "resources/on-premise-ai-server.md" },
+    { href: "/resources/private-ai-chatbot", file: "resources/private-ai-chatbot.md" },
+    { href: "/resources/sovereign-ai-server", file: "resources/sovereign-ai-server.md" },
+    { href: "/resources/healthcare-data-sovereignty", file: "resources/healthcare-data-sovereignty.md" },
+    { href: "/resources/ai-model-risk-management-healthcare", file: "resources/ai-model-risk-management-healthcare.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

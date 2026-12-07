@@ -5,6 +5,11 @@ import { cyclicNeighbors } from "./related";
    "More Free Tools" row on each tool page. */
 export const TOOLS: { href: string; title: string; description: string }[] = [
   {
+    href: "/tools/ai-server-tco-calculator",
+    title: "AI Server Cost Calculator",
+    description: "Compare cloud inference and owned hardware costs over the same time period.",
+  },
+  {
     href: "/tools/cpa-benchmark-calculator",
     title: "CPA Benchmark Calculator",
     description:

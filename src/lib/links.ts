@@ -488,6 +488,18 @@ const VALID = new Set<string>([
   "/services/unstructured-data-processing",
   "/who-we-help/collagen-peptide-supplement-brands",
   "/who-we-help/hospitals-and-health-systems/private-ai",
+  "/resources/private-ai",
+  "/who-we-help/behavioral-health/private-ai",
+  "/resources/data-sovereignty-vs-data-residency",
+  "/resources/on-premise-ai",
+  "/resources/on-premise-ai-for-healthcare",
+  "/who-we-help/mental-health/private-ai",
+  "/resources/on-premise-ai-server",
+  "/resources/private-ai-chatbot",
+  "/resources/sovereign-ai-server",
+  "/tools/ai-server-tco-calculator",
+  "/resources/healthcare-data-sovereignty",
+  "/resources/ai-model-risk-management-healthcare",
 ]);
 
 const REMAP: Record<string, string> = {

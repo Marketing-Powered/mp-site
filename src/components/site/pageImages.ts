@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/on-premise-ai-server/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-server",
+      "best-on-premise-ai-server.webp",
+      "IT director and systems architect reviewing hardware metrics on displays in a secure server room.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-server",
+      "best-on-premise-ai-server-director-systems-architect-standing.webp",
+      "IT director and systems architect standing between racks viewing firewall and application screens in a data center.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-server",
+      "best-on-premise-ai-server-comparison-diagram-three-premise-server.webp",
+      "Comparison diagram of three on-premise server tiers: locked office node, shared rack, and central node for multiple sites with key characteristics.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai-server",
+      "best-on-premise-ai-server-four-step-flowchart-showing-deployment.webp",
+      "Four-step flowchart showing deployment process: classify data path, place the host, harden the build, segment the network.",
+      "1600 / 1067",
+    ),
+  ],
   "/who-we-help/mental-health/private-ai/": [
     // [0] hero
     studioImg(

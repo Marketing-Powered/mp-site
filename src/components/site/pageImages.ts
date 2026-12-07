@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/results/case-studies/": [
+    // [0] hero
+    studioImg(
+      "results/case-studies",
+      "case-studies.webp",
+      "Wide exterior photo of a modern healthcare center entrance in soft morning daylight with empty space on the left.",
+      "7 / 4",
+    ),
+    // [1] section image
+    studioImg(
+      "results/case-studies",
+      "case-studies-two-column-infographic-comparing-raw.webp",
+      "Two-column infographic comparing raw lead totals against four evaluation criteria: starting point, measurement period, work performed, and business context.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "results/case-studies",
+      "case-studies-close-up-photograph-hands-holding-blue.webp",
+      "Close-up photograph of hands holding a blue paper audit folder on a dark slate surface.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "results/case-studies",
+      "case-studies-medium-shot-outpatient-health-clinic.webp",
+      "Medium shot of an outpatient health clinic campus walkway lit by pathway bollards at dusk.",
+      "3 / 2",
+    ),
+  ],
   "/resources/open-weight-vs-closed-models/": [
     // [0] hero
     studioImg(

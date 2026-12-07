@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/private-ai-for-it-consultants-and-msps/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-for-it-consultants-and-msps",
+      "private-ai-solution-an-it-consultant-can-deploy.webp",
+      "Server rack with owned compute hardware in a hospital data center corridor.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/private-ai-for-it-consultants-and-msps",
+      "private-ai-solution-an-it-consultant-can-deploy-two-printed-network-diagrams-showing.webp",
+      "Two printed network diagrams showing data boundaries on a hospital conference table.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/private-ai-for-it-consultants-and-msps",
+      "private-ai-solution-an-it-consultant-can-deploy-comparison-table-showing-public-model.webp",
+      "Comparison table showing public model API versus client-controlled private node on key HIPAA questions.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/private-ai-for-it-consultants-and-msps",
+      "private-ai-solution-an-it-consultant-can-deploy-technician-applying-label-server.webp",
+      "IT technician applying a label to server hardware in a hospital equipment room.",
+      "1600 / 1067",
+    ),
+  ],
   "/services/healthcare-conversion-rate-optimization/": [
     // [0] hero
     studioImg(

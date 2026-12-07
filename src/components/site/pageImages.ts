@@ -86,6 +86,15 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/healthcare-ai-agents-hipaa/": [
+    // [0] hero
+    studioImg(
+      "resources/healthcare-ai-agents-hipaa",
+      "healthcare-specific-autonomous-ai-agents-hipaa.webp",
+      "Empty admissions desk at a behavioral health location with ringing phone and intake forms.",
+      "16 / 9",
+    ),
+  ],
   "/resources/private-ai-server/": [
     // [0] hero
     studioImg(

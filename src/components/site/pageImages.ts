@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/private-ai-voice-agent/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-voice-agent",
+      "private-ai-voice-agent.webp",
+      "Reception desk phone and PBX equipment showing the boundary for private voice processing in a healthcare setting.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/private-ai-voice-agent",
+      "private-ai-voice-agent-table-comparing-where-compute-runs-data.webp",
+      "Table comparing where compute runs, data access, IT control, costs, and failure modes between cloud voice wrapper and private voice agent.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/private-ai-voice-agent",
+      "private-ai-voice-agent-empty-hospital-corridor-admissions-phone.webp",
+      "Empty hospital corridor and admissions phone station illustrating telephony to CRM handoff path.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/private-ai-voice-agent",
+      "private-ai-voice-agent-cross-section-diagram-data-control.webp",
+      "Cross-section diagram of data control boundaries showing private compute for intake call audio, transcripts and records.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/ai-vendor-baa-checklist/": [
     // [0] hero
     studioImg(

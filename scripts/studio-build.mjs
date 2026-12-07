@@ -19,14 +19,25 @@ async function prepare() {
   if (!Number.isInteger(limit) || limit < 1 || limit > 30) throw new Error('Choose between 1 and 30 pages.');
   if (git('status', '--porcelain')) throw new Error('Preparing a batch requires a fresh checkout.');
   const queue = await api('/api/ship/queue');
-  if (!queue.ready || queue.building.length) {
+  const refresh = process.env.STUDIO_BUILD_MODE === 'refresh';
+  if (queue.building.length || (!refresh && !queue.ready)) {
     console.log(`No new build prepared. Ready: ${queue.ready}. Current claims: ${queue.building.length}.`);
     return;
   }
-  const byId = new Map(queue.items.map((item) => [item.id, item]));
-  const selected = queue.batch.slice(0, limit);
+  let items = queue.items;
+  let selected = queue.batch.slice(0, limit);
+  if (refresh) {
+    const cutoff = Date.parse(process.env.STUDIO_REFRESH_BEFORE);
+    if (!Number.isFinite(cutoff) || cutoff > Date.now()) throw new Error('Enter the UTC approval timestamp for these existing-page holds.');
+    items = queue.held.filter((item) => item.held.startsWith('A live page already exists at ') && Date.parse(item.arrived_at) <= cutoff);
+    if (items.length !== limit) throw new Error(`Expected exactly ${limit} approved refreshes, found ${items.length} existing-page holds at that cutoff.`);
+    selected = items.map((item) => item.id);
+  }
+  const byId = new Map(items.map((item) => [item.id, item]));
   if (!selected.length || selected.some((id) => !idPattern.test(id) || !byId.has(id))) throw new Error('The ready queue did not return a usable batch.');
-  const { claimed } = await api('/api/ship/claim', 'POST', { ids: selected, batch });
+  const { claimed } = refresh
+    ? await api('/api/ship/claim-refresh', 'POST', { pages: items.map(({ id, path }) => ({ id, path })), batch })
+    : await api('/api/ship/claim', 'POST', { ids: selected, batch });
   const paths = new Set();
   const pages = [];
   for (const id of claimed) {

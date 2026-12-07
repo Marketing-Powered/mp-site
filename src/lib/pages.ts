@@ -712,6 +712,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/market-intelligence-brief-template", file: "resources/market-intelligence-brief-template.md" },
     { href: "/resources/peptide-email-marketing", file: "resources/peptide-email-marketing.md" },
     { href: "/resources/private-ai", file: "resources/private-ai.md" },
+    { href: "/resources/data-sovereignty-vs-data-residency", file: "resources/data-sovereignty-vs-data-residency.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

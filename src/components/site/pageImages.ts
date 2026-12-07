@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/ai-vendor-baa-checklist/": [
+    // [0] hero
+    studioImg(
+      "resources/ai-vendor-baa-checklist",
+      "hipaa-compliant-ai-baa.webp",
+      "Hospital IT, compliance and operations leaders reviewing a printed data flow diagram in a meeting room.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ai-vendor-baa-checklist",
+      "hipaa-compliant-ai-baa-decision-flow-diagram-showing-when-baa.webp",
+      "Decision flow diagram showing when a BAA is likely required based on PHI handling.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ai-vendor-baa-checklist",
+      "hipaa-compliant-ai-baa-hand-pointing-highlighted-clause-printed.webp",
+      "Hand pointing to highlighted clause on a printed contract regarding training rights.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/ai-vendor-baa-checklist",
+      "hipaa-compliant-ai-baa-hospital-security-staff-reviewing-server.webp",
+      "Hospital security and IT staff reviewing server rack and access logs in a data center.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/sovereign-ai/": [
     // [0] hero
     studioImg(

@@ -735,6 +735,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/best-on-premise-agentic-ai-platform", file: "resources/best-on-premise-agentic-ai-platform.md" },
     { href: "/resources/ai-server-sizing-guide", file: "resources/ai-server-sizing-guide.md" },
     { href: "/resources/sovereign-ai", file: "resources/sovereign-ai.md" },
+    { href: "/resources/ai-vendor-baa-checklist", file: "resources/ai-vendor-baa-checklist.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

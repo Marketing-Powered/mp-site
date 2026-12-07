@@ -9,7 +9,7 @@ SEO METADATA
 Title tag: AI Discovery Optimization: What Replaces Traditional SEO
 Meta description: AI answers reward verified entities over keyword volume. Learn how healthcare and regulated teams rebuild SEO for AI discovery and attribution.
 H1: AI discovery optimization: what replaces traditional SEO
-Hero image alt: A footpath on open heathland splitting into two separate branches at dawn.
+Hero image alt: Three colleagues review source documents around a table.
 
 
 PAGE COPY

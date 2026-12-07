@@ -89,10 +89,10 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
   "/resources/guides/ai-discovery-optimization-what-replaces-traditional-seo/": [
     // [0] hero
     studioImg(
-      "resources/guides/ai-discovery-optimization-what-replaces-traditional-seo",
-      "ai-discovery-optimization-what-replaces.webp",
-      "A footpath on open heathland splitting into two separate branches at dawn.",
-      "7 / 4",
+      "resources/open-weight-vs-closed-models",
+      "open-weight-vs-closed-models.webp",
+      "Three colleagues review source documents around a table.",
+      "1600 / 1067",
     ),
   ],
   "/resources/on-premise-ai-for-financial-services/": [
@@ -121,9 +121,9 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
   "/resources/air-gapped-ai-deployment-checklist/": [
     // [0] hero
     studioImg(
-      "resources/air-gapped-ai-deployment-checklist",
-      "air-gapped-ai-deployment.webp",
-      "Flow diagram of the five-step offline MLOps pipeline with mirrored registries, signature verification, vulnerability scanning, SBOM generation, and change control",
+      "resources/air-gapped-ai",
+      "air-gapped-ai-removable-media-being-scanned-staging.webp",
+      "A removable drive connects to a separate workstation for inspection.",
       "1600 / 1067",
     ),
   ],
@@ -259,16 +259,9 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
   "/resources/sovereign-ai/": [
     // [0] hero
     studioImg(
-      "resources/sovereign-ai",
-      "sovereign-ai.webp",
-      "Hands applying color-coded classification labels to folders in a healthcare office.",
-      "1600 / 1067",
-    ),
-    // [1] section image
-    studioImg(
-      "resources/sovereign-ai",
-      "sovereign-ai-comparison-chart-four-deployment-models.webp",
-      "Comparison chart of four deployment models showing control, cost, utilization and exit options for owned AI.",
+      "resources/data-sovereignty-solutions",
+      "data-sovereignty-solutions-for-business-conference-room-table-quarterly-review.webp",
+      "Readiness and governance papers sit on a conference room table.",
       "1600 / 1067",
     ),
   ],
@@ -455,10 +448,10 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
   "/resources/local-llm-hardware/": [
     // [0] hero
     studioImg(
-      "resources/local-llm-hardware",
-      "local-llm-hardware.webp",
-      "Empty server room with short multi-GPU rack for local LLM hardware inference.",
-      "16 / 9",
+      "resources/ai-server-sizing-guide",
+      "ai-server-hardware-image-03-photo-calculate-vram-concurrent.webp",
+      "Engineers review accelerator hardware and capacity at a server rack.",
+      "1600 / 1067",
     ),
     // [1] section image
     studioImg(
@@ -637,24 +630,10 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
   "/resources/private-ai-server/": [
     // [0] hero
     studioImg(
-      "resources/private-ai-server",
-      "private-ai-server.webp",
-      "IT team reviewing a private AI server runbook in a secure server room.",
+      "resources/on-premise-ai-server",
+      "best-on-premise-ai-server.webp",
+      "IT staff inspect a server rack in a controlled data center.",
       "16 / 9",
-    ),
-    // [1] section image
-    studioImg(
-      "resources/private-ai-server",
-      "private-ai-server-infrastructure-engineer-measuring-server.webp",
-      "Infrastructure engineer measuring server rack space during private AI server sizing.",
-      "1600 / 1067",
-    ),
-    // [2] section image
-    studioImg(
-      "resources/private-ai-server",
-      "private-ai-server-diagram-private-ai-server-stack-data-rag.webp",
-      "Diagram of a private AI server stack with data, RAG, model inference, and admin boundary.",
-      "1600 / 1067",
     ),
   ],
   "/resources/ai-model-risk-management-healthcare/": [

@@ -10,7 +10,7 @@ SEO METADATA
 Title tag: Local LLM Hardware: GPUs, Memory, and Storage
 Meta description: Size GPUs, memory, and NVMe storage for private local LLM hardware. A practical guide for regulated operators comparing owned compute with rented APIs.
 H1: Local LLM hardware: sizing GPUs, memory, and storage
-Hero image alt: Empty server room with short multi-GPU rack for local LLM hardware inference.
+Hero image alt: Engineers review accelerator hardware and capacity at a server rack.
 
 
 PAGE COPY

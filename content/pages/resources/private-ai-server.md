@@ -10,7 +10,7 @@ SEO METADATA
 Title tag: Private AI Server: What It Is, Costs, and Who Needs One
 Meta description: Learn what a private AI server is, which cost drivers matter, how to size workloads, and when regulated teams should build, buy, or rent.
 H1: Private AI Server: What It Is, What It Costs, and Who Needs One
-Hero image alt: IT team reviewing a private AI server runbook in a secure server room.
+Hero image alt: IT staff inspect a server rack in a controlled data center.
 
 
 PAGE COPY

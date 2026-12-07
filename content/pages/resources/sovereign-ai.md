@@ -10,7 +10,7 @@ SEO METADATA
 Title tag: Sovereign AI: Guide for Healthcare and Mid-Market Teams
 Meta description: Learn what sovereign AI means for healthcare and mid-market leaders, how to structure private infrastructure, and how to roll out governed AI safely.
 H1: Sovereign AI: what it means for healthcare and mid-market organizations
-Hero image alt: Hands applying color-coded classification labels to folders in a healthcare office.
+Hero image alt: Readiness and governance papers sit on a conference room table.
 
 
 PAGE COPY

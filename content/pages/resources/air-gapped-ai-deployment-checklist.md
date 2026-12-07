@@ -10,7 +10,7 @@ SEO METADATA
 Title tag: Air-Gapped AI Deployment Checklist for Regulated Teams
 Meta description: Use this operator checklist to scope boundaries, offline MLOps, access controls, and acceptance tests for an air-gapped AI deployment.
 H1: Air-Gapped AI Deployment Checklist
-Hero image alt: Flow diagram of the five-step offline MLOps pipeline with mirrored registries, signature verification, vulnerability scanning, SBOM generation, and change control
+Hero image alt: A removable drive connects to a separate workstation for inspection.
 
 
 PAGE COPY

@@ -86,6 +86,15 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/guides/ai-discovery-optimization-what-replaces-traditional-seo/": [
+    // [0] hero
+    studioImg(
+      "resources/guides/ai-discovery-optimization-what-replaces-traditional-seo",
+      "ai-discovery-optimization-what-replaces.webp",
+      "A footpath on open heathland splitting into two separate branches at dawn.",
+      "7 / 4",
+    ),
+  ],
   "/resources/on-premise-ai-for-financial-services/": [
     // [0] hero
     studioImg(

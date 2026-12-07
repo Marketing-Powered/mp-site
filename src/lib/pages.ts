@@ -731,6 +731,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/llm-security", file: "resources/llm-security.md" },
     { href: "/resources/data-sovereignty-solutions", file: "resources/data-sovereignty-solutions.md" },
     { href: "/resources/air-gapped-ai", file: "resources/air-gapped-ai.md" },
+    { href: "/resources/hipaa-compliant-ai-scribes-behavioral-health", file: "resources/hipaa-compliant-ai-scribes-behavioral-health.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

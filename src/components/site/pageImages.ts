@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/hipaa-compliant-ai-scribes-behavioral-health/": [
+    // [0] hero
+    studioImg(
+      "resources/hipaa-compliant-ai-scribes-behavioral-health",
+      "hipaa-compliant-ai-medical-scribe.webp",
+      "Clinician reviewing a printed session note in an empty behavioral health office.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-scribes-behavioral-health",
+      "hipaa-compliant-ai-medical-scribe-desk-phone-intake-folders-behavioral.webp",
+      "Desk phone and intake folders in a behavioral health clinic waiting area.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-scribes-behavioral-health",
+      "hipaa-compliant-ai-medical-scribe-six-checks-before-any-pilot-comparison.webp",
+      "Six checks before any pilot comparison table showing vendor answer versus your control for audio path, security rule, retention, subprocessors, training clause and EHR sign-off.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-scribes-behavioral-health",
+      "hipaa-compliant-ai-medical-scribe-empty-chairs-worksheet-ready-review.webp",
+      "Empty chairs and worksheet ready for a review meeting in a conference room.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/air-gapped-ai/": [
     // [0] hero
     studioImg(

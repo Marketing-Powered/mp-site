@@ -728,6 +728,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/hipaa-compliant-ai-phone-agent", file: "resources/hipaa-compliant-ai-phone-agent.md" },
     { href: "/resources/private-ai-for-it-consultants-and-msps", file: "resources/private-ai-for-it-consultants-and-msps.md" },
     { href: "/resources/local-llm-hardware", file: "resources/local-llm-hardware.md" },
+    { href: "/resources/llm-security", file: "resources/llm-security.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/llm-security/": [
+    // [0] hero
+    studioImg(
+      "resources/llm-security",
+      "llm-security.webp",
+      "Security and operations leaders review an AI architecture diagram in a hospital operations room.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/llm-security",
+      "llm-security-diagram-llm-security-surfaces-data.webp",
+      "Diagram of LLM security surfaces with data and network boundaries.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/llm-security",
+      "llm-security-flow-llm-output-through-dlp-redaction.webp",
+      "Flow of LLM output through DLP, redaction, and policy checks.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/llm-security",
+      "llm-security-comparison-public-private-vpc-owned-prem.webp",
+      "Comparison of public, private VPC, and owned on-prem LLM deployments.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/local-llm-hardware/": [
     // [0] hero
     studioImg(

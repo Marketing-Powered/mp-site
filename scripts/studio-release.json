@@ -1,29 +1,213 @@
 {
-  "release": "bb0996fb-5322-4de4-8ea8-a7c41b414fd6",
-  "batch": "github-47857338937-1",
+  "release": "458ecf49-9d9f-40cd-a2c2-e7a96e784299",
+  "batch": "github-47858821653-1",
   "pages": [
     {
-      "id": "be69966f-0f83-4522-ad71-456fe1a5460e",
-      "route": "/services/peptide-marketing-claims-review/",
+      "id": "1daff838-c6ea-4821-8485-2b1c6996488e",
+      "route": "/resources/private-ai-server/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well.",
+        "36 intro line(s) after the lead moved to the top of the first section \"How to size a private AI server\" (the hero shows one paragraph). Check the section still opens well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "d95d693d-51bf-4224-b0c6-6da50d9446bd",
+      "route": "/resources/healthcare-ai-agents-hipaa/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "fd5b04fb-667b-44d3-967f-8fc6a10534db",
+      "route": "/resources/hipaa-compliant-ai-chatbot/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "1acc7416-8d27-41b0-88e8-cd68e1f9afad",
+      "route": "/resources/on-premise-ai-agents/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well.",
+        "8 intro line(s) after the lead moved to the top of the first section \"Why cloud AI APIs create exposure\" (the hero shows one paragraph). Check the section still opens well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "b568aafd-5a35-4bf0-a3f1-153353477f02",
+      "route": "/resources/hipaa-compliant-ai-phone-agent/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well.",
+        "11 intro line(s) after the lead moved to the top of the first section \"Where commercial voice bots lose PHI\" (the hero shows one paragraph). Check the section still opens well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "3579df0d-975f-49b3-af99-308152d4060c",
+      "route": "/services/healthcare-conversion-rate-optimization/",
+      "warnings": [],
+      "hub": "already listed",
+      "work": "page"
+    },
+    {
+      "id": "f295c1a0-6fa1-49aa-ae44-4a71bd411135",
+      "route": "/resources/private-ai-for-it-consultants-and-msps/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "d58271c2-661d-4372-bb76-9844c96208c5",
+      "route": "/resources/local-llm-hardware/",
+      "warnings": [],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "a1807dbf-4ba3-4feb-9548-1b1864ed8f87",
+      "route": "/resources/llm-security/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "f36bfb61-6cab-49c0-9082-c6e7528783bd",
+      "route": "/resources/data-sovereignty-solutions/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "3b73cb52-d26d-43b2-a552-ecdd250bb3d9",
+      "route": "/resources/air-gapped-ai/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well.",
+        "11 intro line(s) after the lead moved to the top of the first section \"How an offline AI stack works end to end\" (the hero shows one paragraph). Check the section still opens well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "1e5b54ce-bc4b-4db1-a1e4-d1e0f4b964f3",
+      "route": "/resources/hipaa-compliant-ai-scribes-behavioral-health/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "25142a07-9eab-4e3d-8da4-1ab8f768221b",
+      "route": "/resources/best-on-premise-agentic-ai-platform/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "236e8765-90eb-450a-b73e-56ec17d470ce",
+      "route": "/resources/ai-server-sizing-guide/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "14a0ab04-46cc-4456-a6e4-ad28de68b6bc",
+      "route": "/resources/sovereign-ai/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well.",
+        "11 intro line(s) after the lead moved to the top of the first section \"Why sovereign AI matters in regulated care\" (the hero shows one paragraph). Check the section still opens well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "a032c47e-00d4-424b-9d97-37cd2e904624",
+      "route": "/resources/ai-vendor-baa-checklist/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "d6a37e01-77fc-4077-a5d3-60c7ef591439",
+      "route": "/resources/private-ai-voice-agent/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well.",
+        "10 intro line(s) after the lead moved to the top of the first section \"Why cloud voice wrappers stall regulated intake\" (the hero shows one paragraph). Check the section still opens well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "66a455c8-aea5-4ffd-a504-20116dfdc450",
+      "route": "/resources/open-weight-vs-closed-models/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "7a35975d-65b1-43fc-854e-1dc77f7893ad",
+      "route": "/results/case-studies/",
+      "warnings": [],
+      "hub": null,
+      "work": "graphics_only"
+    },
+    {
+      "id": "e2469d45-3d76-48e5-bf4d-c6008f6d02a9",
+      "route": "/resources/responsible-ai-framework/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "99523e6e-ab84-4cb8-9e5f-33953f66cba8",
+      "route": "/resources/air-gapped-ai-deployment-checklist/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "3227dd78-e495-4c2e-a74d-f86c38a98c86",
+      "route": "/resources/on-premise-ai-for-financial-services/",
+      "warnings": [
+        "A table was turned into a bulleted list. Check it reads well."
+      ],
+      "hub": "added to resources/index.md",
+      "work": "page"
+    },
+    {
+      "id": "d7f6d0b3-2889-48d7-9359-b78adbfcb24e",
+      "route": "/resources/guides/ai-discovery-optimization-what-replaces-traditional-seo/",
       "warnings": [
         "A table was turned into a bulleted list. Check it reads well."
       ],
       "hub": "already listed",
       "work": "page"
-    },
-    {
-      "id": "f0e0e6d5-5144-47db-806c-f372e75477aa",
-      "route": "/services/peptide-merchant-center-remediation/",
-      "warnings": [],
-      "hub": null,
-      "work": "graphics_only"
-    },
-    {
-      "id": "4e4db4a7-baea-42d5-9263-2ef46e2185f7",
-      "route": "/services/peptide-marketing-eligibility-audit/",
-      "warnings": [],
-      "hub": null,
-      "work": "graphics_only"
     }
   ]
 }

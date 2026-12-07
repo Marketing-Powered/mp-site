@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/air-gapped-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/air-gapped-ai",
+      "air-gapped-ai.webp",
+      "Secure operations team reviewing isolated server rack in healthcare data center",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/air-gapped-ai",
+      "air-gapped-ai-decision-tree-determining-need-air.webp",
+      "Decision tree for determining need for air-gapped AI based on data policy, boundaries and IT capacity",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/air-gapped-ai",
+      "air-gapped-ai-removable-media-being-scanned-staging.webp",
+      "Removable media being scanned in IT staging area for offline governance",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/air-gapped-ai",
+      "air-gapped-ai-comparison-three-integration-patterns.webp",
+      "Comparison of three integration patterns for protecting air-gapped AI",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/data-sovereignty-solutions/": [
     // [0] hero
     studioImg(

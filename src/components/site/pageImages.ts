@@ -86,6 +86,29 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/on-premise-ai-for-financial-services/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-for-financial-services",
+      "on-premise-ai-for-banks.webp",
+      "Secure bank data center server room with owned compute hardware racks.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-for-financial-services",
+      "on-premise-ai-for-banks-physical-loan-file-folder-redacted.webp",
+      "Physical loan file folder with redacted financial documents on a table in a bank room.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-for-financial-services",
+      "on-premise-ai-for-banks-four-stage-horizontal-flow-diagram.webp",
+      "Four-stage horizontal flow diagram showing path to a private AI node.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/air-gapped-ai-deployment-checklist/": [
     // [0] hero
     studioImg(

@@ -519,6 +519,7 @@ const VALID = new Set<string>([
   "/resources/open-weight-vs-closed-models",
   "/resources/responsible-ai-framework",
   "/resources/air-gapped-ai-deployment-checklist",
+  "/resources/on-premise-ai-for-financial-services",
 ]);
 
 const REMAP: Record<string, string> = {

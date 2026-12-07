@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/ai-server-sizing-guide/": [
+    // [0] hero
+    studioImg(
+      "resources/ai-server-sizing-guide",
+      "ai-server-hardware.webp",
+      "How to size an AI server: hardware specs for models, users, and concurrency",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ai-server-sizing-guide",
+      "ai-server-hardware-image-02-infographic-what-specifications.webp",
+      "Image 02 · Infographic · What specifications an AI server needs",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ai-server-sizing-guide",
+      "ai-server-hardware-image-03-photo-calculate-vram-concurrent.webp",
+      "Image 03 · Photo · Calculate VRAM for concurrent users",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/ai-server-sizing-guide",
+      "ai-server-hardware-image-04-photo-match-hardware-regulated.webp",
+      "Image 04 · Photo · Match hardware to the regulated workload",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/best-on-premise-agentic-ai-platform/": [
     // [0] hero
     studioImg(

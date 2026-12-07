@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/hipaa-compliant-ai-phone-agent/": [
+    // [0] hero
+    studioImg(
+      "resources/hipaa-compliant-ai-phone-agent",
+      "hipaa-compliant-ai-phone-agent-for-a-medical.webp",
+      "Ringing desk phone on the front desk of an empty medical office waiting room at dusk.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-phone-agent",
+      "hipaa-compliant-ai-phone-agent-for-a-medical-signed-business-associate-agreement.webp",
+      "Signed Business Associate Agreement document with pen on a wooden clinic desk.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-phone-agent",
+      "hipaa-compliant-ai-phone-agent-for-a-medical-two-column-comparison-tasks-phone-agent.webp",
+      "Two-column comparison of tasks a phone agent should handle versus tasks it should not handle for medical intake.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-phone-agent",
+      "hipaa-compliant-ai-phone-agent-for-a-medical-four-step-process-diagram-showing-how.webp",
+      "Four-step process diagram showing how to deploy private phone intake.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/on-premise-ai-agents/": [
     // [0] hero
     studioImg(

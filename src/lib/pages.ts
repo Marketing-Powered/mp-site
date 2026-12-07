@@ -720,6 +720,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/private-ai-chatbot", file: "resources/private-ai-chatbot.md" },
     { href: "/resources/sovereign-ai-server", file: "resources/sovereign-ai-server.md" },
     { href: "/resources/healthcare-data-sovereignty", file: "resources/healthcare-data-sovereignty.md" },
+    { href: "/resources/ai-model-risk-management-healthcare", file: "resources/ai-model-risk-management-healthcare.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

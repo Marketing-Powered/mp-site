@@ -86,6 +86,29 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/ai-model-risk-management-healthcare/": [
+    // [0] hero
+    studioImg(
+      "resources/ai-model-risk-management-healthcare",
+      "ai-governance-platforms-for-healthcare-model.webp",
+      "Healthcare leaders reviewing AI model governance and risk controls.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ai-model-risk-management-healthcare",
+      "ai-governance-platforms-for-healthcare-model-six-step-ai-model-risk-implementation.webp",
+      "Six-step AI model risk implementation pipeline with roles and artifacts.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ai-model-risk-management-healthcare",
+      "ai-governance-platforms-for-healthcare-model-audit-ready-model-card-change-log.webp",
+      "Audit-ready model card and change log showing approvals and versions.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/healthcare-data-sovereignty/": [
     // [0] hero
     studioImg(

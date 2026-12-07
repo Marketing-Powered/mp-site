@@ -2391,29 +2391,8 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/peptide-marketing-claims-review",
       "peptide-marketing-claims-review.webp",
-      "A bound claims audit dossier rests open on an oak table in morning light.",
+      "Wide exterior view of a modern medical specialty clinic building with glass entry doors illuminated at dusk.",
       "7 / 4",
-    ),
-    // [1] section image
-    studioImg(
-      "services/peptide-marketing-claims-review",
-      "peptide-marketing-claims-review-campaign-storyboard-sheets-packaging.webp",
-      "Campaign storyboard sheets and packaging proofs grouped inside boundary lines on a workbench.",
-      "3 / 2",
-    ),
-    // [2] section image
-    studioImg(
-      "services/peptide-marketing-claims-review",
-      "peptide-marketing-claims-review-vertical-four-tier-diagram-ranking.webp",
-      "A vertical four-tier diagram ranking claims corrections from treatment claims down to imprecise wording.",
-      "3 / 2",
-    ),
-    // [3] section image
-    studioImg(
-      "services/peptide-marketing-claims-review",
-      "peptide-marketing-claims-review-metal-archive-shelving-holding-organized.webp",
-      "Metal archive shelving holding organized file boxes in an administrative records room.",
-      "3 / 2",
     ),
   ],
   "/services/peptide-ad-policy-monitoring/": [

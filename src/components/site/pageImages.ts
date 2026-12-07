@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/private-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai",
+      "private-ai.webp",
+      "Operations room at a multi-location health system showing two monitors for public versus local AI data paths.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/private-ai",
+      "private-ai-desk-phone-intake-folders-representing.webp",
+      "Desk phone and intake folders representing regulated data handling in a private AI environment.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/private-ai",
+      "private-ai-comparison-diagram-public-api-token.webp",
+      "Comparison diagram of public API token costs versus owned inference fixed assets.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/private-ai",
+      "private-ai-four-step-flow-diagram-audit-use-cases.webp",
+      "Four-step flow diagram from audit of use cases to working private AI deployment.",
+      "1600 / 1067",
+    ),
+  ],
   "/who-we-help/hospitals-and-health-systems/private-ai/": [
     // [0] hero
     studioImg(

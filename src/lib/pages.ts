@@ -483,6 +483,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/who-we-help/mental-health/tele-mental-health", file: "who-we-help/mental-health/tele-mental-health.md" },
     { href: "/who-we-help/mental-health/psychiatric-practices", file: "who-we-help/mental-health/psychiatric-practices.md" },
     { href: "/who-we-help/mental-health/adolescent-mental-health", file: "who-we-help/mental-health/adolescent-mental-health.md" },
+    { href: "/who-we-help/mental-health/private-ai", file: "who-we-help/mental-health/private-ai.md" },
   ],
   "get-started/index.md": [
     { href: "/get-started/request-an-audit", file: "get-started/request-an-audit.md" },

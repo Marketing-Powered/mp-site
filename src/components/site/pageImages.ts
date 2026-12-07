@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/who-we-help/mental-health/private-ai/": [
+    // [0] hero
+    studioImg(
+      "who-we-help/mental-health/private-ai",
+      "ai-for-mental-health-practices.webp",
+      "Exterior of a multi-site outpatient clinic building at late afternoon with empty parking lot.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "who-we-help/mental-health/private-ai",
+      "ai-for-mental-health-practices-intake-coordinator-hands-placing-printed.webp",
+      "Intake coordinator hands placing a printed web form into a folder at clinic front desk.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "who-we-help/mental-health/private-ai",
+      "ai-for-mental-health-practices-two-column-comparison-restricted-health.webp",
+      "Two-column comparison of restricted health category measurement versus approved first-party alternatives.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "who-we-help/mental-health/private-ai",
+      "ai-for-mental-health-practices-six-step-process-diagram-joint-marketing.webp",
+      "Six-step process diagram for joint IT and marketing review of inquiry text and measurement.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/on-premise-ai-for-healthcare/": [
     // [0] hero
     studioImg(

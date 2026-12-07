@@ -448,6 +448,9 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/ai-edge/local-processing", file: "ai-edge/local-processing.md" },
     { href: "/ai-edge/open-source", file: "ai-edge/open-source.md" },
   ],
+  "who-we-help/hospitals-and-health-systems.md": [
+    { href: "/who-we-help/hospitals-and-health-systems/private-ai", file: "who-we-help/hospitals-and-health-systems/private-ai.md" },
+  ],
   "who-we-help/index.md": [
     { href: "/who-we-help/behavioral-health", file: "who-we-help/behavioral-health.md" },
     { href: "/who-we-help/mental-health", file: "who-we-help/mental-health.md" },

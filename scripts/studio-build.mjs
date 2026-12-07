@@ -8,6 +8,7 @@ const markerPath = 'public/studio-release.txt';
 const site = 'https://marketingpowered.ai';
 const idPattern = /^[a-f0-9-]{36}$/;
 const routePattern = /^\/(?:[a-z0-9]+(?:-[a-z0-9]+)*\/)+$/;
+const batch = `github-${process.env.GITHUB_RUN_ID}-${process.env.GITHUB_RUN_ATTEMPT}`;
 
 function git(...args) {
   return execFileSync('git', args, { encoding: 'utf8' }).trim();
@@ -25,7 +26,6 @@ async function prepare() {
   const byId = new Map(queue.items.map((item) => [item.id, item]));
   const selected = queue.batch.slice(0, limit);
   if (!selected.length || selected.some((id) => !idPattern.test(id) || !byId.has(id))) throw new Error('The ready queue did not return a usable batch.');
-  const batch = `github-${process.env.GITHUB_RUN_ID}-${process.env.GITHUB_RUN_ATTEMPT}`;
   const { claimed } = await api('/api/ship/claim', 'POST', { ids: selected, batch });
   const paths = new Set();
   const pages = [];
@@ -77,6 +77,20 @@ async function report() {
   console.log(`Verified and reported ${done} live page(s).`);
 }
 
+async function failed() {
+  const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
+  if (manifest.batch !== batch) return;
+  if (git('ls-remote', '--heads', 'origin', `refs/heads/studio-ship/${process.env.GITHUB_RUN_ID}`)) return;
+  const queue = await api('/api/ship/queue');
+  const owned = new Set(queue.building.filter((page) => page.batch === batch).map((page) => page.id));
+  for (const { id } of manifest.pages) {
+    if (idPattern.test(id) && owned.has(id)) await api(`/api/ship/${id}/failed`, 'POST', {
+      reason: `Site review checks failed in GitHub Actions run ${process.env.GITHUB_RUN_ID}. No page was published.`,
+    });
+  }
+}
+
 if (process.argv[2] === 'prepare') await prepare();
 else if (process.argv[2] === 'report') await report();
-else throw new Error('Use studio-build.mjs prepare or report.');
+else if (process.argv[2] === 'failed') await failed();
+else throw new Error('Use studio-build.mjs prepare, report, or failed.');

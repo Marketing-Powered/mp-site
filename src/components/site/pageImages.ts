@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/on-premise-ai-for-healthcare/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-for-healthcare",
+      "on-premise-ai-for-healthcare.webp",
+      "Hospital server room with racks and cooling units at dawn",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-for-healthcare",
+      "on-premise-ai-for-healthcare-desk-phone-intake-folders-healthcare.webp",
+      "Desk phone and intake folders on a healthcare facility counter",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-for-healthcare",
+      "on-premise-ai-for-healthcare-two-column-comparison-public-cloud-api.webp",
+      "Two-column comparison of public cloud API versus local on-premise model for healthcare data handling",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai-for-healthcare",
+      "on-premise-ai-for-healthcare-timeline-diagram-seven-steps-scope.webp",
+      "Timeline diagram of seven steps to scope a private AI deployment",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/on-premise-ai/": [
     // [0] hero
     studioImg(

@@ -714,6 +714,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/private-ai", file: "resources/private-ai.md" },
     { href: "/resources/data-sovereignty-vs-data-residency", file: "resources/data-sovereignty-vs-data-residency.md" },
     { href: "/resources/on-premise-ai", file: "resources/on-premise-ai.md" },
+    { href: "/resources/on-premise-ai-for-healthcare", file: "resources/on-premise-ai-for-healthcare.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

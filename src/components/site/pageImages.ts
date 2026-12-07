@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/data-sovereignty-solutions/": [
+    // [0] hero
+    studioImg(
+      "resources/data-sovereignty-solutions",
+      "data-sovereignty-solutions-for-business.webp",
+      "Hospital network operations room showing CIO, privacy lead, and marketing analytics owner viewing data flow diagram on wall screen.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/data-sovereignty-solutions",
+      "data-sovereignty-solutions-for-business-comparison-table-showing-data-residency.webp",
+      "Comparison table showing data residency, localization, and sovereignty terms, questions answered, and constraint sources.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/data-sovereignty-solutions",
+      "data-sovereignty-solutions-for-business-server-rack-physical-key-lock-access.webp",
+      "Server rack with physical key in lock and access panel in data center.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/data-sovereignty-solutions",
+      "data-sovereignty-solutions-for-business-conference-room-table-quarterly-review.webp",
+      "Conference room table with quarterly review evidence packet folder and open calendar.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/llm-security/": [
     // [0] hero
     studioImg(

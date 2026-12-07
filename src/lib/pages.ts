@@ -729,6 +729,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/private-ai-for-it-consultants-and-msps", file: "resources/private-ai-for-it-consultants-and-msps.md" },
     { href: "/resources/local-llm-hardware", file: "resources/local-llm-hardware.md" },
     { href: "/resources/llm-security", file: "resources/llm-security.md" },
+    { href: "/resources/data-sovereignty-solutions", file: "resources/data-sovereignty-solutions.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

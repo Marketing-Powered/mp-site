@@ -86,6 +86,29 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/services/healthcare-conversion-rate-optimization/": [
+    // [0] hero
+    studioImg(
+      "services/healthcare-conversion-rate-optimization",
+      "healthcare-conversion-rate-optimization.webp",
+      "Exterior view of a modern healthcare clinic building at twilight with an illuminated glass entrance and concrete walkway.",
+      "7 / 4",
+    ),
+    // [1] section image
+    studioImg(
+      "services/healthcare-conversion-rate-optimization",
+      "healthcare-conversion-rate-optimization-comparison-diagram-showing-multi-week.webp",
+      "Comparison diagram showing multi-week retargeting versus first-touch conversion and pixel tracking versus HIPAA-aware boundaries.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "services/healthcare-conversion-rate-optimization",
+      "healthcare-conversion-rate-optimization-empty-admissions-intake-counter-physical.webp",
+      "An empty admissions intake counter with physical forms, a desk telephone, and a wall clock in a medical clinic.",
+      "3 / 2",
+    ),
+  ],
   "/resources/hipaa-compliant-ai-phone-agent/": [
     // [0] hero
     studioImg(

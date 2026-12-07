@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/private-ai-chatbot/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-chatbot",
+      "private-ai-chatbot.webp",
+      "Server rack in a controlled on-premise data center room with indicator lights.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/private-ai-chatbot",
+      "private-ai-chatbot-empty-admissions-phone-station-hospital.webp",
+      "Empty admissions phone station in a hospital corridor at dusk.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/private-ai-chatbot",
+      "private-ai-chatbot-clinician-standing-hospital-corridor.webp",
+      "Clinician standing in hospital corridor reviewing a printed policy binder.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/private-ai-chatbot",
+      "private-ai-chatbot-two-column-infographic-comparing-owned.webp",
+      "Two-column infographic comparing owned compute costs against subscription costs using only verified budget factors.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/on-premise-ai-server/": [
     // [0] hero
     studioImg(

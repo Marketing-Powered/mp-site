@@ -724,6 +724,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/private-ai-server", file: "resources/private-ai-server.md" },
     { href: "/resources/healthcare-ai-agents-hipaa", file: "resources/healthcare-ai-agents-hipaa.md" },
     { href: "/resources/hipaa-compliant-ai-chatbot", file: "resources/hipaa-compliant-ai-chatbot.md" },
+    { href: "/resources/on-premise-ai-agents", file: "resources/on-premise-ai-agents.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

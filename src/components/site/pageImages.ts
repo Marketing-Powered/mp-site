@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/on-premise-ai-agents/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-agents",
+      "ai-agents-on-premise.webp",
+      "Locked server rack in a data room showing on-premise hardware for private AI agents.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-agents",
+      "ai-agents-on-premise-marketing-manager-intake-coordinator.webp",
+      "Marketing manager, intake coordinator and IT lead standing at a locked server rack in one building.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-agents",
+      "ai-agents-on-premise-comparison-diagram-private-ai-agent.webp",
+      "Comparison diagram of private AI agent tasks versus human responsibilities in daily regulated workflows.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai-agents",
+      "ai-agents-on-premise-four-step-flow-diagram-showing-how.webp",
+      "Four-step flow diagram showing how to deploy self hosted AI agents starting with audit then compute, orchestration and boundary validation.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/hipaa-compliant-ai-chatbot/": [
     // [0] hero
     studioImg(

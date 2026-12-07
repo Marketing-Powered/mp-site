@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/tools/ai-server-tco-calculator/": [
+    // [0] hero
+    studioImg(
+      "tools/ai-server-tco-calculator",
+      "ai-server-cost-calculator.webp",
+      "Health-system office with host quote and model invoice documents on table",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "tools/ai-server-tco-calculator",
+      "ai-server-cost-calculator-infographic-comparing-cloud-api-owned.webp",
+      "Infographic comparing cloud API and owned host TCO components across a multi-year timeline",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "tools/ai-server-tco-calculator",
+      "ai-server-cost-calculator-empty-hospital-corridor-ajar-meeting.webp",
+      "Empty hospital corridor with ajar meeting room door for data boundary discussion",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "tools/ai-server-tco-calculator",
+      "ai-server-cost-calculator-diagram-comparing-what-happens-cloud-api.webp",
+      "Diagram comparing what happens to cloud API versus owned host costs when key factors double",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/sovereign-ai-server/": [
     // [0] hero
     studioImg(

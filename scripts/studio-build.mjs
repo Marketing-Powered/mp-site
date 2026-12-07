@@ -1,0 +1,82 @@
+import { randomUUID } from 'node:crypto';
+import { readFileSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { api, importTask, reimageTask } from './studio-ship.mjs';
+
+const manifestPath = 'scripts/studio-release.json';
+const markerPath = 'public/studio-release.txt';
+const site = 'https://marketingpowered.ai';
+const idPattern = /^[a-f0-9-]{36}$/;
+const routePattern = /^\/(?:[a-z0-9]+(?:-[a-z0-9]+)*\/)+$/;
+
+function git(...args) {
+  return execFileSync('git', args, { encoding: 'utf8' }).trim();
+}
+
+async function prepare() {
+  const limit = Number(process.env.STUDIO_PAGE_LIMIT || 1);
+  if (!Number.isInteger(limit) || limit < 1 || limit > 30) throw new Error('Choose between 1 and 30 pages.');
+  if (git('status', '--porcelain')) throw new Error('Preparing a batch requires a fresh checkout.');
+  const queue = await api('/api/ship/queue');
+  if (!queue.ready || queue.building.length) {
+    console.log(`No new build prepared. Ready: ${queue.ready}. Current claims: ${queue.building.length}.`);
+    return;
+  }
+  const byId = new Map(queue.items.map((item) => [item.id, item]));
+  const selected = queue.batch.slice(0, limit);
+  if (!selected.length || selected.some((id) => !idPattern.test(id) || !byId.has(id))) throw new Error('The ready queue did not return a usable batch.');
+  const batch = `github-${process.env.GITHUB_RUN_ID}-${process.env.GITHUB_RUN_ATTEMPT}`;
+  const { claimed } = await api('/api/ship/claim', 'POST', { ids: selected, batch });
+  const paths = new Set();
+  const pages = [];
+  for (const id of claimed) {
+    if (!selected.includes(id)) throw new Error('The claim returned an unexpected task.');
+    try {
+      const item = byId.get(id);
+      const candidate = `${String(item.path).replace(/\/+$/, '')}/`;
+      if (!routePattern.test(candidate) || paths.has(candidate)) throw new Error('This batch already has this path, or the path is invalid.');
+      const page = await (item.work === 'graphics_only' ? reimageTask(id) : importTask(id));
+      const route = `${page.route}/`;
+      if (route !== candidate) throw new Error('The card target changed during preparation.');
+      if (!git('status', '--porcelain')) throw new Error('The build produced no site changes. Check whether this card has already shipped.');
+      git('add', '--all');
+      git('commit', '-m', `Prepare Studio page ${route}`);
+      paths.add(route);
+      pages.push({ id, route, warnings: page.warnings || [], hub: page.hub || null, work: item.work || 'page' });
+    } catch (error) {
+      // This runs in a fresh Actions checkout. Preserve the commits already prepared for other cards.
+      git('restore', '--source=HEAD', '--staged', '--worktree', '.');
+      git('clean', '-fd');
+      console.error(`One page could not be prepared: ${error.message}`);
+      await api(`/api/ship/${id}/failed`, 'POST', { reason: error.message });
+    }
+  }
+  if (!pages.length) return;
+  const release = randomUUID();
+  writeFileSync(markerPath, `${release}\n`);
+  writeFileSync(manifestPath, `${JSON.stringify({ release, batch, pages }, null, 2)}\n`);
+  git('add', manifestPath, markerPath);
+  git('commit', '-m', `Track Studio release ${release}`);
+}
+
+async function report() {
+  const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
+  const commit = git('rev-parse', 'HEAD');
+  if (!idPattern.test(manifest.release) || !manifest.pages?.length) throw new Error('The website checkout has no verifiable Studio release.');
+  const marker = await fetch(`${site}/studio-release.txt?release=${manifest.release}`, { cache: 'no-store', redirect: 'error', signal: AbortSignal.timeout(15000) });
+  if (!marker.ok || (await marker.text()).trim() !== manifest.release) throw new Error('This Studio release is not live on the production domain yet.');
+  let done = 0;
+  for (const { id, route } of manifest.pages) {
+    if (!idPattern.test(id) || !routePattern.test(route)) throw new Error('Invalid release manifest entry.');
+    const url = `${site}${route}`;
+    const page = await fetch(url, { cache: 'no-store', redirect: 'error', signal: AbortSignal.timeout(15000) });
+    if (!page.ok || !page.headers.get('content-type')?.includes('text/html')) throw new Error(`${route} did not return live HTML.`);
+    await api(`/api/ship/${id}/done`, 'POST', { commit, url, notes: `Production release ${manifest.release}` });
+    done++;
+  }
+  console.log(`Verified and reported ${done} live page(s).`);
+}
+
+if (process.argv[2] === 'prepare') await prepare();
+else if (process.argv[2] === 'report') await report();
+else throw new Error('Use studio-build.mjs prepare or report.');

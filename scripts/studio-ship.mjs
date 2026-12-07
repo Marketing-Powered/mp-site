@@ -16,6 +16,7 @@ import { mkdirSync, writeFileSync, readFileSync, existsSync, readdirSync, unlink
 import { dirname, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { studioWorkflowIdentity } from './studio-workflow-auth.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const API = (process.env.STUDIO_API || 'https://maios.marketingpowered.ai/api/studio').replace(/\/+$/, '');
@@ -24,9 +25,11 @@ const tokenFile = join(ROOT, '.studio-ship', 'token');
 const TOKEN = (process.env.STUDIO_BUILD_TOKEN || (existsSync(tokenFile) ? readFileSync(tokenFile, 'utf8') : '')).trim();
 const WORK = join(ROOT, '.studio-ship');
 
-async function api(path, method = 'GET', body) {
-  if (!TOKEN) throw new Error('No builder token: put it in .studio-ship/token (or set STUDIO_BUILD_TOKEN).');
-  const r = await fetch(`${API}${path}`, { method, headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json', 'X-MAIOS-Actor': 'MP site builder' }, body: body ? JSON.stringify(body) : undefined });
+export async function api(path, method = 'GET', body) {
+  if (!/^\/api\/(?:ship\/[a-z0-9/-]+|assets\/[a-f0-9-]{36})$/.test(path)) throw new Error('Unsupported ship API route.');
+  const token = TOKEN || (API === 'https://maios.marketingpowered.ai/api/studio' ? await studioWorkflowIdentity() : '');
+  if (!token) throw new Error('No builder credential. Run from the site workflow or provide the existing builder token.');
+  const r = await fetch(`${API}${path}`, { method, headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', 'X-MAIOS-Actor': 'MP site builder' }, body: body ? JSON.stringify(body) : undefined, redirect: 'error', signal: AbortSignal.timeout(90000) });
   if (!r.ok) throw new Error(`${method} ${path}: HTTP ${r.status} ${(await r.text()).slice(0, 300)}`);
   return (r.headers.get('content-type') || '').includes('json') ? r.json() : Buffer.from(await r.arrayBuffer());
 }
@@ -283,10 +286,11 @@ function referenced(url, entry) {
 }
 
 /** Rebuild the images of a page that is already on the site (WebP, metadata, full-bleed registration). */
-async function reimageTask(id) {
+export async function reimageTask(id) {
   const pkg = await api(`/api/ship/${id}`);
-  if (!pkg.draft) throw new Error('No draft.');
-  const route = pkg.path.replace(/\/+$/, '');
+  if (pkg.held || pkg.work === 'dev_only' || !pkg.draft || !pkg.images?.length) throw new Error('An eligible card with a draft and images is required.');
+  const route = checkedRoute(pkg.path);
+  if (!existsSync(join(ROOT, 'src/app', route, 'page.tsx'))) throw new Error('Graphics work requires an existing site route.');
   const conv = convertDraft(pkg.draft.markdown, {});
   const chosen = await shipImages(pkg, conv, route);
   const report = { id, route, images: chosen.map((c) => `${c.file} (${c.ratio})`) };
@@ -294,14 +298,21 @@ async function reimageTask(id) {
   return report;
 }
 
-async function importTask(id) {
+function checkedRoute(value) {
+  const route = String(value || '').replace(/\/+$/, '');
+  if (!/^\/[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[a-z0-9]+(?:-[a-z0-9]+)*)*$/.test(route)) throw new Error('The card needs a valid site route.');
+  return route;
+}
+
+export async function importTask(id) {
   const pkg = await api(`/api/ship/${id}`);
   if (pkg.held) throw new Error(pkg.held);
-  if (!pkg.draft) throw new Error('No draft.');
-  const route = pkg.path.replace(/\/+$/, '');
+  if (!pkg.draft || pkg.work === 'graphics_only' || pkg.work === 'dev_only') throw new Error('An eligible website draft is required.');
+  const route = checkedRoute(pkg.path);
   const ctaText = ctaLabel(pkg.cta);
   const conv = convertDraft(pkg.draft.markdown, { ctaText });
   const known = existingFile(route);
+  if (!known && existsSync(join(ROOT, 'src/app', route, 'page.tsx'))) throw new Error('A custom route exists at this address. Handle it as manual dev work.');
   // A plan page's address is worked out from its slug; never let it replace a live page without a person deciding.
   if (known && pkg.derived && pkg.mode !== 'refresh') throw new Error(`Held: a live page already exists at ${route}. Set "Mode: refresh" (to replace it) or another "URL:" in the card's notes.`);
   const file = known || `${route.replace(/^\//, '')}.md`;

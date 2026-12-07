@@ -16,8 +16,7 @@ PAGE COPY
 
 Data Sovereignty vs Data Residency: What Regulated Teams Need to Know
 Data residency sets where files sit; data sovereignty sets which laws control access. Getting data sovereignty vs data residency wrong stalls regulated AI projects during security review. This guide provides a decision framework, contract language, and verification checklists.
-[CTA] Request a Free Audit → /get-started/request-an-audit
-Why the distinction matters for regulated AI and analytics
+[CTA] Request a Free Audit → /get-started/request-an-audit/
 What is data residency?
 Data residency is the physical or geographic location where an organization chooses to store its data at rest. Cloud and on-premises teams define residency by selecting specific data center regions, such as a United States or European Union zone, to satisfy internal policies, client contracts, or latency targets.
 When an infrastructure engineer provisions a database or object storage bucket in a specific region, that setting only governs primary storage. Data rarely stays in one place during routine operations. Automated backups, point-in-time snapshots, disaster recovery replicas, and analytics staging tables can all copy records into secondary zones unless engineers explicitly pin them.
@@ -34,6 +33,7 @@ Hidden cross-border services create the most common localization failures. Even 
 * Primary driver; Data residency: Business policy, latency, or contract; Data sovereignty: Legal authority and vendor jurisdiction; Data localization: National or regional statute
 * Technical scope; Data residency: Primary storage and backup regions; Data sovereignty: Storage, compute, keys, admins, subprocessors; Data localization: Storage and often in-border processing
 * Common failure mode; Data residency: Unpinned backups or failover replicas; Data sovereignty: Foreign parent company or offshore support; Data localization: Hidden SaaS telemetry or edge caching
+Why the distinction matters for regulated AI and analytics
 An organization can satisfy strict data residency requirements and still lose data sovereignty when AI models, observability logs, or remote administrators process records under external authority. Modern AI pipelines move prompts, embeddings, and telemetry across multiple services, creating exposure even when primary databases stay inside one region.
 Consider how a healthcare analytics team or compliance-bound operations group pilots an AI assistant. An analyst feeds call transcripts, intake summaries, or internal operational reports into an API endpoint advertised as regionally hosted. Because the company signed off on data residency during procurement, leadership assumes the workflow is contained.
 In reality, evaluating data sovereignty vs data residency for business records exposes five common leak points inside AI and analytics stacks:
@@ -89,4 +89,4 @@ For workflows involving sensitive call transcripts, confidential internal busine
 * Hybrid + local minimization; Control over legal boundary: High for source records; Operational overhead: Moderate; Cost profile: Mixed local and API spend; Best-fit workload: Attribution pipelines and mixed-sensitivity summarization
 * Owned, local inference; Control over legal boundary: Highest (in-house compute and data); Operational overhead: Higher (hardware and ops); Cost profile: Upfront capital + predictable ops; Best-fit workload: Sensitive transcripts, regulated prompts, proprietary records
 Data residency tells you where your drives sit, while data sovereignty determines whether your organization actually controls its records under law and in daily operations. Teams that define legal authority first, write explicit processing and subprocessor clauses into procurement, and match workloads to cloud, hybrid, or owned infrastructure ship regulated AI systems without compliance surprises.
-[CTA] Book a working session → /get-started/request-an-audit
+[CTA] Book a working session → /get-started/request-an-audit/

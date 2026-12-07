@@ -17,7 +17,7 @@ PAGE COPY
 
 On-premise AI for healthcare: architecture, compliance, and cost
 Operators comparing on premise ai for healthcare are weighing a plain split: keep inference on systems they administer, or send prompts to a vendor API. Public cloud models are fast to turn on, but prompts, files, and logs then sit on infrastructure the health system does not own. This guide covers the architecture, the compliance boundary, and the cost shape of owned inference.
-[CTA] Request a Free Audit → /get-started/request-an-audit
+[CTA] Request a Free Audit → /get-started/request-an-audit/
 Why operators are rechecking public cloud AI
 Healthcare organizations are rechecking public cloud AI because prompts can carry electronic protected health information (ePHI), vendor retention is a contract term rather than a local setting, and usage fees move with volume. A public API sends that text across a network the provider does not control. Local inference keeps that processing step on systems the organization administers.
 Picture a Tuesday intake huddle. A coordinator pastes a referral summary into a chat window to draft a callback note. A marketing analyst uploads a week's inquiry export to cluster reasons people called. A clinician asks a model to shorten a discharge instruction for a portal message. Each prompt looks small. Together they are a steady export of operational text, and sometimes of ePHI, to a company that is not on the hospital badge list.
@@ -106,4 +106,4 @@ No. Google's personalized advertising policy bars advertiser-curated audiences, 
 ### Is on premise ai for medical note work different from marketing work?
 The network design can be the same. The data classification is not. A medical note is more likely to be ePHI and to fall under the Security Rule, minimum-necessary rules, and the designated record set policies your privacy officer already maintains. A marketing inquiry may or may not be protected health information, depending on whether it identifies a person and relates to health, care, or payment. Scope each flow. Do not copy a marketing pilot straight onto a clinical documentation queue.
 Owned inference is a procurement and security decision with a marketing consequence: you can study demand and intake without handing the prompt to a platform that is not allowed to retarget the sensitive category in the first place. Size it from the data flow, the BAA gaps you are unwilling to carry, and a cost table that includes the people who will run the system.
-[CTA] Book a working session → /get-started/request-an-audit
+[CTA] Book a working session → /get-started/request-an-audit/

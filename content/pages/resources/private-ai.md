@@ -17,7 +17,7 @@ PAGE COPY
 
 Private AI: The Complete Guide for Regulated Organizations
 Operators looking up private ai are usually deciding where a model is allowed to run, not which chatbot has the newest feature. For hospitals, behavioral health networks, professional services firms, and other regulated organizations, that choice sets who can see prompts, what gets logged, and whether cost stays predictable as volume grows. This guide covers the architectures, the compliance boundaries, and the operating work that makes owned inference usable.
-[CTA] Request a Free Audit → /get-started/request-an-audit
+[CTA] Request a Free Audit → /get-started/request-an-audit/
 What private AI means for regulated work
 Private AI means the model runs inside an environment the organization controls, on local hardware or in an isolated private network, rather than on a shared public endpoint. Prompts, files, and outputs stay inside that perimeter for routine inference. They are not handed to a public vendor as the default path, and they are not available to train a public model.
 Picture an operations room at a multi-location health system. An admissions supervisor has a call note that includes a name, a callback number, and a reason for the inquiry. A compliance officer and an IT lead are looking at two screens. One is a public chat tool, and the note would have to leave the building to get a summary. The other is an internal endpoint on the local network, with the same note processed on a server the organization owns. That room is the real buying decision. The model name matters less than the path the note takes.
@@ -141,4 +141,4 @@ Name three owners: infrastructure, the document index, and the workflow that con
 ### Where does Marketing Powered fit?
 The firm builds and operates marketing systems for hospitals, healthcare organizations, professional services, and other regulated markets, with owned local infrastructure available for HIPAA-aware inference. The work focuses on paid media, first-party measurement, intake and conversion paths, and the data boundary around those systems. It does not replace your privacy officer, and it does not claim a clinical result.
 If you want a working session on which workflows belong on owned inference and which still fit a contracted endpoint, start with the data path rather than a model demo.
-[CTA] Book a call on private AI fit → /get-started/request-an-audit
+[CTA] Book a call on private AI fit → /get-started/request-an-audit/

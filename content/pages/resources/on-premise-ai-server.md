@@ -17,7 +17,7 @@ PAGE COPY
 
 On-premise AI server architecture for regulated organizations
 Regulated organizations do not need another model demo. They need a way to run language models on records, contracts, and internal files without sending those files to a third party. The best on premise ai server is the one that keeps inference inside a defined facility, matches the real workload, and can be operated under the same security program as the rest of the network.
-[CTA] Request a Free Audit → /get-started/request-an-audit
+[CTA] Request a Free Audit → /get-started/request-an-audit/
 Why public model APIs move the data boundary
 A public model API does not only answer a question. It creates a second location for the text you submit. For a covered entity or business associate, that location matters as soon as the text is electronic protected health information (ePHI).
 The HIPAA Security Rule requires regulated entities to implement reasonable and appropriate administrative, physical, and technical safeguards for ePHI. [Summary of the HIPAA Security Rule, HHS](https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html) HHS describes the rule as technology neutral. It does not name an approved server, cloud, or model. It does require protection of confidentiality, integrity, and availability, scaled to the organization’s size, infrastructure, and risks.
@@ -132,4 +132,4 @@ Use this checklist in an executive meeting. Each line should end with an owner a
 * We have not treated a hardware invoice as completion of the Security Rule.
 If several lines are blank, stop the purchase. Buy time for the risk analysis instead. HHS expects regulated entities to evaluate risks and vulnerabilities to ePHI and to pick measures that fit those risks. [HHS OCR risk analysis guidance](https://www.hhs.gov/hipaa/for-professionals/security/guidance/guidance-risk-analysis/index.html) A server ordered before that evaluation is a guess with a shipping label.
 The commercial point is control. Token fees and vendor terms move without your change window. A local host moves when you change it, and it fails when you neglect it. Organizations that want that trade-off on paper, against their own data classes and sites, can start with a scoped architecture and security review: [Request an AI Architecture & Security Audit](/get-started/request-an-audit/).
-[CTA] Schedule a Private Infrastructure Consultation → /get-started/request-an-audit
+[CTA] Schedule a Private Infrastructure Consultation → /get-started/request-an-audit/

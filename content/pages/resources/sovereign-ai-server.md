@@ -17,8 +17,7 @@ PAGE COPY
 
 Sovereign AI Servers: Keeping Models and Data Under Your Control
 Operators searching for the best sovereign ai server are usually trying to solve a control problem, not pick a gadget. The useful question is where prompts, model weights, and first-party records sit while inference runs. For hospitals, behavioral health networks, and other regulated firms, that location decides privacy exposure, cost shape, and whether a workflow can run at all.
-[CTA] Request a Free Audit → /get-started/request-an-audit
-Questions operators ask before buying
+[CTA] Request a Free Audit → /get-started/request-an-audit/
 What is a sovereign AI server?
 A sovereign AI server is dedicated hardware the organization owns or exclusively controls, placed on a private network, and used to run models without sending each prompt to a public API. Model weights, system instructions, and the text or files in a request stay inside an infrastructure boundary the enterprise governs. That is the practical meaning of sovereign ai infrastructure: physical and logical control of the machine doing the work, not a privacy toggle in someone else's console.
 Picture a Tuesday working session. A CIO, an IT director, and a marketing lead sit with a simple diagram: call recordings, inquiry forms, CRM notes, and ad-platform exports on one side, a public model endpoint on the other. The question on the table is which of those files may cross the building's edge. A rented API treats that edge as a feature. A sovereign server treats it as a design constraint. Internal tools call a local endpoint. The weights do not phone home to answer.
@@ -83,6 +82,7 @@ In a hospital marketing office, the restricted file is often the handoff between
 Professional services firms use the same pattern on matter intake, conflict-check notes, and proposal research that includes client names. The server earns its place when the alternative is "do not use AI" rather than "use the cheap API."
 This is the setting Marketing Powered is built for. The founder is a former healthcare CMO who ran marketing for a treatment network that grew from 3 to 24 locations, and managed $1.5 to $2M per month in Google Ads across 11+ behavioral and mental health accounts. He is a court-certified expert witness in advertising strategy. The firm has been AI-native since 2022, tracks attribution to admission rather than stopping at the lead, and runs owned, local AI infrastructure for HIPAA-aware inference. That history is the founder's operating background, not a promise about a future account.
 Local models have limits operators should say out loud. Smaller weights miss nuance on long clinical or legal documents. A single server is a capacity ceiling. Staff will paste the wrong field unless the interface makes that hard. Quality still needs a person on outputs that affect spend, access to care, or a regulated claim. Owned compute improves control and the cost curve for suitable work. It does not replace governance, and it does not replace judgment.
+Questions operators ask before buying
 ### Does a local server make us HIPAA compliant?
 No. A local server can reduce third-party exposure by keeping ePHI off a public model endpoint, but HIPAA compliance depends on the full safeguard program, including risk analysis, access control, and how people use the system. HHS does not treat any single technology as sufficient. [HHS, Summary of the HIPAA Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html)
 ### Can we still use cloud models for some work?
@@ -92,4 +92,4 @@ Plan from the document and the concurrency, not from a leaderboard. Many routing
 ### Who should own the decision?
 IT should own the hardware, the network, and access. Security or compliance should own the data classes and the risk analysis. The operator who feels the API bill and the blocked workflow, often marketing or intake leadership, should own the use-case list. A server bought without that third owner becomes an unused appliance.
 If you want that split written against your own workflows, start with a working session rather than a hardware quote.
-[CTA] Book a call → /get-started/request-an-audit
+[CTA] Book a call → /get-started/request-an-audit/

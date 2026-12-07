@@ -2,6 +2,16 @@ name: Studio website builder
 
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: Check the queue, prepare a review branch, or report a verified release
+        type: choice
+        options: [check, prepare, report]
+        default: check
+      page_limit:
+        description: Maximum pages to prepare (1 to 30)
+        type: number
+        default: 1
   schedule:
     - cron: '7,22,37,52 * * * *'
 
@@ -15,6 +25,7 @@ concurrency:
 
 jobs:
   queue:
+    if: github.event_name == 'schedule' || inputs.mode == 'check'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -23,3 +34,64 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/studio-queue-check.mjs
+  prepare:
+    if: inputs.mode == 'prepare' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+      id-token: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: python3 -m pip install 'Pillow==11.3.0'
+      - run: npm install --no-save --no-package-lock playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - name: Prepare pages
+        env:
+          STUDIO_PAGE_LIMIT: ${{ inputs.page_limit }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          node scripts/studio-build.mjs prepare
+      - name: Validate the prepared site
+        if: hashFiles('scripts/studio-release.json') != ''
+        shell: bash
+        run: |
+          if git diff --quiet "$GITHUB_SHA" HEAD -- scripts/studio-release.json; then exit 0; fi
+          npm run lint
+          npm run build
+          npm run start > /tmp/studio-site.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for attempt in {1..45}; do
+            if curl --silent --fail --output /dev/null http://127.0.0.1:3000/; then break; fi
+            sleep 1
+          done
+          mapfile -t routes < <(node -e 'for (const page of require("./scripts/studio-release.json").pages) console.log(page.route)')
+          node scripts/page-ui-check.mjs --base http://127.0.0.1:3000 "${routes[@]}"
+          git push origin "HEAD:refs/heads/studio-ship/${GITHUB_RUN_ID}"
+          printf 'Review branch: `studio-ship/%s`\n' "$GITHUB_RUN_ID" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('.studio-ship/shots/**/*') != ''
+        with:
+          name: studio-page-review
+          path: .studio-ship/shots/
+          retention-days: 3
+  report:
+    if: inputs.mode == 'report' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/studio-build.mjs report

@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/responsible-ai-framework/": [
+    // [0] hero
+    studioImg(
+      "resources/responsible-ai-framework",
+      "responsible-ai-framework.webp",
+      "Executives from marketing, IT, and compliance reviewing a responsible AI governance checklist.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/responsible-ai-framework",
+      "responsible-ai-framework-diagram-responsible-ai-control-plane.webp",
+      "Diagram of the responsible AI control plane across data, models, people, and decisions.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/responsible-ai-framework",
+      "responsible-ai-framework-clinician-reviewing-model-risk-rating.webp",
+      "Clinician reviewing a model risk rating and evaluation scorecard before release.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/responsible-ai-framework",
+      "responsible-ai-framework-responsible-ai-incident-response-loop.webp",
+      "Responsible AI incident response loop from detection to post-mortem and improvement.",
+      "1600 / 1067",
+    ),
+  ],
   "/results/case-studies/": [
     // [0] hero
     studioImg(

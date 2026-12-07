@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/who-we-help/hospitals-and-health-systems/private-ai/": [
+    // [0] hero
+    studioImg(
+      "who-we-help/hospitals-and-health-systems/private-ai",
+      "on-premise-ai-for-medical.webp",
+      "Hospital server room with owned on-premise AI hardware racks at dusk.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "who-we-help/hospitals-and-health-systems/private-ai",
+      "on-premise-ai-for-medical-hospital-team-reviewing-vendor-diagram.webp",
+      "Hospital team reviewing a vendor diagram during a service-line meeting.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "who-we-help/hospitals-and-health-systems/private-ai",
+      "on-premise-ai-for-medical-comparison-workloads-suitable-owned.webp",
+      "Comparison of workloads suitable for owned compute versus external tools.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "who-we-help/hospitals-and-health-systems/private-ai",
+      "on-premise-ai-for-medical-hands-marking-fields-during-hospital.webp",
+      "Hands marking fields during a hospital acquisition audit sequence.",
+      "1600 / 1067",
+    ),
+  ],
   "/ai-edge/open-source/": [
     // [0] hero
     studioImg(

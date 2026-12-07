@@ -734,6 +734,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/hipaa-compliant-ai-scribes-behavioral-health", file: "resources/hipaa-compliant-ai-scribes-behavioral-health.md" },
     { href: "/resources/best-on-premise-agentic-ai-platform", file: "resources/best-on-premise-agentic-ai-platform.md" },
     { href: "/resources/ai-server-sizing-guide", file: "resources/ai-server-sizing-guide.md" },
+    { href: "/resources/sovereign-ai", file: "resources/sovereign-ai.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

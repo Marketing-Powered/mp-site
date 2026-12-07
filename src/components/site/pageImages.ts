@@ -86,6 +86,22 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/sovereign-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/sovereign-ai",
+      "sovereign-ai.webp",
+      "Hands applying color-coded classification labels to folders in a healthcare office.",
+      "1600 / 1067",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/sovereign-ai",
+      "sovereign-ai-comparison-chart-four-deployment-models.webp",
+      "Comparison chart of four deployment models showing control, cost, utilization and exit options for owned AI.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/ai-server-sizing-guide/": [
     // [0] hero
     studioImg(

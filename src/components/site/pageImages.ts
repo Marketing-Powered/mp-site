@@ -86,6 +86,15 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/who-we-help/behavioral-health/private-ai/": [
+    // [0] hero
+    studioImg(
+      "who-we-help/behavioral-health/private-ai",
+      "ai-for-behavioral-health.webp",
+      "Private AI architecture with data boundary, redaction, RAG, and staff-only copilots.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/private-ai/": [
     // [0] hero
     studioImg(

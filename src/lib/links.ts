@@ -489,6 +489,7 @@ const VALID = new Set<string>([
   "/who-we-help/collagen-peptide-supplement-brands",
   "/who-we-help/hospitals-and-health-systems/private-ai",
   "/resources/private-ai",
+  "/who-we-help/behavioral-health/private-ai",
 ]);
 
 const REMAP: Record<string, string> = {

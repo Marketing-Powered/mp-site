@@ -475,6 +475,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/who-we-help/behavioral-health/dual-diagnosis", file: "who-we-help/behavioral-health/dual-diagnosis.md" },
     { href: "/who-we-help/behavioral-health/detox-centers", file: "who-we-help/behavioral-health/detox-centers.md" },
     { href: "/who-we-help/behavioral-health/iop-php", file: "who-we-help/behavioral-health/iop-php.md" },
+    { href: "/who-we-help/behavioral-health/private-ai", file: "who-we-help/behavioral-health/private-ai.md" },
   ],
   "who-we-help/mental-health.md": [
     { href: "/who-we-help/mental-health/outpatient-clinics", file: "who-we-help/mental-health/outpatient-clinics.md" },

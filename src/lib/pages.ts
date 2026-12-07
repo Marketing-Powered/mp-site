@@ -737,6 +737,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/sovereign-ai", file: "resources/sovereign-ai.md" },
     { href: "/resources/ai-vendor-baa-checklist", file: "resources/ai-vendor-baa-checklist.md" },
     { href: "/resources/private-ai-voice-agent", file: "resources/private-ai-voice-agent.md" },
+    { href: "/resources/open-weight-vs-closed-models", file: "resources/open-weight-vs-closed-models.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

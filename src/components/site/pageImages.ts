@@ -86,6 +86,15 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/open-weight-vs-closed-models/": [
+    // [0] hero
+    studioImg(
+      "resources/open-weight-vs-closed-models",
+      "open-weight-vs-closed-models.webp",
+      "Ten-step numbered diagram of model evaluation process for regulated workflows.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/private-ai-voice-agent/": [
     // [0] hero
     studioImg(

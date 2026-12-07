@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/best-on-premise-agentic-ai-platform/": [
+    // [0] hero
+    studioImg(
+      "resources/best-on-premise-agentic-ai-platform",
+      "best-agentic-ai-platform-we-can-run-on-premises.webp",
+      "Hospital server room entrance showing on-premises hardware boundary at dusk.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/best-on-premise-agentic-ai-platform",
+      "best-agentic-ai-platform-we-can-run-on-premises-comparison-five-premises-agent-platform.webp",
+      "Comparison of five on-premises agent platform requirements against three stakeholder roles.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/best-on-premise-agentic-ai-platform",
+      "best-agentic-ai-platform-we-can-run-on-premises-printed-license-agreement-firewall-rules.webp",
+      "Printed license agreement and firewall rules documents on a procurement meeting table.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/best-on-premise-agentic-ai-platform",
+      "best-agentic-ai-platform-we-can-run-on-premises-6-step-process-diagram-proving-tool.webp",
+      "6-step process diagram for proving tool calling on internal systems.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/hipaa-compliant-ai-scribes-behavioral-health/": [
     // [0] hero
     studioImg(

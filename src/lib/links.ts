@@ -498,6 +498,7 @@ const VALID = new Set<string>([
   "/resources/private-ai-chatbot",
   "/resources/sovereign-ai-server",
   "/tools/ai-server-tco-calculator",
+  "/resources/healthcare-data-sovereignty",
 ]);
 
 const REMAP: Record<string, string> = {

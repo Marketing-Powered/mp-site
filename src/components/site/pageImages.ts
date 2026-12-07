@@ -86,6 +86,15 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/healthcare-data-sovereignty/": [
+    // [0] hero
+    studioImg(
+      "resources/healthcare-data-sovereignty",
+      "healthcare-data-sovereignty.webp",
+      "Healthcare IT team reviewing secure on-prem systems and data flow map.",
+      "16 / 9",
+    ),
+  ],
   "/tools/ai-server-tco-calculator/": [
     // [0] hero
     studioImg(

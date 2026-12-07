@@ -86,6 +86,29 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/private-ai-server/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-server",
+      "private-ai-server.webp",
+      "IT team reviewing a private AI server runbook in a secure server room.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/private-ai-server",
+      "private-ai-server-infrastructure-engineer-measuring-server.webp",
+      "Infrastructure engineer measuring server rack space during private AI server sizing.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/private-ai-server",
+      "private-ai-server-diagram-private-ai-server-stack-data-rag.webp",
+      "Diagram of a private AI server stack with data, RAG, model inference, and admin boundary.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/ai-model-risk-management-healthcare/": [
     // [0] hero
     studioImg(

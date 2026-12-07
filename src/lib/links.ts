@@ -500,6 +500,7 @@ const VALID = new Set<string>([
   "/tools/ai-server-tco-calculator",
   "/resources/healthcare-data-sovereignty",
   "/resources/ai-model-risk-management-healthcare",
+  "/resources/private-ai-server",
 ]);
 
 const REMAP: Record<string, string> = {

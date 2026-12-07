@@ -2208,22 +2208,22 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     // [0] hero
     studioImg(
       "services/peptide-merchant-center-remediation",
-      "peptide-merchant-center-suspension-help.webp",
-      "Clean glass cosmetic dropper bottles and boxed supplements arranged on warehouse staging shelves in morning light.",
+      "peptide-merchant-center-remediation.webp",
+      "Holographic dark-mode Merchant Center remediation dashboard with neon data ribbons and frosted glass UI elements.",
       "7 / 4",
     ),
     // [1] section image
     studioImg(
       "services/peptide-merchant-center-remediation",
-      "peptide-merchant-center-suspension-help-two-column-comparison-diagram.webp",
-      "A two-column comparison diagram illustrating account-level versus item-level policy issue classification paths.",
+      "peptide-merchant-center-remediation-infographic-item-policy-ledger-showing.webp",
+      "Infographic of item-to-policy ledger showing four fields for separating account and item issues in Merchant Center.",
       "3 / 2",
     ),
     // [2] section image
     studioImg(
       "services/peptide-merchant-center-remediation",
-      "peptide-merchant-center-suspension-help-hands-fabric-gloves-placing-unbranded.webp",
-      "Hands in fabric gloves placing an unbranded cosmetic bottle into a sorting crate on a clean aluminum workbench.",
+      "peptide-merchant-center-remediation-diagram-showing-honest-sku-decision.webp",
+      "Diagram showing honest SKU decision process to correct, exclude or escalate products before review request.",
       "3 / 2",
     ),
   ],
@@ -2391,29 +2391,8 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/peptide-marketing-claims-review",
       "peptide-marketing-claims-review.webp",
-      "A bound claims audit dossier rests open on an oak table in morning light.",
+      "Wide exterior view of a modern medical specialty clinic building with glass entry doors illuminated at dusk.",
       "7 / 4",
-    ),
-    // [1] section image
-    studioImg(
-      "services/peptide-marketing-claims-review",
-      "peptide-marketing-claims-review-campaign-storyboard-sheets-packaging.webp",
-      "Campaign storyboard sheets and packaging proofs grouped inside boundary lines on a workbench.",
-      "3 / 2",
-    ),
-    // [2] section image
-    studioImg(
-      "services/peptide-marketing-claims-review",
-      "peptide-marketing-claims-review-vertical-four-tier-diagram-ranking.webp",
-      "A vertical four-tier diagram ranking claims corrections from treatment claims down to imprecise wording.",
-      "3 / 2",
-    ),
-    // [3] section image
-    studioImg(
-      "services/peptide-marketing-claims-review",
-      "peptide-marketing-claims-review-metal-archive-shelving-holding-organized.webp",
-      "Metal archive shelving holding organized file boxes in an administrative records room.",
-      "3 / 2",
     ),
   ],
   "/services/peptide-ad-policy-monitoring/": [
@@ -2450,22 +2429,29 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     // [0] hero
     studioImg(
       "services/peptide-marketing-eligibility-audit",
-      "peptide-marketing-compliance-audit.webp",
-      "Amber laboratory serum vials in a stainless steel inspection tray on a clean receiving counter in morning light.",
+      "peptide-marketing-eligibility-audit.webp",
+      "A compliance audit binder rests on a stainless steel counter outside a sterile cleanroom facility corridor.",
       "7 / 4",
     ),
     // [1] section image
     studioImg(
       "services/peptide-marketing-eligibility-audit",
-      "peptide-marketing-compliance-audit-hand-nitrile-glove-places-archival.webp",
-      "A hand in a nitrile glove places an archival divider tab into an open metal file drawer.",
+      "peptide-marketing-eligibility-audit-five-organized-document-folders-blue.webp",
+      "Five organized document folders with blue spine tabs sit aligned on a stone credenza in a brightly lit corridor.",
       "3 / 2",
     ),
     // [2] section image
     studioImg(
       "services/peptide-marketing-eligibility-audit",
-      "peptide-marketing-compliance-audit-illustrative-diagram-showing-peptide.webp",
-      "Illustrative diagram showing peptide offer and channel review feeding into proceed, remediate, exclude or specialist-review outcomes.",
+      "peptide-marketing-eligibility-audit-horizontal-four-box-diagram-detailing.webp",
+      "A horizontal four-box diagram detailing the audit action decisions Proceed, Remediate, Exclude, and Specialist Review.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "services/peptide-marketing-eligibility-audit",
+      "peptide-marketing-eligibility-audit-secure-server-enclosure-rack-stands.webp",
+      "A secure server enclosure rack stands in a clean, modern technology facility room with status lighting.",
       "3 / 2",
     ),
   ],

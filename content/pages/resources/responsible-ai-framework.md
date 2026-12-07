@@ -17,7 +17,7 @@ PAGE COPY
 
 Responsible AI framework for regulated marketing and operations
 A responsible ai framework is the operating system a regulated organization runs across data, models, people, and decisions. The work is a set of roles, gates, and logs that keep protected information in bounds and let marketing and operations ship work compliance can audit. A principles document that nobody runs does not meet that test.
-[CTA] Request a Free Audit → /get-started/request-an-audit
+[CTA] Request a Free Audit → /get-started/request-an-audit/
 What a responsible AI framework covers
 On a hospital marketing floor, the failure rarely starts in a board paper. A coordinator pastes a service-line draft into a consumer chatbot to "clean the tone." An intake lead tests a public model with a call note that still contains a first name, a city, and a diagnosis hint. A media buyer uploads a customer file to an unsanctioned copy tool because the approved path is slow. None of those tools is on the inventory. None of the prompts is logged. By the time IT hears about it, the data has already moved.
 That pattern is shadow AI. It shows up in hospitals, behavioral health networks, law firms, and other regulated operators for the same reason: people are trying to finish work, and the approved path is unclear. A responsible AI framework closes that gap. It defines which work may use a model, which data may enter it, who may approve the output, and what evidence must exist before anything is published or sent to a patient, family member, or prospect.

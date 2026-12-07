@@ -17,7 +17,7 @@ PAGE COPY
 
 Local LLM hardware: sizing GPUs, memory, and storage
 Operators who need private inference should treat local llm hardware as a capacity plan, not a parts list. Memory capacity decides whether the model and its context fit, and memory bandwidth decides how fast tokens return. This guide shows how to size GPUs, unified memory, and storage before capital is committed.
-[CTA] Request a Free Audit → /get-started/request-an-audit
+[CTA] Request a Free Audit → /get-started/request-an-audit/
 Why regulated operators leave rented model APIs
 A CIO and an IT director at a multi-site health system sit with last quarter's model-API invoice. The same prompts that draft intake notes, route calls, and summarize referral packets have left the building. Each new office adds seats. The invoice moves with token volume, and latency moves with whatever the provider is doing that hour.
 That pattern is not limited to clinical networks. Hospitals, law firms, and professional-service groups hit the same split: the workflow is internal, and the compute is rented. A hosted endpoint receives the prompt. If that endpoint creates, receives, maintains, or transmits electronic protected health information, HHS treats the cloud service provider as a business associate, even when the provider stores only encrypted data and does not hold the key. A business associate agreement is required before that use, and the provider still has Security Rule duties. [HHS guidance on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)
@@ -73,4 +73,4 @@ Quantization stores weights in fewer bits so a larger model fits in less memory,
 ### Is owned local hardware fully HIPAA compliant out of the box?
 No. A server purchase does not complete a HIPAA program. The Security Rule lets a covered entity or business associate choose measures that fit its size, infrastructure, cost, and risks, and it still requires those safeguards for electronic protected health information the entity creates, receives, maintains, or transmits. [45 CFR 164.306](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.306) Local inference can keep a given prompt off a third-party model API. The host still needs access control, audit logging, physical protection, and a risk analysis. If a cloud service still stores or processes that information, HHS still expects a business associate agreement.
 If the sizing sheet, the invoice, and the data boundary need a second set of eyes, book time with an operator who already runs private inference beside paid media and intake measurement.
-[CTA] Book a call on private AI infrastructure → /get-started/request-an-audit
+[CTA] Book a call on private AI infrastructure → /get-started/request-an-audit/

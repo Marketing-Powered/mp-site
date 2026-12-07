@@ -16,7 +16,7 @@ PAGE COPY
 
 AI Vendor BAA Checklist: Questions to Ask Before Signing
 A hipaa compliant ai baa is a contract, not a product label. It has to bind prompts, logs, hosting, training rights, subprocessors, and incident duties to named controls before protected health information moves. If a control is not in the agreement or its exhibits, treat it as absent.
-[CTA] Request a Free Audit → /get-started/request-an-audit
+[CTA] Request a Free Audit → /get-started/request-an-audit/
 Set the scope before vendor review
 Start in a working session, not in a security PDF. The operator who owns the workflow, the IT lead who owns the environment, and the compliance lead who owns PHI policy should mark which prompts, files, and logs can carry patient or member data, and which hosting mode is actually on the table.
 ### Ask the vendor

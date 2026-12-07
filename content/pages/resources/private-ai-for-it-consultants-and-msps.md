@@ -17,7 +17,7 @@ PAGE COPY
 
 Private AI solutions for IT consultants and MSPs: architecture and client deployment
 Hospital CIOs and MSP principals hear the same request: put a language model on internal files, then keep those files inside the building. Legal and compliance stop the project when the only ready path is a public API. A private ai solution an it consultant can deploy for clients runs the model on hardware and a network the client can inventory, log, and shut off.
-[CTA] Request a Free Audit → /get-started/request-an-audit
+[CTA] Request a Free Audit → /get-started/request-an-audit/
 Why regulated clients block public AI APIs
 Regulated clients reject public AI APIs because prompts, files, and logs leave the client's network and land on a vendor's systems. If those systems hold electronic protected health information, federal rules treat that vendor as a business associate, and using the service to maintain ePHI without an agreement violates the HIPAA Rules.
 Picture a quarterly architecture review in a hospital or multi-location medical group. The MSP engineer has a working demo. The privacy officer has the vendor's security questionnaire. Two lines get marked: where prompts are processed, and whether customer content is retained or used to train a shared model. The project stops there, not because the model failed a writing test, but because nobody can draw the data boundary on one diagram.
@@ -118,4 +118,4 @@ Yes. HHS states that a cloud provider maintaining encrypted ePHI is a business a
 ### What should the managed agreement say about the model?
 It should say who owns the data, that client text is not used to train a shared model, which subprocessors exist, where logs and backups live, who holds keys, how long logs are kept, how model versions change, how fast the client is told of a suspected incident, and how data is returned or destroyed at exit. Pair that exhibit with the business associate agreement when ePHI is in scope. Availability and restore expectations should be numbers the client sets from its own contingency plan, not a figure copied from a marketing page.
 Operators who want to scope a first workflow, a hosting pattern, and the agreement exhibits can use a working session rather than a tool tour.
-[CTA] Book a call on private AI deployment → /get-started/request-an-audit
+[CTA] Book a call on private AI deployment → /get-started/request-an-audit/

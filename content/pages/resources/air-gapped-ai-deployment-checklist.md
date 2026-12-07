@@ -17,7 +17,7 @@ PAGE COPY
 
 Air-Gapped AI Deployment Checklist
 An air-gapped AI deployment puts strict physical and logical walls between sensitive records and external networks. This checklist walks IT directors, security leads, and healthcare operators through boundary design, offline model operations, access controls, and production readiness gates. Every section closes with a testable acceptance check so security, IT, and business owners agree on what done means.
-[CTA] Request a Free Audit → /get-started/request-an-audit
+[CTA] Request a Free Audit → /get-started/request-an-audit/
 1. What air-gapped AI means and when you need it
 An air-gapped AI deployment runs compute, storage, and model inference on hardware with no direct route to the public internet. Data enters and exits only through audited physical transfer or one-way hardware gateways. Regulated organizations choose this architecture when data sovereignty, third-party vendor risk, and operational predictability outweigh the speed of cloud software.
 Not every workload warrants full physical isolation. Before CIOs, CISOs, legal counsel, and clinical or operations leaders commit capital to locked server racks, they need a shared comparison against isolated cloud networks and standard software.
@@ -95,4 +95,4 @@ Rushing from a lab prototype to organization-wide adoption hides capacity bottle
 * Incident playbooks and decommissioning: Maintain rehearsed response procedures for suspected data exposure or corrupted indexes, plus a media sanitization policy for retired hardware.
 Acceptance test: Run a cross-functional tabletop incident drill and complete a formal pilot exit review against your original scope charter before approving full production rollout.
 Standing up private AI on owned infrastructure requires tight alignment between security architecture, offline engineering, and operational economics. If your team wants an independent technical review of an existing environment or architecture plan, you can [request an AI infrastructure audit](/get-started/request-an-audit/) before committing capital.
-[CTA] Book a call to scope your air-gapped AI deployment → /get-started/request-an-audit
+[CTA] Book a call to scope your air-gapped AI deployment → /get-started/request-an-audit/

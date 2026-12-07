@@ -17,7 +17,7 @@ PAGE COPY
 
 On-premise AI for banks and credit unions
 A credit officer does not need a language model to know that a loan file is sensitive. The live question, for anyone comparing on premise ai for banks, is whether that file, a transaction history, or a customer's nonpublic information should leave the building to get a draft, a summary, or a search result. Private inference is the architectural answer: the weights, the runtime, and the prompts stay inside a boundary the institution already controls.
-[CTA] Request a Free Audit → /get-started/request-an-audit
+[CTA] Request a Free Audit → /get-started/request-an-audit/
 Why cloud AI fails a bank security review
 Public cloud model APIs create a vendor event every time a prompt leaves the bank. If that prompt contains nonpublic personal information, the institution has to treat the vendor as a party that processes customer information, with due diligence, a contract, and monitoring. A vendor-hosted private cloud does not remove that duty.
 Picture the review that actually happens. A CISO, a credit administrator, and a vendor manager sit down with one commercial file and one consumer application. The proposed workflow would paste borrower income, account numbers, and a transaction history into a public endpoint so a model can summarize the file. The security question is not whether the summary is useful. It is where the prompt is logged, who else can see it, whether the vendor may use it to train a model, and which subprocessors sit behind the endpoint.
@@ -89,4 +89,4 @@ No. A vendor private cloud remains a third-party environment unless the institut
 Start with internal policy search and draft support on records staff already may see, with a person accountable for any credit, member, or filing decision. Keep raw customer files off public endpoints while that first workload is proven.
 ### Do credit unions use the same information security booklet?
 Yes. The FFIEC Information Security booklet defines financial institution to include credit unions, and it points to the NCUA standards at 12 CFR 748, appendix A, as well as the banking-agency standards ([FFIEC, Information Security introduction](https://ithandbook.ffiec.gov/it-booklets/information-security/introduction/)). Confirm the charter and the appendix before writing the program note.
-[CTA] Book an infrastructure strategy call → /get-started/request-an-audit
+[CTA] Book an infrastructure strategy call → /get-started/request-an-audit/

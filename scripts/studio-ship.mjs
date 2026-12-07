@@ -367,7 +367,7 @@ export function heroLayout(out, warnings = []) {
 /** A button label from the brief's CTA note: "Conversion: local visibility review (book a call)" -> "Request a local visibility review". */
 export function ctaLabel(note) {
   const label = String(note || '').split(/[.(\n;]/)[0].replace(/^\s*(?:primary\s+|secondary\s+)?(?:cta|conversion|goal|action|offer)\s*[:\-–]\s*/i, '').replace(/\s+/g, ' ').trim();
-  if (!label || label.split(' ').length > 6 || !/audit|review|assessment|consult|call|plan/i.test(label)) return 'Request a Free Audit';
+  if (!label || /^(?:\/|https?:)/i.test(label) || label.split(' ').length > 6 || !/audit|review|assessment|consult|call|plan/i.test(label)) return 'Request a Free Audit';
   const lower = label.charAt(0).toLowerCase() + label.slice(1).replace(/\b([A-Z])([a-z]+)/g, (m, a, b) => a.toLowerCase() + b);
   return /^(request|get|book|start|schedule|claim)\b/i.test(label) ? label.charAt(0).toUpperCase() + lower.slice(1) : `Request a${/^[aeiou]/i.test(lower) ? 'n' : ''} ${lower}`;
 }

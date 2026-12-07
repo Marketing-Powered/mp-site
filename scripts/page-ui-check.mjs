@@ -86,7 +86,7 @@ function inspect() {
   return out;
 }
 
-const browser = await chromium.launch();
+const browser = await chromium.launch({ executablePath: process.env.STUDIO_CHROMIUM_EXECUTABLE || undefined });
 mkdirSync(SHOTS, { recursive: true });
 let failed = 0;
 const report = [];

@@ -2429,22 +2429,29 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     // [0] hero
     studioImg(
       "services/peptide-marketing-eligibility-audit",
-      "peptide-marketing-compliance-audit.webp",
-      "Amber laboratory serum vials in a stainless steel inspection tray on a clean receiving counter in morning light.",
+      "peptide-marketing-eligibility-audit.webp",
+      "A compliance audit binder rests on a stainless steel counter outside a sterile cleanroom facility corridor.",
       "7 / 4",
     ),
     // [1] section image
     studioImg(
       "services/peptide-marketing-eligibility-audit",
-      "peptide-marketing-compliance-audit-hand-nitrile-glove-places-archival.webp",
-      "A hand in a nitrile glove places an archival divider tab into an open metal file drawer.",
+      "peptide-marketing-eligibility-audit-five-organized-document-folders-blue.webp",
+      "Five organized document folders with blue spine tabs sit aligned on a stone credenza in a brightly lit corridor.",
       "3 / 2",
     ),
     // [2] section image
     studioImg(
       "services/peptide-marketing-eligibility-audit",
-      "peptide-marketing-compliance-audit-illustrative-diagram-showing-peptide.webp",
-      "Illustrative diagram showing peptide offer and channel review feeding into proceed, remediate, exclude or specialist-review outcomes.",
+      "peptide-marketing-eligibility-audit-horizontal-four-box-diagram-detailing.webp",
+      "A horizontal four-box diagram detailing the audit action decisions Proceed, Remediate, Exclude, and Specialist Review.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "services/peptide-marketing-eligibility-audit",
+      "peptide-marketing-eligibility-audit-secure-server-enclosure-rack-stands.webp",
+      "A secure server enclosure rack stands in a clean, modern technology facility room with status lighting.",
       "3 / 2",
     ),
   ],

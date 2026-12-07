@@ -86,6 +86,556 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/guides/ai-discovery-optimization-what-replaces-traditional-seo/": [
+    // [0] hero
+    studioImg(
+      "resources/open-weight-vs-closed-models",
+      "open-weight-vs-closed-models.webp",
+      "Three colleagues review source documents around a table.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/on-premise-ai-for-financial-services/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-for-financial-services",
+      "on-premise-ai-for-banks.webp",
+      "Secure bank data center server room with owned compute hardware racks.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-for-financial-services",
+      "on-premise-ai-for-banks-physical-loan-file-folder-redacted.webp",
+      "Physical loan file folder with redacted financial documents on a table in a bank room.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-for-financial-services",
+      "on-premise-ai-for-banks-four-stage-horizontal-flow-diagram.webp",
+      "Four-stage horizontal flow diagram showing path to a private AI node.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/air-gapped-ai-deployment-checklist/": [
+    // [0] hero
+    studioImg(
+      "resources/air-gapped-ai",
+      "air-gapped-ai-removable-media-being-scanned-staging.webp",
+      "A removable drive connects to a separate workstation for inspection.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/responsible-ai-framework/": [
+    // [0] hero
+    studioImg(
+      "resources/responsible-ai-framework",
+      "responsible-ai-framework.webp",
+      "Executives from marketing, IT, and compliance reviewing a responsible AI governance checklist.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/responsible-ai-framework",
+      "responsible-ai-framework-diagram-responsible-ai-control-plane.webp",
+      "Diagram of the responsible AI control plane across data, models, people, and decisions.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/responsible-ai-framework",
+      "responsible-ai-framework-clinician-reviewing-model-risk-rating.webp",
+      "Clinician reviewing a model risk rating and evaluation scorecard before release.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/responsible-ai-framework",
+      "responsible-ai-framework-responsible-ai-incident-response-loop.webp",
+      "Responsible AI incident response loop from detection to post-mortem and improvement.",
+      "1600 / 1067",
+    ),
+  ],
+  "/results/case-studies/": [
+    // [0] hero
+    studioImg(
+      "results/case-studies",
+      "case-studies.webp",
+      "Wide exterior photo of a modern healthcare center entrance in soft morning daylight with empty space on the left.",
+      "7 / 4",
+    ),
+    // [1] section image
+    studioImg(
+      "results/case-studies",
+      "case-studies-two-column-infographic-comparing-raw.webp",
+      "Two-column infographic comparing raw lead totals against four evaluation criteria: starting point, measurement period, work performed, and business context.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "results/case-studies",
+      "case-studies-close-up-photograph-hands-holding-blue.webp",
+      "Close-up photograph of hands holding a blue paper audit folder on a dark slate surface.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "results/case-studies",
+      "case-studies-medium-shot-outpatient-health-clinic.webp",
+      "Medium shot of an outpatient health clinic campus walkway lit by pathway bollards at dusk.",
+      "3 / 2",
+    ),
+  ],
+  "/resources/open-weight-vs-closed-models/": [
+    // [0] hero
+    studioImg(
+      "resources/open-weight-vs-closed-models",
+      "open-weight-vs-closed-models.webp",
+      "Ten-step numbered diagram of model evaluation process for regulated workflows.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/private-ai-voice-agent/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-voice-agent",
+      "private-ai-voice-agent.webp",
+      "Reception desk phone and PBX equipment showing the boundary for private voice processing in a healthcare setting.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/private-ai-voice-agent",
+      "private-ai-voice-agent-table-comparing-where-compute-runs-data.webp",
+      "Table comparing where compute runs, data access, IT control, costs, and failure modes between cloud voice wrapper and private voice agent.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/private-ai-voice-agent",
+      "private-ai-voice-agent-empty-hospital-corridor-admissions-phone.webp",
+      "Empty hospital corridor and admissions phone station illustrating telephony to CRM handoff path.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/private-ai-voice-agent",
+      "private-ai-voice-agent-cross-section-diagram-data-control.webp",
+      "Cross-section diagram of data control boundaries showing private compute for intake call audio, transcripts and records.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/ai-vendor-baa-checklist/": [
+    // [0] hero
+    studioImg(
+      "resources/ai-vendor-baa-checklist",
+      "hipaa-compliant-ai-baa.webp",
+      "Hospital IT, compliance and operations leaders reviewing a printed data flow diagram in a meeting room.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ai-vendor-baa-checklist",
+      "hipaa-compliant-ai-baa-decision-flow-diagram-showing-when-baa.webp",
+      "Decision flow diagram showing when a BAA is likely required based on PHI handling.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ai-vendor-baa-checklist",
+      "hipaa-compliant-ai-baa-hand-pointing-highlighted-clause-printed.webp",
+      "Hand pointing to highlighted clause on a printed contract regarding training rights.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/ai-vendor-baa-checklist",
+      "hipaa-compliant-ai-baa-hospital-security-staff-reviewing-server.webp",
+      "Hospital security and IT staff reviewing server rack and access logs in a data center.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/sovereign-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/data-sovereignty-solutions",
+      "data-sovereignty-solutions-for-business-conference-room-table-quarterly-review.webp",
+      "Readiness and governance papers sit on a conference room table.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/ai-server-sizing-guide/": [
+    // [0] hero
+    studioImg(
+      "resources/ai-server-sizing-guide",
+      "ai-server-hardware.webp",
+      "How to size an AI server: hardware specs for models, users, and concurrency",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ai-server-sizing-guide",
+      "ai-server-hardware-image-02-infographic-what-specifications.webp",
+      "Image 02 · Infographic · What specifications an AI server needs",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ai-server-sizing-guide",
+      "ai-server-hardware-image-03-photo-calculate-vram-concurrent.webp",
+      "Image 03 · Photo · Calculate VRAM for concurrent users",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/ai-server-sizing-guide",
+      "ai-server-hardware-image-04-photo-match-hardware-regulated.webp",
+      "Image 04 · Photo · Match hardware to the regulated workload",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/best-on-premise-agentic-ai-platform/": [
+    // [0] hero
+    studioImg(
+      "resources/best-on-premise-agentic-ai-platform",
+      "best-agentic-ai-platform-we-can-run-on-premises.webp",
+      "Hospital server room entrance showing on-premises hardware boundary at dusk.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/best-on-premise-agentic-ai-platform",
+      "best-agentic-ai-platform-we-can-run-on-premises-comparison-five-premises-agent-platform.webp",
+      "Comparison of five on-premises agent platform requirements against three stakeholder roles.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/best-on-premise-agentic-ai-platform",
+      "best-agentic-ai-platform-we-can-run-on-premises-printed-license-agreement-firewall-rules.webp",
+      "Printed license agreement and firewall rules documents on a procurement meeting table.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/best-on-premise-agentic-ai-platform",
+      "best-agentic-ai-platform-we-can-run-on-premises-6-step-process-diagram-proving-tool.webp",
+      "6-step process diagram for proving tool calling on internal systems.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/hipaa-compliant-ai-scribes-behavioral-health/": [
+    // [0] hero
+    studioImg(
+      "resources/hipaa-compliant-ai-scribes-behavioral-health",
+      "hipaa-compliant-ai-medical-scribe.webp",
+      "Clinician reviewing a printed session note in an empty behavioral health office.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-scribes-behavioral-health",
+      "hipaa-compliant-ai-medical-scribe-desk-phone-intake-folders-behavioral.webp",
+      "Desk phone and intake folders in a behavioral health clinic waiting area.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-scribes-behavioral-health",
+      "hipaa-compliant-ai-medical-scribe-six-checks-before-any-pilot-comparison.webp",
+      "Six checks before any pilot comparison table showing vendor answer versus your control for audio path, security rule, retention, subprocessors, training clause and EHR sign-off.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-scribes-behavioral-health",
+      "hipaa-compliant-ai-medical-scribe-empty-chairs-worksheet-ready-review.webp",
+      "Empty chairs and worksheet ready for a review meeting in a conference room.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/air-gapped-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/air-gapped-ai",
+      "air-gapped-ai.webp",
+      "Secure operations team reviewing isolated server rack in healthcare data center",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/air-gapped-ai",
+      "air-gapped-ai-decision-tree-determining-need-air.webp",
+      "Decision tree for determining need for air-gapped AI based on data policy, boundaries and IT capacity",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/air-gapped-ai",
+      "air-gapped-ai-removable-media-being-scanned-staging.webp",
+      "Removable media being scanned in IT staging area for offline governance",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/air-gapped-ai",
+      "air-gapped-ai-comparison-three-integration-patterns.webp",
+      "Comparison of three integration patterns for protecting air-gapped AI",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/data-sovereignty-solutions/": [
+    // [0] hero
+    studioImg(
+      "resources/data-sovereignty-solutions",
+      "data-sovereignty-solutions-for-business.webp",
+      "Hospital network operations room showing CIO, privacy lead, and marketing analytics owner viewing data flow diagram on wall screen.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/data-sovereignty-solutions",
+      "data-sovereignty-solutions-for-business-comparison-table-showing-data-residency.webp",
+      "Comparison table showing data residency, localization, and sovereignty terms, questions answered, and constraint sources.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/data-sovereignty-solutions",
+      "data-sovereignty-solutions-for-business-server-rack-physical-key-lock-access.webp",
+      "Server rack with physical key in lock and access panel in data center.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/data-sovereignty-solutions",
+      "data-sovereignty-solutions-for-business-conference-room-table-quarterly-review.webp",
+      "Conference room table with quarterly review evidence packet folder and open calendar.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/llm-security/": [
+    // [0] hero
+    studioImg(
+      "resources/llm-security",
+      "llm-security.webp",
+      "Security and operations leaders review an AI architecture diagram in a hospital operations room.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/llm-security",
+      "llm-security-diagram-llm-security-surfaces-data.webp",
+      "Diagram of LLM security surfaces with data and network boundaries.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/llm-security",
+      "llm-security-flow-llm-output-through-dlp-redaction.webp",
+      "Flow of LLM output through DLP, redaction, and policy checks.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/llm-security",
+      "llm-security-comparison-public-private-vpc-owned-prem.webp",
+      "Comparison of public, private VPC, and owned on-prem LLM deployments.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/local-llm-hardware/": [
+    // [0] hero
+    studioImg(
+      "resources/ai-server-sizing-guide",
+      "ai-server-hardware-image-03-photo-calculate-vram-concurrent.webp",
+      "Engineers review accelerator hardware and capacity at a server rack.",
+      "1600 / 1067",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/local-llm-hardware",
+      "local-llm-hardware-hands-health-system-leaders-reviewing.webp",
+      "Hands of health system leaders reviewing model API invoice spreadsheet showing token costs.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/local-llm-hardware",
+      "local-llm-hardware-comparison-unified-memory-desk-30b.webp",
+      "Comparison of unified memory desk for 30B models versus multi-GPU rack for 70B concurrent workloads.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/local-llm-hardware",
+      "local-llm-hardware-six-step-process-compare-capital.webp",
+      "Six-step process to compare capital hardware cost against rented API token invoices over 24-36 months.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/private-ai-for-it-consultants-and-msps/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-for-it-consultants-and-msps",
+      "private-ai-solution-an-it-consultant-can-deploy.webp",
+      "Server rack with owned compute hardware in a hospital data center corridor.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/private-ai-for-it-consultants-and-msps",
+      "private-ai-solution-an-it-consultant-can-deploy-two-printed-network-diagrams-showing.webp",
+      "Two printed network diagrams showing data boundaries on a hospital conference table.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/private-ai-for-it-consultants-and-msps",
+      "private-ai-solution-an-it-consultant-can-deploy-comparison-table-showing-public-model.webp",
+      "Comparison table showing public model API versus client-controlled private node on key HIPAA questions.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/private-ai-for-it-consultants-and-msps",
+      "private-ai-solution-an-it-consultant-can-deploy-technician-applying-label-server.webp",
+      "IT technician applying a label to server hardware in a hospital equipment room.",
+      "1600 / 1067",
+    ),
+  ],
+  "/services/healthcare-conversion-rate-optimization/": [
+    // [0] hero
+    studioImg(
+      "services/healthcare-conversion-rate-optimization",
+      "healthcare-conversion-rate-optimization.webp",
+      "Exterior view of a modern healthcare clinic building at twilight with an illuminated glass entrance and concrete walkway.",
+      "7 / 4",
+    ),
+    // [1] section image
+    studioImg(
+      "services/healthcare-conversion-rate-optimization",
+      "healthcare-conversion-rate-optimization-comparison-diagram-showing-multi-week.webp",
+      "Comparison diagram showing multi-week retargeting versus first-touch conversion and pixel tracking versus HIPAA-aware boundaries.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "services/healthcare-conversion-rate-optimization",
+      "healthcare-conversion-rate-optimization-empty-admissions-intake-counter-physical.webp",
+      "An empty admissions intake counter with physical forms, a desk telephone, and a wall clock in a medical clinic.",
+      "3 / 2",
+    ),
+  ],
+  "/resources/hipaa-compliant-ai-phone-agent/": [
+    // [0] hero
+    studioImg(
+      "resources/hipaa-compliant-ai-phone-agent",
+      "hipaa-compliant-ai-phone-agent-for-a-medical.webp",
+      "Ringing desk phone on the front desk of an empty medical office waiting room at dusk.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-phone-agent",
+      "hipaa-compliant-ai-phone-agent-for-a-medical-signed-business-associate-agreement.webp",
+      "Signed Business Associate Agreement document with pen on a wooden clinic desk.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-phone-agent",
+      "hipaa-compliant-ai-phone-agent-for-a-medical-two-column-comparison-tasks-phone-agent.webp",
+      "Two-column comparison of tasks a phone agent should handle versus tasks it should not handle for medical intake.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-phone-agent",
+      "hipaa-compliant-ai-phone-agent-for-a-medical-four-step-process-diagram-showing-how.webp",
+      "Four-step process diagram showing how to deploy private phone intake.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/on-premise-ai-agents/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-agents",
+      "ai-agents-on-premise.webp",
+      "Locked server rack in a data room showing on-premise hardware for private AI agents.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-agents",
+      "ai-agents-on-premise-marketing-manager-intake-coordinator.webp",
+      "Marketing manager, intake coordinator and IT lead standing at a locked server rack in one building.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-agents",
+      "ai-agents-on-premise-comparison-diagram-private-ai-agent.webp",
+      "Comparison diagram of private AI agent tasks versus human responsibilities in daily regulated workflows.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai-agents",
+      "ai-agents-on-premise-four-step-flow-diagram-showing-how.webp",
+      "Four-step flow diagram showing how to deploy self hosted AI agents starting with audit then compute, orchestration and boundary validation.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/hipaa-compliant-ai-chatbot/": [
+    // [0] hero
+    studioImg(
+      "resources/hipaa-compliant-ai-chatbot",
+      "hipaa-compliant-ai-chatbot.webp",
+      "Hospital access center coordinator reviewing callback tasks in morning light.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-chatbot",
+      "hipaa-compliant-ai-chatbot-admissions-counter-ringing-phone.webp",
+      "Admissions counter with ringing phone and callback intake folder at night.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-chatbot",
+      "hipaa-compliant-ai-chatbot-comparison-table-showing-control.webp",
+      "Comparison table showing control differences between public SaaS chatbots and private owned compute.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-chatbot",
+      "hipaa-compliant-ai-chatbot-seven-step-flow-diagram-zero-retention.webp",
+      "Seven-step flow diagram of a zero-retention web intake path.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/healthcare-ai-agents-hipaa/": [
+    // [0] hero
+    studioImg(
+      "resources/healthcare-ai-agents-hipaa",
+      "healthcare-specific-autonomous-ai-agents-hipaa.webp",
+      "Empty admissions desk at a behavioral health location with ringing phone and intake forms.",
+      "16 / 9",
+    ),
+  ],
+  "/resources/private-ai-server/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-server",
+      "best-on-premise-ai-server.webp",
+      "IT staff inspect a server rack in a controlled data center.",
+      "16 / 9",
+    ),
+  ],
   "/resources/ai-model-risk-management-healthcare/": [
     // [0] hero
     studioImg(
@@ -10392,16 +10942,6 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
       "3 / 2",
     ),
   ],
-
-  "/resources/guides/ai-discovery-optimization-what-replaces-traditional-seo/": std4(
-    "resources/guides/ai-discovery-optimization-what-replaces-traditional-seo",
-    [
-      "The age of AI discovery is here: move beyond rankings to being cited and recommended",
-      "Moving beyond traditional SEO: from ranking on page one to being cited, referenced, and recommended through AI discovery optimization",
-      "Implementing your AI discovery optimization strategy: visibility audit, entity strategy, brand entities, AI-readable content, original research, topical authority, and monitoring",
-      "AI discovery optimization data and insights: the shift from rankings to citations, content composition for citation, and measured brand-entity impact",
-    ],
-  ),
 
   /* ---- Resources cluster (final wave) ---- */
 

@@ -1,6 +1,9 @@
 name: Studio website builder
 
 on:
+  push:
+    branches: [main]
+    paths: [scripts/studio-release.json]
   workflow_dispatch:
     inputs:
       mode:
@@ -96,7 +99,7 @@ jobs:
           path: .studio-ship/shots/
           retention-days: 3
   report:
-    if: inputs.mode == 'report' && github.ref == 'refs/heads/main'
+    if: (github.event_name == 'push' || inputs.mode == 'report') && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

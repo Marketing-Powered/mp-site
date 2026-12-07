@@ -3,6 +3,8 @@ import Reveal from "@/components/Reveal";
 import PageShell from "@/components/site/PageShell";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import CtaBand from "@/components/site/CtaBand";
+import ImageSlot from "@/components/site/ImageSlot";
+import { pageImages } from "@/components/site/pageImages";
 import { serif, mono } from "@/components/site/theme";
 import { Kicker, GoldRule, PrimaryCta, RichText } from "@/components/site/ui";
 
@@ -110,27 +112,32 @@ const FOUNDER_HISTORY: CaseEntry = {
 };
 
 export default function Page() {
+  const [heroImage, recordImage, agencyImage, founderImage] = pageImages("/results/case-studies/");
+
   return (
     <PageShell>
       <section className="relative z-10 mx-auto max-w-7xl px-6 pb-14 pt-12 lg:px-12 lg:pt-16">
         <Breadcrumbs url="/results/case-studies" current="Case Studies" />
-        <div className="mt-8 max-w-3xl">
-          <Kicker>Results</Kicker>
-          <h1
-            className="text-[clamp(2.3rem,5vw,4.2rem)] leading-[1.0]"
-            style={{ fontFamily: serif, fontWeight: 400, letterSpacing: "-0.02em" }}
-          >
-            Case studies and results
-          </h1>
-          <p className="mt-7 max-w-2xl text-[clamp(1rem,1.3vw,1.18rem)] leading-relaxed text-white/55">
-            This page lists approved cases only. Each entry states who did the work, the dates,
-            the baseline, the metric definition, the comparison period, the scope, and the
-            limitations. Nothing is published here until the record is complete and public use
-            is approved.
-          </p>
-          <div className="mt-9">
-            <PrimaryCta href="/company/contact">Request a strategy call</PrimaryCta>
+        <div className="mt-8 grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
+          <div>
+            <Kicker>Results</Kicker>
+            <h1
+              className="text-[clamp(2.3rem,5vw,4.2rem)] leading-[1.0]"
+              style={{ fontFamily: serif, fontWeight: 400, letterSpacing: "-0.02em" }}
+            >
+              Case studies and results
+            </h1>
+            <p className="mt-7 max-w-2xl text-[clamp(1rem,1.3vw,1.18rem)] leading-relaxed text-white/55">
+              This page lists approved cases only. Each entry states who did the work, the dates,
+              the baseline, the metric definition, the comparison period, the scope, and the
+              limitations. Nothing is published here until the record is complete and public use
+              is approved.
+            </p>
+            <div className="mt-9">
+              <PrimaryCta href="/company/contact">Request a strategy call</PrimaryCta>
+            </div>
           </div>
+          {heroImage && <ImageSlot label="Case studies hero" {...heroImage} sizes="(max-width: 1023px) calc(100vw - 48px), 600px" priority />}
         </div>
       </section>
 
@@ -174,6 +181,7 @@ export default function Page() {
             </Reveal>
           ))}
         </div>
+        {recordImage && <ImageSlot label="Case evaluation criteria" {...recordImage} className="mt-10 max-w-2xl" sizes="(max-width: 719px) calc(100vw - 48px), 672px" />}
       </section>
 
       {/* ---------- approved agency cases ---------- */}
@@ -195,6 +203,7 @@ export default function Page() {
             aggregate claims, percentage reductions, or spend totals in place of a case.
           </p>
         </Reveal>
+        {agencyImage && <ImageSlot label="Case evidence review" {...agencyImage} className="mt-10 max-w-2xl" sizes="(max-width: 719px) calc(100vw - 48px), 672px" />}
       </section>
 
       {/* ---------- founder history (prior executive experience) ---------- */}
@@ -234,6 +243,7 @@ export default function Page() {
             behind every engagement.
           </p>
         </Reveal>
+        {founderImage && <ImageSlot label="Healthcare operations illustration" {...founderImage} className="mt-10 max-w-2xl" sizes="(max-width: 719px) calc(100vw - 48px), 672px" />}
       </section>
 
       <CtaBand

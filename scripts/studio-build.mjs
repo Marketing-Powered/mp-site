@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { setTimeout as delay } from 'node:timers/promises';
 import { api, importTask, reimageTask } from './studio-ship.mjs';
 
 const manifestPath = 'scripts/studio-release.json';
@@ -74,14 +75,23 @@ async function report() {
   const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
   const commit = git('rev-parse', 'HEAD');
   if (!idPattern.test(manifest.release) || !manifest.pages?.length) throw new Error('The website checkout has no verifiable Studio release.');
-  const marker = await fetch(`${site}/studio-release.txt?release=${manifest.release}`, { cache: 'no-store', redirect: 'error', signal: AbortSignal.timeout(15000) });
-  if (!marker.ok || (await marker.text()).trim() !== manifest.release) throw new Error('This Studio release is not live on the production domain yet.');
+  const deadline = Date.now() + (process.env.GITHUB_EVENT_NAME === 'push' ? 6 * 60_000 : 0);
+  for (;;) {
+    const marker = await fetch(`${site}/studio-release.txt?release=${manifest.release}`, {
+      cache: 'no-store', redirect: 'error', signal: AbortSignal.timeout(15_000),
+    }).then(async (response) => response.ok && (await response.text()).trim() === manifest.release).catch(() => false);
+    if (marker) break;
+    if (Date.now() >= deadline) throw new Error('This Studio release is not live on the production domain yet.');
+    await delay(10_000);
+  }
   let done = 0;
   for (const { id, route } of manifest.pages) {
     if (!idPattern.test(id) || !routePattern.test(route)) throw new Error('Invalid release manifest entry.');
     const url = `${site}${route}`;
     const page = await fetch(url, { cache: 'no-store', redirect: 'error', signal: AbortSignal.timeout(15000) });
     if (!page.ok || !page.headers.get('content-type')?.includes('text/html')) throw new Error(`${route} did not return live HTML.`);
+    const html = await page.text();
+    if (!html.includes(`<link rel="canonical" href="${url}"`) || !/<h1\b/.test(html)) throw new Error(`${route} is missing the expected canonical URL or headline.`);
     await api(`/api/ship/${id}/done`, 'POST', { commit, url, notes: `Production release ${manifest.release}` });
     done++;
   }

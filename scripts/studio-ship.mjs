@@ -169,13 +169,22 @@ function registerHub(route, file) {
 }
 function registerImages(route, slots) {
   const rel = 'src/components/site/pageImages.ts'; let s = read(rel);
-  const key = `"${route}/": [`;
+  const key = `  "${route}/": `;
   const dir = route.replace(/^\//, '');
   // studioImg: full-bleed at the file's own aspect ratio (no white artboard, no bands, no crop).
-  const entry = `  ${key}\n${slots.map((x, i) => `    // [${i}] ${i ? 'section image' : 'hero'}\n    studioImg(\n      ${JSON.stringify(dir)},\n      ${JSON.stringify(x.file)},\n      ${JSON.stringify(x.alt)},\n      ${JSON.stringify(x.ratio)},\n    ),`).join('\n')}\n  ],\n`;
-  const existing = s.indexOf(`  ${key}`);
-  if (existing >= 0) { const end = s.indexOf('\n  ],\n', existing) + '\n  ],\n'.length; s = `${s.slice(0, existing)}${entry}${s.slice(end)}`; }
-  else { const open = s.indexOf('{', s.indexOf('const ROUTE_OVERRIDES')) + 2; s = `${s.slice(0, open)}${entry}${s.slice(open)}`; }
+  const entry = `${key}[\n${slots.map((x, i) => `    // [${i}] ${i ? 'section image' : 'hero'}\n    studioImg(\n      ${JSON.stringify(dir)},\n      ${JSON.stringify(x.file)},\n      ${JSON.stringify(x.alt)},\n      ${JSON.stringify(x.ratio)},\n    ),`).join('\n')}\n  ],\n`;
+  const existing = s.indexOf(key);
+  if (existing >= 0) {
+    const value = existing + key.length;
+    const close = s.startsWith('std4(', value) ? '\n  ),\n' : s.startsWith('[', value) ? '\n  ],\n' : '';
+    if (!close) throw new Error(`Unrecognized image registration for ${route}.`);
+    const end = s.indexOf(close, value);
+    if (end === -1) throw new Error(`Cannot replace the existing image registration for ${route}.`);
+    s = `${s.slice(0, existing)}${entry}${s.slice(end + close.length)}`;
+  } else {
+    const open = s.indexOf('{', s.indexOf('const ROUTE_OVERRIDES')) + 2;
+    s = `${s.slice(0, open)}${entry}${s.slice(open)}`;
+  }
   write(rel, s);
 }
 // ---------- images ----------

@@ -2208,22 +2208,22 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     // [0] hero
     studioImg(
       "services/peptide-merchant-center-remediation",
-      "peptide-merchant-center-suspension-help.webp",
-      "Clean glass cosmetic dropper bottles and boxed supplements arranged on warehouse staging shelves in morning light.",
+      "peptide-merchant-center-remediation.webp",
+      "Holographic dark-mode Merchant Center remediation dashboard with neon data ribbons and frosted glass UI elements.",
       "7 / 4",
     ),
     // [1] section image
     studioImg(
       "services/peptide-merchant-center-remediation",
-      "peptide-merchant-center-suspension-help-two-column-comparison-diagram.webp",
-      "A two-column comparison diagram illustrating account-level versus item-level policy issue classification paths.",
+      "peptide-merchant-center-remediation-infographic-item-policy-ledger-showing.webp",
+      "Infographic of item-to-policy ledger showing four fields for separating account and item issues in Merchant Center.",
       "3 / 2",
     ),
     // [2] section image
     studioImg(
       "services/peptide-merchant-center-remediation",
-      "peptide-merchant-center-suspension-help-hands-fabric-gloves-placing-unbranded.webp",
-      "Hands in fabric gloves placing an unbranded cosmetic bottle into a sorting crate on a clean aluminum workbench.",
+      "peptide-merchant-center-remediation-diagram-showing-honest-sku-decision.webp",
+      "Diagram showing honest SKU decision process to correct, exclude or escalate products before review request.",
       "3 / 2",
     ),
   ],

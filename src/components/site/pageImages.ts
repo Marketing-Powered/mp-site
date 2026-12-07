@@ -10964,16 +10964,6 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     ),
   ],
 
-  "/resources/guides/ai-discovery-optimization-what-replaces-traditional-seo/": std4(
-    "resources/guides/ai-discovery-optimization-what-replaces-traditional-seo",
-    [
-      "The age of AI discovery is here: move beyond rankings to being cited and recommended",
-      "Moving beyond traditional SEO: from ranking on page one to being cited, referenced, and recommended through AI discovery optimization",
-      "Implementing your AI discovery optimization strategy: visibility audit, entity strategy, brand entities, AI-readable content, original research, topical authority, and monitoring",
-      "AI discovery optimization data and insights: the shift from rankings to citations, content composition for citation, and measured brand-entity impact",
-    ],
-  ),
-
   /* ---- Resources cluster (final wave) ---- */
 
   // 04 stats graphic carried duplicated/placeholder labels, so three clean

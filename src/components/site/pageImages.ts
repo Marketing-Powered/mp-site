@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/hipaa-compliant-ai-chatbot/": [
+    // [0] hero
+    studioImg(
+      "resources/hipaa-compliant-ai-chatbot",
+      "hipaa-compliant-ai-chatbot.webp",
+      "Hospital access center coordinator reviewing callback tasks in morning light.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-chatbot",
+      "hipaa-compliant-ai-chatbot-admissions-counter-ringing-phone.webp",
+      "Admissions counter with ringing phone and callback intake folder at night.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-chatbot",
+      "hipaa-compliant-ai-chatbot-comparison-table-showing-control.webp",
+      "Comparison table showing control differences between public SaaS chatbots and private owned compute.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-chatbot",
+      "hipaa-compliant-ai-chatbot-seven-step-flow-diagram-zero-retention.webp",
+      "Seven-step flow diagram of a zero-retention web intake path.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/healthcare-ai-agents-hipaa/": [
     // [0] hero
     studioImg(

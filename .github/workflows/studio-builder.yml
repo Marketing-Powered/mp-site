@@ -39,7 +39,7 @@ jobs:
     permissions:
       contents: write
       id-token: write
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -79,6 +79,9 @@ jobs:
           node scripts/page-ui-check.mjs --base http://127.0.0.1:3000 "${routes[@]}"
           git push origin "HEAD:refs/heads/studio-ship/${GITHUB_RUN_ID}"
           printf 'Review branch: `studio-ship/%s`\n' "$GITHUB_RUN_ID" >> "$GITHUB_STEP_SUMMARY"
+      - name: Report a failed build check
+        if: failure() && hashFiles('scripts/studio-release.json') != ''
+        run: node scripts/studio-build.mjs failed
       - uses: actions/upload-artifact@v4
         if: always() && hashFiles('.studio-ship/shots/**/*') != ''
         with:

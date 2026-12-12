@@ -20,8 +20,21 @@ export default function DelayedAdPixels({
 }) {
   const shouldLoad = useDelayedScriptLoad(PIXEL_QUIET_MS, { settleMs: PIXEL_SETTLE_MS });
   const pathname = usePathname();
+  const [linkedInReady, setLinkedInReady] = useState(false);
+  const lastLinkedInPathname = useRef<string | null>(null);
   const [metaReady, setMetaReady] = useState(false);
   const lastTrackedPathname = useRef<string | null>(null);
+
+  // The Insight script sends the initial page visit when it loads. Record
+  // that route so client-side navigation sends only subsequent visits.
+  useEffect(() => {
+    const linkedInWindow = window as Window & { lintrk?: () => void };
+    if (!linkedInReady || !pathname || !linkedInWindow.lintrk) return;
+    if (lastLinkedInPathname.current === pathname) return;
+
+    linkedInWindow.lintrk();
+    lastLinkedInPathname.current = pathname;
+  }, [linkedInReady, pathname]);
 
   // The root layout stays mounted during client-side navigation. Send one
   // PageView for the current route when the delayed pixel starts, and another
@@ -49,6 +62,10 @@ window.lintrk = window.lintrk || function(a,b){(window.lintrk.q=window.lintrk.q|
         id="linkedin-insight-loader"
         src="https://snap.licdn.com/li.lms-analytics/insight.min.js"
         strategy="lazyOnload"
+        onReady={() => {
+          lastLinkedInPathname.current = window.location.pathname;
+          setLinkedInReady(true);
+        }}
       />
       <Script id="meta-pixel" strategy="lazyOnload" onReady={() => setMetaReady(true)}>
         {`!function(f,b,e,v,n,t,s)

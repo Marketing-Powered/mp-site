@@ -1,5 +1,7 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import Script from "next/script";
 import useDelayedScriptLoad from "@/components/useDelayedScriptLoad";
 
@@ -17,6 +19,21 @@ export default function DelayedAdPixels({
   metaPixelId: string;
 }) {
   const shouldLoad = useDelayedScriptLoad(PIXEL_QUIET_MS, { settleMs: PIXEL_SETTLE_MS });
+  const pathname = usePathname();
+  const [metaReady, setMetaReady] = useState(false);
+  const lastTrackedPathname = useRef<string | null>(null);
+
+  // The root layout stays mounted during client-side navigation. Send one
+  // PageView for the current route when the delayed pixel starts, and another
+  // whenever the route changes after that.
+  useEffect(() => {
+    const pixelWindow = window as Window & { fbq?: (event: string, name: string) => void };
+    if (!metaReady || !pathname || !pixelWindow.fbq) return;
+    if (lastTrackedPathname.current === pathname) return;
+
+    pixelWindow.fbq("track", "PageView");
+    lastTrackedPathname.current = pathname;
+  }, [metaReady, pathname]);
 
   if (!shouldLoad) return null;
 
@@ -33,7 +50,7 @@ window.lintrk = window.lintrk || function(a,b){(window.lintrk.q=window.lintrk.q|
         src="https://snap.licdn.com/li.lms-analytics/insight.min.js"
         strategy="lazyOnload"
       />
-      <Script id="meta-pixel" strategy="lazyOnload">
+      <Script id="meta-pixel" strategy="lazyOnload" onReady={() => setMetaReady(true)}>
         {`!function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -42,8 +59,7 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '${metaPixelId}');
-fbq('track', 'PageView');`}
+fbq('init', '${metaPixelId}');`}
       </Script>
     </>
   );

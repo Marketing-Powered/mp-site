@@ -133,8 +133,8 @@ const BIO: { heading: string; paragraphs: string[] }[] = [
   },
 ];
 
-/* Selected external writing, newest first. The first three are the
-   featured cards above the biography. */
+/* Selected external writing, newest first. The first three also appear
+   in the featured cards above the biography. */
 const WRITING: {
   title: string;
   href: string;
@@ -206,6 +206,17 @@ const WRITING: {
     image: "https://i.ytimg.com/vi/6CCWndD6Xx4/maxresdefault.jpg",
   },
 ];
+
+const FEATURED_ARTICLE = {
+  title: "Top 10 Open-Source AI Models of 2026: Comprehensive Review",
+  href: "/top-10-open-source-ai-models-of-2026/",
+  outlet: "Marketing Powered",
+  date: "December 14, 2026",
+  summary:
+    "A practical comparison of leading open-weight models by capability, licensing, cost, and deployment requirements.",
+  image:
+    "/images/articles/top-10-open-source-ai-models-of-2026/top-10-open-source-ai-models-2026-thumbnail.webp",
+};
 
 /* Outbound links to third-party records of appearances and recognition.
    Each item links to the organization's own page or document. */
@@ -326,6 +337,26 @@ function ExternalLink({
   );
 }
 
+function WritingLink({
+  href,
+  className = "",
+  children,
+}: {
+  href: string;
+  className?: string;
+  children: React.ReactNode;
+}) {
+  return href.startsWith("/") ? (
+    <Link href={href} className={className}>
+      {children}
+    </Link>
+  ) : (
+    <ExternalLink href={href} className={className}>
+      {children}
+    </ExternalLink>
+  );
+}
+
 /* Cover image for an external piece. Pieces without a published cover get a
    quiet outlet tile instead of a stock placeholder. */
 function CoverThumb({
@@ -385,7 +416,7 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
 
 export default function AuthorPage() {
   const guides = bylinedGuides();
-  const featured = WRITING.slice(0, 3);
+  const featured = [FEATURED_ARTICLE, ...WRITING.slice(0, 3)];
 
   return (
     <PageShell>
@@ -522,21 +553,21 @@ export default function AuthorPage() {
       {/* ---------- FEATURED WRITING ---------- */}
       <section className="relative z-10 mx-auto max-w-7xl px-6 py-14 lg:px-12">
         <SectionLabel>Featured writing</SectionLabel>
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {featured.map((w, i) => (
             <Reveal
               key={w.href}
               delay={i * 80}
               className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.02] p-5"
             >
-              <ExternalLink href={w.href} className="block">
+              <WritingLink href={w.href} className="block">
                 <CoverThumb
                   src={w.image}
                   title={w.title}
                   outlet={w.outlet}
                   sizes="(max-width: 768px) 92vw, 30vw"
                 />
-              </ExternalLink>
+              </WritingLink>
               <p
                 className="mt-5 text-[11px] uppercase tracking-[0.22em] text-[#0090F0]"
                 style={{ fontFamily: mono }}
@@ -547,17 +578,17 @@ export default function AuthorPage() {
                 className="mt-4 text-[1.2rem] leading-snug text-white"
                 style={{ fontFamily: serif, fontWeight: 500 }}
               >
-                <ExternalLink href={w.href} className="transition-colors hover:text-[#7FCBFF]">
+                <WritingLink href={w.href} className="transition-colors hover:text-[#7FCBFF]">
                   {w.title}
-                </ExternalLink>
+                </WritingLink>
               </h3>
               <p className="mt-3 flex-1 text-[0.95rem] leading-relaxed text-white/60">{w.summary}</p>
-              <ExternalLink
+              <WritingLink
                 href={w.href}
                 className="mt-5 text-[12px] uppercase tracking-[0.18em] text-white/60 transition-colors hover:text-[#7FCBFF]"
               >
-                Read on {w.outlet} →
-              </ExternalLink>
+                {w.href.startsWith("/") ? "Read article" : `Read on ${w.outlet}`} →
+              </WritingLink>
             </Reveal>
           ))}
         </div>

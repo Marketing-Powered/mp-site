@@ -307,8 +307,11 @@ export async function reimageTask(id) {
   return report;
 }
 
-function checkedRoute(value) {
+export function checkedRoute(value) {
   const route = String(value || '').replace(/\/+$/, '');
+  if (/^\/(?:internal|admin|api|private|drafts?|staging|_archive|design(?:-[^/]+)?)(?:\/|$)|^\/_/i.test(route)) {
+    throw new Error('This route is reserved for internal or nonpublic use and cannot be built as a website page.');
+  }
   if (!/^\/[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[a-z0-9]+(?:-[a-z0-9]+)*)*$/.test(route)) throw new Error('The card needs a valid site route.');
   return route;
 }

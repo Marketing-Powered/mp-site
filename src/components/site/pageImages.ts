@@ -10772,6 +10772,25 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     ),
   ],
 
+  "/top-10-open-source-ai-models-of-2026/": [
+    ...[
+      "top-10-open-source-ai-models-2026-thumbnail.webp",
+      "kimi-k31-pro-open-weight-model-2026.webp",
+      "deepseek-v41-flash-open-weight-model-2026.webp",
+      "amazon-ergo-open-weights-model-2026.webp",
+      "glm-5-3-and-glm-5-3-flash-open-weight-models-2026.webp",
+      "qwen4-and-qwen38-local-ai-models-2026.webp",
+      "xiaomi-mimo-v26-pro-multimodal-ai-model-2026.webp",
+      "mistral-large4-and-small4-open-weight-models-2026.webp",
+      "google-gemma4-local-multimodal-model-2026.webp",
+      "meta-muse-glimmer-and-spark-open-models-2026.webp",
+      "ibm-granite-42-enterprise-ai-model-2026.webp",
+    ].map((file) => ({
+      src: `/images/articles/top-10-open-source-ai-models-of-2026/${file}`,
+      alt: file,
+    })),
+  ],
+
   /* ---- Resources cluster ---- */
 
   // Hub (HubPage): only index [1] renders as the "Capabilities Overview".

@@ -154,6 +154,7 @@ const VALID = new Set<string>([
   "/accessibility",
   // migrated legacy pages (organic-traffic SEO pages preserved at original slugs)
   "/top-10-open-source-ai-models-of-2025",
+  "/top-10-open-source-ai-models-of-2026",
   "/sitemap",
   "/search",
   "/areas-we-serve",

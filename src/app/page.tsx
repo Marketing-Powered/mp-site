@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { homeContent as c } from "@/lib/home";
 import { siteContent as s } from "@/lib/content";
 import { SITE_URL } from "@/lib/site";
@@ -487,6 +488,18 @@ export default function HomePage() {
       </section>
 
       {/* ---------- 10 FINAL CALL TO ACTION ---------- */}
+      <section id="recent-articles" className="relative z-10 mx-auto max-w-7xl px-6 py-16 lg:px-12">
+        <h2 className="text-[clamp(2rem,3.6vw,3.2rem)] leading-tight" style={{ fontFamily: serif, fontWeight: 400 }}>Recent Articles</h2>
+        <Link href="/top-10-open-source-ai-models-of-2026/" className="group mt-8 grid overflow-hidden rounded-2xl border border-white/10 bg-white/[0.02] transition-colors hover:border-[#0090F0]/50 md:grid-cols-[280px_1fr]">
+          <Image src="/images/articles/top-10-open-source-ai-models-of-2026/top-10-open-source-ai-models-2026-thumbnail.webp" width={880} height={462} sizes="(max-width: 767px) 100vw, 280px" alt="Top 10 open-source AI models of 2026" className="h-full w-full object-cover" />
+          <span className="flex flex-col justify-center p-7 md:p-9">
+            <span className="text-xs uppercase tracking-[.18em] text-[#7FCBFF]">AI Research · December 14, 2026</span>
+            <span className="mt-3 text-2xl text-white group-hover:text-[#7FCBFF]" style={{ fontFamily: serif }}>Top 10 Open-Source AI Models of 2026: Comprehensive Review</span>
+            <span className="mt-3 text-sm leading-relaxed text-white/60">A practical comparison of licensing, performance, API cost, and self-hosting requirements.</span>
+          </span>
+        </Link>
+      </section>
+
       <section id="strategy-call" className="relative z-10 px-6 py-24 lg:px-12 lg:py-28">
         <Reveal
           variant="blur"

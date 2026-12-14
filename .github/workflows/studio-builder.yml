@@ -41,36 +41,58 @@ jobs:
           node-version: 22
       - run: node scripts/studio-queue-check.mjs
   prepare:
-    if: (inputs.mode == 'prepare' || inputs.mode == 'refresh') && github.ref == 'refs/heads/main'
+    if: (github.event_name == 'schedule' || inputs.mode == 'prepare' || inputs.mode == 'refresh') && github.ref == 'refs/heads/main'
     permissions:
       contents: write
       id-token: write
+      pull-requests: write
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Wait for the current Studio review
+        id: review_gate
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh pr list --state open --limit 100 --json headRefName --jq '.[].headRefName' | grep -q '^studio-ship/'; then
+            echo 'skip=true' >> "$GITHUB_OUTPUT"
+            echo 'An unfinished Studio review is open; leaving the queue untouched.' >> "$GITHUB_STEP_SUMMARY"
+          fi
       - uses: actions/setup-node@v4
+        if: steps.review_gate.outputs.skip != 'true'
         with:
           node-version: 22
           cache: npm
       - uses: actions/setup-python@v5
+        if: steps.review_gate.outputs.skip != 'true'
         with:
           python-version: '3.12'
-      - run: npm ci
-      - run: python3 -m pip install 'Pillow==11.3.0'
-      - run: npm install --no-save --no-package-lock playwright@1.58.2
-      - run: npx playwright install --with-deps chromium
+      - if: steps.review_gate.outputs.skip != 'true'
+        run: npm ci
+      - if: steps.review_gate.outputs.skip != 'true'
+        run: python3 -m pip install 'Pillow==11.3.0'
+      - if: steps.review_gate.outputs.skip != 'true'
+        run: npm install --no-save --no-package-lock playwright@1.58.2
+      - if: steps.review_gate.outputs.skip != 'true'
+        run: npx playwright install --with-deps chromium
       - name: Prepare pages
+        if: steps.review_gate.outputs.skip != 'true'
         env:
-          STUDIO_PAGE_LIMIT: ${{ inputs.page_limit }}
-          STUDIO_BUILD_MODE: ${{ inputs.mode }}
+          STUDIO_PAGE_LIMIT: ${{ github.event_name == 'schedule' && '30' || inputs.page_limit }}
+          STUDIO_BUILD_MODE: ${{ inputs.mode || 'prepare' }}
           STUDIO_REFRESH_BEFORE: ${{ inputs.refresh_before }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           node scripts/studio-build.mjs prepare
           if ! git diff --quiet "$GITHUB_SHA" HEAD -- scripts/studio-release.json; then
             git push origin "HEAD:refs/heads/studio-ship/${GITHUB_RUN_ID}"
+            gh pr create --draft --base main --head "studio-ship/${GITHUB_RUN_ID}" \
+              --title "Review MAIOS website batch ${GITHUB_RUN_ID}" \
+              --body "Prepared from the MAIOS Ship to dev queue by the GitHub site builder. Review all routes and content before merging. This PR does not publish pages."
             printf 'Review branch: `studio-ship/%s`\n' "$GITHUB_RUN_ID" >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Validate the prepared site

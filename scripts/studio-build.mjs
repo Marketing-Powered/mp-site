@@ -26,16 +26,20 @@ async function prepare() {
     return;
   }
   let items = queue.items;
-  let selected = queue.batch.slice(0, limit);
+  let selected = queue.items.filter((item) => item.approved).slice(0, limit).map((item) => item.id);
   if (refresh) {
     const cutoff = Date.parse(process.env.STUDIO_REFRESH_BEFORE);
     if (!Number.isFinite(cutoff) || cutoff > Date.now()) throw new Error('Enter the UTC approval timestamp for these existing-page holds.');
-    items = queue.held.filter((item) => item.held.startsWith('A live page already exists at ') && Date.parse(item.arrived_at) <= cutoff);
+    items = queue.held.filter((item) => item.approved && item.held.startsWith('A live page already exists at ') && Date.parse(item.arrived_at) <= cutoff);
     if (items.length !== limit) throw new Error(`Expected exactly ${limit} approved refreshes, found ${items.length} existing-page holds at that cutoff.`);
     selected = items.map((item) => item.id);
   }
   const byId = new Map(items.map((item) => [item.id, item]));
-  if (!selected.length || selected.some((id) => !idPattern.test(id) || !byId.has(id))) throw new Error('The ready queue did not return a usable batch.');
+  if (!selected.length) {
+    console.log('No human-approved pages are ready for a public build.');
+    return;
+  }
+  if (selected.some((id) => !idPattern.test(id) || !byId.has(id))) throw new Error('The ready queue did not return a usable batch.');
   const { claimed } = refresh
     ? await api('/api/ship/claim-refresh', 'POST', { pages: items.map(({ id, path }) => ({ id, path })), batch })
     : await api('/api/ship/claim', 'POST', { ids: selected, batch });

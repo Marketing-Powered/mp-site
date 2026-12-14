@@ -298,6 +298,7 @@ function referenced(url, entry) {
 export async function reimageTask(id) {
   const pkg = await api(`/api/ship/${id}`);
   if (pkg.held || pkg.work === 'dev_only' || !pkg.draft || !pkg.images?.length) throw new Error('An eligible card with a draft and images is required.');
+  if (!pkg.approved) throw new Error('Human final approval is required before rebuilding public page images.');
   const route = checkedRoute(pkg.path);
   if (!existsSync(join(ROOT, 'src/app', route, 'page.tsx'))) throw new Error('Graphics work requires an existing site route.');
   const conv = convertDraft(pkg.draft.markdown, {});
@@ -319,6 +320,7 @@ export function checkedRoute(value) {
 export async function importTask(id) {
   const pkg = await api(`/api/ship/${id}`);
   if (pkg.held) throw new Error(pkg.held);
+  if (!pkg.approved) throw new Error('Human final approval is required before building a public page.');
   if (!pkg.draft || pkg.work === 'graphics_only' || pkg.work === 'dev_only') throw new Error('An eligible website draft is required.');
   const route = checkedRoute(pkg.path);
   const ctaText = ctaLabel(pkg.cta);

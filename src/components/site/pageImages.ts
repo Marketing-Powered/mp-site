@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/ai-hardware-scarcity-small-business/": [
+    // [0] hero
+    studioImg(
+      "resources/ai-hardware-scarcity-small-business",
+      "ai-hardware-shortage-small-business.webp",
+      "A compact server rack with network cables in a dedicated equipment room.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ai-hardware-scarcity-small-business",
+      "ai-hardware-shortage-small-business-exterior-view-large-semiconductor.webp",
+      "An exterior view of a large semiconductor fabrication facility with delivery bays and utility equipment.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ai-hardware-scarcity-small-business",
+      "ai-hardware-shortage-small-business-six-step-flow-diagram-sizing-local.webp",
+      "A six-step flow diagram for sizing a local inference node from workload through system boundaries.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/ai-hardware-scarcity-small-business",
+      "ai-hardware-shortage-small-business-coordinator-feeds-unmarked-referral.webp",
+      "A coordinator feeds an unmarked referral packet into a scanner beside a local server.",
+      "3 / 2",
+    ),
+  ],
   "/resources/is-ai-hipaa-compliant/": [
     // [0] hero
     studioImg(

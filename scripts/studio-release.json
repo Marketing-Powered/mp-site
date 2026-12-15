@@ -1,10 +1,10 @@
 {
-  "release": "52088ebd-0d26-4fd0-b254-0a1a98564aad",
-  "batch": "github-49472920163-1",
+  "release": "93536596-719a-4cf9-8514-2fccf8d3ed43",
+  "batch": "github-49474853941-1",
   "pages": [
     {
-      "id": "35878873-f11c-48e7-a15e-df7d1dcde614",
-      "route": "/resources/self-hosted-ai/",
+      "id": "744bd4a0-dea7-4f55-96fa-7b37329c71f9",
+      "route": "/resources/how-llms-work/",
       "warnings": [
         "A table was turned into a bulleted list. Check it reads well."
       ],
@@ -12,172 +12,8 @@
       "work": "page"
     },
     {
-      "id": "f900b570-0558-4b68-8f31-dee6ea6d3519",
-      "route": "/resources/turnkey-ai-server/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "2c52c101-ce6d-4fc2-a42e-4ea9ecb6fe52",
-      "route": "/resources/best-ai-server-for-business/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "af2159da-630c-45c5-9a79-57122f4d5819",
-      "route": "/resources/42-cfr-part-2-and-ai/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "14d17383-7c71-4c3d-9b7d-7cba56d78574",
-      "route": "/resources/private-ai-for-business/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well.",
-        "5 intro line(s) after the lead moved to the top of the first section \"Why public APIs need a data review\" (the hero shows one paragraph). Check the section still opens well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "05afe2c4-8daa-44d5-9995-31b68ce27a78",
-      "route": "/resources/ai-server-cost/",
-      "warnings": [
-        "A code block was dropped.",
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "6e4dcca4-9ba4-44b8-82b6-0380827423b9",
-      "route": "/resources/private-ai-vs-chatgpt/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well.",
-        "88 intro line(s) after the lead moved to the top of the first section \"Questions leaders ask\" (the hero shows one paragraph). Check the section still opens well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "14e63799-80cd-4331-8a34-5e2f83d32595",
-      "route": "/resources/best-local-llm-models/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "425aa56c-b0d2-4137-aa86-4a798f77dc82",
-      "route": "/resources/on-premise-ai-vs-cloud-ai/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "3a2a29e4-6093-438e-8071-0551a0ce73fc",
-      "route": "/resources/is-ai-hipaa-compliant/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well.",
-        "25 intro line(s) after the lead moved to the top of the first section \"How local models change the boundary\" (the hero shows one paragraph). Check the section still opens well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "cdf4851c-df09-4251-a8da-3d5cb80ae65d",
-      "route": "/resources/ai-hardware-scarcity-small-business/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "1a74f344-3690-45d2-bd24-ca12e34fc6db",
-      "route": "/careers/",
-      "warnings": [],
-      "hub": "no hub found for : add it to HUB_CHILDREN by hand, or create the hub page",
-      "work": "page"
-    },
-    {
-      "id": "3295b6c3-9881-4f14-a010-57395587ae2b",
-      "route": "/resources/hipaa-compliant-ai-tools/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "06b101aa-a26b-4461-9e8a-31a55bb75db4",
-      "route": "/resources/private-ai-call-transcript-analysis/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "97912ecc-2d1b-4f21-8c80-75f937226ac8",
-      "route": "/resources/aws-bedrock-hipaa-vs-on-premise-ai/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "a747121d-759f-4f79-b0cb-2c140a0fa365",
-      "route": "/resources/enterprise-ai-server/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "879f5d13-4fde-4638-b723-03224f6b5a70",
-      "route": "/resources/vmware-private-ai-alternative/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "45378650-9f9a-4ff0-86ea-13df89c688ff",
-      "route": "/resources/on-premise-ai-for-law-firms/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "0a212969-b279-4b2c-91d9-17ffbcf9d1fc",
-      "route": "/resources/shadow-ai-in-healthcare/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "96927a33-4aed-44d3-98cd-4b94db9844e7",
-      "route": "/resources/how-to-run-an-llm-locally/",
+      "id": "6e3dc53a-bc07-4dc4-a21e-dca501d50df0",
+      "route": "/resources/n8n-self-hosted-ai-starter-kit/",
       "warnings": [
         "A table was turned into a bulleted list. Check it reads well.",
         "A code block was dropped."
@@ -186,93 +22,11 @@
       "work": "page"
     },
     {
-      "id": "c986e283-b5f8-4d06-a4f6-6d51df245427",
-      "route": "/resources/local-llm-vs-openai-api/",
+      "id": "87aae352-2412-4e16-8f91-04357a3c35dd",
+      "route": "/resources/business-case-for-on-premise-ai/",
       "warnings": [
         "A table was turned into a bulleted list. Check it reads well.",
         "A code block was dropped."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "cef9714b-1f13-48f3-b0b1-c2b6526ee6e4",
-      "route": "/resources/ollama-for-business/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "24961015-9858-45d8-9339-e46dfc93bbb0",
-      "route": "/who-we-help/multi-location/private-ai/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to who-we-help/index.md",
-      "work": "page"
-    },
-    {
-      "id": "ce5faca7-41ee-41b0-b533-fb21af8aaba3",
-      "route": "/resources/ehr-and-crm-integration-for-private-ai/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "4946889d-e857-4ff4-9736-ecd22bb3eb6f",
-      "route": "/resources/edge-ai-hardware/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "d89c7eac-bee6-49d8-a659-e32930bd81cd",
-      "route": "/resources/ai-audit-logs-and-access-control/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well.",
-        "A code block was dropped."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "3b00d472-3c75-4dcb-8c8e-a9600176dae3",
-      "route": "/resources/soc-2-for-ai-platforms/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "678beed7-c2c1-4134-8fc9-9625cfd94c4c",
-      "route": "/resources/supermicro-and-hpe-ai-server-alternatives/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "f1ac41f6-77ae-4dec-b5de-30c390ca87b9",
-      "route": "/resources/on-premise-ai-for-manufacturing/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "c15c3dbc-8399-4639-a79f-3ed366eb3025",
-      "route": "/resources/on-premise-ai-for-government/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
       ],
       "hub": "added to resources/index.md",
       "work": "page"

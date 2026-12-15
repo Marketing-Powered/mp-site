@@ -86,6 +86,703 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/on-premise-ai-for-government/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-for-government",
+      "on-premise-ai-for-government.webp",
+      "An open government facility equipment room with an on-site server cabinet visible from an empty corridor.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-for-government",
+      "on-premise-ai-for-government-network-cable-passes-through-wall.webp",
+      "A network cable passes through a wall conduit from an interior agency area toward an exterior service passage.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-for-government",
+      "on-premise-ai-for-government-electrical-distribution-area-reserved.webp",
+      "An electrical distribution area and reserved floor space in a government building utility room.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai-for-government",
+      "on-premise-ai-for-government-five-step-flow-provisioning-owned.webp",
+      "A five-step flow for provisioning owned systems from data classification through access governance.",
+      "3 / 2",
+    ),
+  ],
+  "/resources/on-premise-ai-for-manufacturing/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-for-manufacturing",
+      "on-premise-ai-for-factories.webp",
+      "Factory press cell with cameras monitoring a fixture and quality technician at HMI panel",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-for-manufacturing",
+      "on-premise-ai-for-factories-reliability-lead-examining-disconnected.webp",
+      "Reliability lead examining disconnected vibration and thermal data beside industrial motor on factory floor",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-for-manufacturing",
+      "on-premise-ai-for-factories-two-column-comparison-showing-local.webp",
+      "Two-column comparison showing local on-floor AI uses for defect detection, maintenance parsing and manuals versus cloud API risks",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai-for-manufacturing",
+      "on-premise-ai-for-factories-numbered-9-step-vertical-checklist.webp",
+      "Numbered 9-step vertical checklist diagram for implementing local AI on plant floor with zones, payloads and WAN test",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/supermicro-and-hpe-ai-server-alternatives/": [
+    // [0] hero
+    studioImg(
+      "resources/supermicro-and-hpe-ai-server-alternatives",
+      "supermicro-ai-server-alternative.webp",
+      "IT leaders inspecting a compact multi-GPU server node as a private AI infrastructure alternative.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/supermicro-and-hpe-ai-server-alternatives",
+      "supermicro-ai-server-alternative-comparison-matrix-tier-one-enterprise-ai.webp",
+      "Comparison matrix of tier-one enterprise AI servers versus modular mid-market alternatives.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/supermicro-and-hpe-ai-server-alternatives",
+      "supermicro-ai-server-alternative-dual-gpu-compact-server-configuration.webp",
+      "Dual GPU compact server configuration designed for local operational inference.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/supermicro-and-hpe-ai-server-alternatives",
+      "supermicro-ai-server-alternative-four-step-operational-workflow-diagram.webp",
+      "Four-step operational workflow diagram for deploying local AI server infrastructure.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/soc-2-for-ai-platforms/": [
+    // [0] hero
+    studioImg(
+      "resources/soc-2-for-ai-platforms",
+      "soc-2-ai-platform.webp",
+      "IT and compliance leaders reviewing AI platform architecture diagrams in a regulated setting conference room.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/soc-2-for-ai-platforms",
+      "soc-2-ai-platform-diagram-showing-soc-2-attested-controls.webp",
+      "Diagram showing SOC 2-attested controls inside a defined AI system boundary with out of scope areas.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/soc-2-for-ai-platforms",
+      "soc-2-ai-platform-side-side-comparison-soc-2-sectoral-laws.webp",
+      "Side-by-side comparison of SOC 2, sectoral laws, and internal policy responsibilities for AI platforms.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/soc-2-for-ai-platforms",
+      "soc-2-ai-platform-ai-vendor-soc-2-evaluation-checklist-key.webp",
+      "AI vendor SOC 2 evaluation checklist with key items for scope, type, boundary, and contracts.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/ai-audit-logs-and-access-control/": [
+    // [0] hero
+    studioImg(
+      "resources/ai-audit-logs-and-access-control",
+      "ai-audit-logs.webp",
+      "Security and IT leaders reviewing abstracted AI system architecture on a screen during an audit preparation meeting.",
+      "16 / 9",
+    ),
+  ],
+  "/resources/edge-ai-hardware/": [
+    // [0] hero
+    studioImg(
+      "resources/edge-ai-hardware",
+      "edge-ai-hardware.webp",
+      "Locked server closet with edge AI hardware inside a clinic for local inference.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/edge-ai-hardware",
+      "edge-ai-hardware-intake-coordinator-clinic-reception.webp",
+      "Intake coordinator at clinic reception handling a call when internet is unavailable.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/edge-ai-hardware",
+      "edge-ai-hardware-comparison-diagram-public-cloud-versus.webp",
+      "Comparison diagram of public cloud versus local inference for privacy and network isolation.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/edge-ai-hardware",
+      "edge-ai-hardware-operations-director-lead-reviewing.webp",
+      "Operations director and IT lead reviewing hardware purchase documents in a hospital corridor.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/ehr-and-crm-integration-for-private-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/ehr-and-crm-integration-for-private-ai",
+      "ehr-ai-integration.webp",
+      "Hospital server room showing secure local hardware conduit between EHR and CRM systems.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ehr-and-crm-integration-for-private-ai",
+      "ehr-ai-integration-empty-healthcare-intake-desk-phone-forms.webp",
+      "Empty healthcare intake desk with phone, forms and location schedule showing operational split.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ehr-and-crm-integration-for-private-ai",
+      "ehr-ai-integration-comparison-table-showing-which-data.webp",
+      "Comparison table showing which data fields stay in clinical system versus narrow fields allowed to cross to CRM.",
+      "1600 / 1067",
+    ),
+  ],
+  "/who-we-help/multi-location/private-ai/": [
+    // [0] hero
+    studioImg(
+      "who-we-help/multi-location/private-ai",
+      "private-ai-multi-location.webp",
+      "Regional multi-location healthcare network headquarters building at dawn with empty parking lot.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "who-we-help/multi-location/private-ai",
+      "private-ai-multi-location-ringing-desk-phone-intake-folder-call.webp",
+      "Ringing desk phone and intake folder with call notes on an empty hospital admissions station counter.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "who-we-help/multi-location/private-ai",
+      "private-ai-multi-location-comparison-diagram-showing-retargeting.webp",
+      "Comparison diagram showing retargeting restrictions on public platforms versus available optimization methods with owned infrastructure.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "who-we-help/multi-location/private-ai",
+      "private-ai-multi-location-flow-diagram-five-boundary-review-checks.webp",
+      "Flow diagram of five boundary review checks that marketing and IT should complete together.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/ollama-for-business/": [
+    // [0] hero
+    studioImg(
+      "resources/ollama-for-business",
+      "ollama-local-llm.webp",
+      "A local server rack with network cables in a small equipment room.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ollama-for-business",
+      "ollama-local-llm-external-storage-drive-compact-computer.webp",
+      "An external storage drive, compact computer chassis, and Ethernet cable on an equipment shelf.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ollama-for-business",
+      "ollama-local-llm-flow-diagram-showing-applications.webp",
+      "A flow diagram showing applications passing through identity and queue controls before reaching Ollama and a local model.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/ollama-for-business",
+      "ollama-local-llm-compact-gpu-server-chassis-above-deeper.webp",
+      "A compact GPU server chassis above a deeper multi-GPU server chassis in an equipment rack.",
+      "3 / 2",
+    ),
+  ],
+  "/resources/local-llm-vs-openai-api/": [
+    // [0] hero
+    studioImg(
+      "resources/local-llm-vs-openai-api",
+      "local-llm-vs-openai-api.webp",
+      "Hospital IT leaders reviewing local AI inference dashboard in a secure server room.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/local-llm-vs-openai-api",
+      "local-llm-vs-openai-api-local-llm-vs-api-comparison-diagram.webp",
+      "Local LLM vs API comparison diagram showing cost, privacy, limits, and ops differences.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/local-llm-vs-openai-api",
+      "local-llm-vs-openai-api-diagram-token-flow-limits-local.webp",
+      "Diagram of token flow limits for local inference and hosted APIs.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/local-llm-vs-openai-api",
+      "local-llm-vs-openai-api-image-04-photo-security-governance.webp",
+      "Image 04 · Photo · Security and governance in regulated healthcare and enterprise environ",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/how-to-run-an-llm-locally/": [
+    // [0] hero
+    studioImg(
+      "resources/how-to-run-an-llm-locally",
+      "run-llm-locally.webp",
+      "IT and operations leaders reviewing a secure local AI deployment plan.",
+      "16 / 9",
+    ),
+  ],
+  "/resources/shadow-ai-in-healthcare/": [
+    // [0] hero
+    studioImg(
+      "resources/shadow-ai-in-healthcare",
+      "shadow-ai-healthcare.webp",
+      "Coordinator at clinic handoff reviewing referral packets on a personal phone at 6:40 p.m.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/shadow-ai-in-healthcare",
+      "shadow-ai-healthcare-hands-typing-denial-letter-unapproved.webp",
+      "Hands typing a denial letter into an unapproved browser extension at a hospital workstation.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/shadow-ai-in-healthcare",
+      "shadow-ai-healthcare-comparison-table-showing-when-own-ai.webp",
+      "Comparison table showing when to own the AI model versus rent it based on workflow and data sensitivity.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/shadow-ai-in-healthcare",
+      "shadow-ai-healthcare-empty-hospital-break-room-prepared.webp",
+      "Empty hospital break room prepared for sanctioned AI tool pilot with recipe cards and office hours calendar.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/on-premise-ai-for-law-firms/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-for-law-firms",
+      "on-premise-ai-for-law-firm.webp",
+      "Desk with ringing phone and deposition transcript folder at night illustrating a cloud prompt leaving the building.",
+      "1600 / 1067",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-for-law-firms",
+      "on-premise-ai-for-law-firm-diagram-comparing-nine-operational.webp",
+      "Diagram comparing nine operational questions between commercial cloud model APIs and on-premise legal inference.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/vmware-private-ai-alternative/": [
+    // [0] hero
+    studioImg(
+      "resources/vmware-private-ai-alternative",
+      "vmware-private-ai-sovereign-cloud-alternative.webp",
+      "Healthcare operations leaders reviewing a private AI architecture in a secure control room.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/vmware-private-ai-alternative",
+      "vmware-private-ai-sovereign-cloud-alternative-diagram-data-model-audit-boundaries.webp",
+      "Diagram of data, model, and audit boundaries in a sovereign AI stack.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/vmware-private-ai-alternative",
+      "vmware-private-ai-sovereign-cloud-alternative-empty-premises-server-room-gpu-racks.webp",
+      "Empty on-premises server room with GPU racks prepared for sovereign AI cluster deployment.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/vmware-private-ai-alternative",
+      "vmware-private-ai-sovereign-cloud-alternative-risk-heatmap-sovereign-ai-stacks.webp",
+      "Risk heatmap for sovereign AI stacks with mitigations.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/enterprise-ai-server/": [
+    // [0] hero
+    studioImg(
+      "resources/enterprise-ai-server",
+      "best-enterprise-ai-server.webp",
+      "Enterprise AI server rack in a data center room",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/enterprise-ai-server",
+      "best-enterprise-ai-server-api-invoice-colo-quote-documents-table.webp",
+      "API invoice and colo quote documents on a table",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/enterprise-ai-server",
+      "best-enterprise-ai-server-comparison-bf16-fp16-versus-int8-4-bit.webp",
+      "Comparison of BF16 FP16 versus INT8 4-bit quantization trade-offs",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/enterprise-ai-server",
+      "best-enterprise-ai-server-five-step-process-deploying-monitoring.webp",
+      "Five-step process for deploying and monitoring owned compute",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/aws-bedrock-hipaa-vs-on-premise-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/aws-bedrock-hipaa-vs-on-premise-ai",
+      "aws-bedrock-hipaa-compliant-ai-agents.webp",
+      "Hospital security office with information security officer, infrastructure lead, and intake manager reviewing agent design and AWS accounts.",
+      "16 / 9",
+    ),
+  ],
+  "/resources/private-ai-call-transcript-analysis/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-call-transcript-analysis",
+      "ai-call-transcript-analysis-hipaa.webp",
+      "An unbranded server rack and audio-recording device in a healthcare IT room.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/private-ai-call-transcript-analysis",
+      "ai-call-transcript-analysis-hipaa-telephone-headset-admissions-counter.webp",
+      "A telephone and headset on an admissions counter in a hospital access center.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/private-ai-call-transcript-analysis",
+      "ai-call-transcript-analysis-hipaa-six-step-diagram-showing-controlled-call.webp",
+      "A six-step diagram showing a controlled call transcript pipeline from capture to CRM join.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/private-ai-call-transcript-analysis",
+      "ai-call-transcript-analysis-hipaa-hand-places-blank-green-status-card.webp",
+      "A hand places a blank green status card into a clear sorter with blue and white cards.",
+      "3 / 2",
+    ),
+  ],
+  "/resources/hipaa-compliant-ai-tools/": [
+    // [0] hero
+    studioImg(
+      "resources/hipaa-compliant-ai-tools",
+      "hipaa-compliant-ai-tools.webp",
+      "Privacy officer, CIO, and director reviewing vendor documents and logs at a whiteboard.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-tools",
+      "hipaa-compliant-ai-tools-comparison-hipaa-security-rule-technical.webp",
+      "Comparison of HIPAA Security Rule technical safeguards and risk analysis requirements.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-tools",
+      "hipaa-compliant-ai-tools-empty-hospital-admissions-phone-station.webp",
+      "Empty hospital admissions phone station with ringing phone and intake folders at dusk.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-tools",
+      "hipaa-compliant-ai-tools-four-column-diagram-matching-healthcare.webp",
+      "Four-column diagram matching healthcare AI workloads like scribe audio and intake chat to architectures.",
+      "1600 / 1067",
+    ),
+  ],
+  "/careers/": [
+    // [0] hero
+    studioImg(
+      "careers",
+      "marketing-powered-careers.webp",
+      "Wide exterior view of a business entrance with wayfinding, parking access, and a visible reception area.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "careers",
+      "marketing-powered-careers-ringing-desk-telephone-beside-unlabeled.webp",
+      "A ringing desk telephone beside an unlabeled appointment ledger and an open reception doorway.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "careers",
+      "marketing-powered-careers-technician-s-gloved-hand-adjusts-cable.webp",
+      "A technician’s gloved hand adjusts cable routing beside unbranded local computing equipment.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "careers",
+      "marketing-powered-careers-unreadable-role-information-sheet.webp",
+      "An unreadable role-information sheet on a clipboard with an envelope and pen.",
+      "3 / 2",
+    ),
+  ],
+  "/resources/ai-hardware-scarcity-small-business/": [
+    // [0] hero
+    studioImg(
+      "resources/ai-hardware-scarcity-small-business",
+      "ai-hardware-shortage-small-business.webp",
+      "A compact server rack with network cables in a dedicated equipment room.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ai-hardware-scarcity-small-business",
+      "ai-hardware-shortage-small-business-exterior-view-large-semiconductor.webp",
+      "An exterior view of a large semiconductor fabrication facility with delivery bays and utility equipment.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ai-hardware-scarcity-small-business",
+      "ai-hardware-shortage-small-business-six-step-flow-diagram-sizing-local.webp",
+      "A six-step flow diagram for sizing a local inference node from workload through system boundaries.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/ai-hardware-scarcity-small-business",
+      "ai-hardware-shortage-small-business-coordinator-feeds-unmarked-referral.webp",
+      "A coordinator feeds an unmarked referral packet into a scanner beside a local server.",
+      "3 / 2",
+    ),
+  ],
+  "/resources/is-ai-hipaa-compliant/": [
+    // [0] hero
+    studioImg(
+      "resources/is-ai-hipaa-compliant",
+      "is-ai-hipaa-compliant.webp",
+      "Intake coordinator holding export report at admissions phone station in behavioral health network office.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/is-ai-hipaa-compliant",
+      "is-ai-hipaa-compliant-compliance-officer-intake-coordinator.webp",
+      "Compliance officer and intake coordinator reviewing printed export file in hospital corridor.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/on-premise-ai-vs-cloud-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-vs-cloud-ai",
+      "on-premise-ai-vs-cloud-ai.webp",
+      "Locked server rack in a healthcare IT closet showing physical on-premise hardware",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-vs-cloud-ai",
+      "on-premise-ai-vs-cloud-ai-two-column-comparison-premise-ai-versus.webp",
+      "Two-column comparison of on-premise AI versus cloud AI showing model location, data handling, model types and cost structure",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-vs-cloud-ai",
+      "on-premise-ai-vs-cloud-ai-architecture-diagram-contrasting-local.webp",
+      "Architecture diagram contrasting local network inference versus cloud API round trips for live intake call classification",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai-vs-cloud-ai",
+      "on-premise-ai-vs-cloud-ai-empty-hospital-corridor-leading-secure.webp",
+      "Empty hospital corridor leading to secure server room door",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/best-local-llm-models/": [
+    // [0] hero
+    studioImg(
+      "resources/best-local-llm-models",
+      "best-local-llm.webp",
+      "IT leader reviewing a local AI deployment runbook in an on-prem server room.",
+      "16 / 9",
+    ),
+  ],
+  "/resources/private-ai-vs-chatgpt/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-vs-chatgpt",
+      "private-ai-vs-chatgpt.webp",
+      "Comparison table showing core differences between ChatGPT hosted endpoints and private owned inference across data processing, retention, billing and model control.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/ai-server-cost/": [
+    // [0] hero
+    studioImg(
+      "resources/ai-server-cost",
+      "ai-server-cost.webp",
+      "Hospital IT, facilities, and finance leaders reviewing hardware quotes, utility tariffs, and staffing plans on a table.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ai-server-cost",
+      "ai-server-cost-two-column-comparison-3-year-owned-ai.webp",
+      "Two-column comparison of 3-year owned AI server costs versus cloud APIs showing hardware, power, software, labor, and token-based differences.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ai-server-cost",
+      "ai-server-cost-data-center-technician-replacing-failed.webp",
+      "Data-center technician replacing a failed fan inside an open server rack in a corridor.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/ai-server-cost",
+      "ai-server-cost-compliance-officer-director-reviewing.webp",
+      "Compliance officer and IT director reviewing a printed data flow diagram in a hospital corridor.",
+      "1600 / 1067",
+    ),
+  ],
+  "/resources/private-ai-for-business/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-for-business",
+      "private-ai-for-business.webp",
+      "Locked server rack in a healthcare data closet showing isolated on-site compute infrastructure.",
+      "16 / 9",
+    ),
+  ],
+  "/resources/42-cfr-part-2-and-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/42-cfr-part-2-and-ai",
+      "42-cfr-part-2-ai.webp",
+      "An unbranded treatment program entrance at dusk with an interior equipment room visible behind glass.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/42-cfr-part-2-and-ai",
+      "42-cfr-part-2-ai-ringing-desk-telephone-beside-blank.webp",
+      "A ringing desk telephone beside a blank intake folder and recording equipment.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/42-cfr-part-2-and-ai",
+      "42-cfr-part-2-ai-hand-places-two-blank-document-sleeves.webp",
+      "A hand places two blank document sleeves together inside a clear folder.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/42-cfr-part-2-and-ai",
+      "42-cfr-part-2-ai-six-step-flow-diagram-reviewing-local.webp",
+      "A six-step flow diagram for reviewing local inference controls for SUD records.",
+      "3 / 2",
+    ),
+  ],
+  "/resources/best-ai-server-for-business/": [
+    // [0] hero
+    studioImg(
+      "resources/best-ai-server-for-business",
+      "best-ai-server-for-business.webp",
+      "IT leaders scoping private AI infrastructure in a secure server room.",
+      "16 / 9",
+    ),
+  ],
+  "/resources/turnkey-ai-server/": [
+    // [0] hero
+    studioImg(
+      "resources/turnkey-ai-server",
+      "turnkey-ai-server.webp",
+      "Turnkey AI server being installed in a locked closet next to phone system in a healthcare facility.",
+      "16 / 9",
+    ),
+  ],
+  "/resources/self-hosted-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/self-hosted-ai",
+      "self-hosted-ai.webp",
+      "Operations review table with network diagram showing internal systems boundary for self-hosted AI decisions.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/self-hosted-ai",
+      "self-hosted-ai-printed-hhs-business-associate-guidance.webp",
+      "Printed HHS business associate guidance document on desk illustrating PHI boundary decisions for self-hosted AI.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/self-hosted-ai",
+      "self-hosted-ai-comparison-table-apache-2-0-versus-llama.webp",
+      "Comparison table of Apache 2.0 versus Llama 4 Community License requirements for open-weight models.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/self-hosted-ai",
+      "self-hosted-ai-nine-step-flowchart-non-technical-team.webp",
+      "Nine-step flowchart for non-technical team evaluation of self-hosted AI stack.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/private-ai-for-marketing-teams/": [
     // [0] hero
     studioImg(

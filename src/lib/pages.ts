@@ -768,6 +768,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/edge-ai-hardware", file: "resources/edge-ai-hardware.md" },
     { href: "/resources/ai-audit-logs-and-access-control", file: "resources/ai-audit-logs-and-access-control.md" },
     { href: "/resources/soc-2-for-ai-platforms", file: "resources/soc-2-for-ai-platforms.md" },
+    { href: "/resources/supermicro-and-hpe-ai-server-alternatives", file: "resources/supermicro-and-hpe-ai-server-alternatives.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

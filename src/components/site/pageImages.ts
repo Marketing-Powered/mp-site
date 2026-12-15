@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/supermicro-and-hpe-ai-server-alternatives/": [
+    // [0] hero
+    studioImg(
+      "resources/supermicro-and-hpe-ai-server-alternatives",
+      "supermicro-ai-server-alternative.webp",
+      "IT leaders inspecting a compact multi-GPU server node as a private AI infrastructure alternative.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/supermicro-and-hpe-ai-server-alternatives",
+      "supermicro-ai-server-alternative-comparison-matrix-tier-one-enterprise-ai.webp",
+      "Comparison matrix of tier-one enterprise AI servers versus modular mid-market alternatives.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/supermicro-and-hpe-ai-server-alternatives",
+      "supermicro-ai-server-alternative-dual-gpu-compact-server-configuration.webp",
+      "Dual GPU compact server configuration designed for local operational inference.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/supermicro-and-hpe-ai-server-alternatives",
+      "supermicro-ai-server-alternative-four-step-operational-workflow-diagram.webp",
+      "Four-step operational workflow diagram for deploying local AI server infrastructure.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/soc-2-for-ai-platforms/": [
     // [0] hero
     studioImg(

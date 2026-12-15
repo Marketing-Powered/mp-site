@@ -86,6 +86,22 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/is-ai-hipaa-compliant/": [
+    // [0] hero
+    studioImg(
+      "resources/is-ai-hipaa-compliant",
+      "is-ai-hipaa-compliant.webp",
+      "Intake coordinator holding export report at admissions phone station in behavioral health network office.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/is-ai-hipaa-compliant",
+      "is-ai-hipaa-compliant-compliance-officer-intake-coordinator.webp",
+      "Compliance officer and intake coordinator reviewing printed export file in hospital corridor.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/on-premise-ai-vs-cloud-ai/": [
     // [0] hero
     studioImg(

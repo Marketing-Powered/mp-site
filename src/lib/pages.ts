@@ -751,6 +751,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/private-ai-vs-chatgpt", file: "resources/private-ai-vs-chatgpt.md" },
     { href: "/resources/best-local-llm-models", file: "resources/best-local-llm-models.md" },
     { href: "/resources/on-premise-ai-vs-cloud-ai", file: "resources/on-premise-ai-vs-cloud-ai.md" },
+    { href: "/resources/is-ai-hipaa-compliant", file: "resources/is-ai-hipaa-compliant.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

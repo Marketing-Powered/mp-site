@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/vmware-private-ai-alternative/": [
+    // [0] hero
+    studioImg(
+      "resources/vmware-private-ai-alternative",
+      "vmware-private-ai-sovereign-cloud-alternative.webp",
+      "Healthcare operations leaders reviewing a private AI architecture in a secure control room.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/vmware-private-ai-alternative",
+      "vmware-private-ai-sovereign-cloud-alternative-diagram-data-model-audit-boundaries.webp",
+      "Diagram of data, model, and audit boundaries in a sovereign AI stack.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/vmware-private-ai-alternative",
+      "vmware-private-ai-sovereign-cloud-alternative-empty-premises-server-room-gpu-racks.webp",
+      "Empty on-premises server room with GPU racks prepared for sovereign AI cluster deployment.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/vmware-private-ai-alternative",
+      "vmware-private-ai-sovereign-cloud-alternative-risk-heatmap-sovereign-ai-stacks.webp",
+      "Risk heatmap for sovereign AI stacks with mitigations.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/enterprise-ai-server/": [
     // [0] hero
     studioImg(

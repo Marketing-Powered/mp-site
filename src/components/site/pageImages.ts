@@ -86,6 +86,22 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/on-premise-ai-for-law-firms/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-for-law-firms",
+      "on-premise-ai-for-law-firm.webp",
+      "Desk with ringing phone and deposition transcript folder at night illustrating a cloud prompt leaving the building.",
+      "1600 / 1067",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-for-law-firms",
+      "on-premise-ai-for-law-firm-diagram-comparing-nine-operational.webp",
+      "Diagram comparing nine operational questions between commercial cloud model APIs and on-premise legal inference.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/vmware-private-ai-alternative/": [
     // [0] hero
     studioImg(

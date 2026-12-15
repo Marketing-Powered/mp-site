@@ -534,6 +534,7 @@ const VALID = new Set<string>([
   "/resources/is-ai-hipaa-compliant",
   "/resources/ai-hardware-scarcity-small-business",
   "/careers",
+  "/resources/hipaa-compliant-ai-tools",
 ]);
 
 const REMAP: Record<string, string> = {

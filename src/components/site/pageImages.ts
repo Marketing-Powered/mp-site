@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/hipaa-compliant-ai-tools/": [
+    // [0] hero
+    studioImg(
+      "resources/hipaa-compliant-ai-tools",
+      "hipaa-compliant-ai-tools.webp",
+      "Privacy officer, CIO, and director reviewing vendor documents and logs at a whiteboard.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-tools",
+      "hipaa-compliant-ai-tools-comparison-hipaa-security-rule-technical.webp",
+      "Comparison of HIPAA Security Rule technical safeguards and risk analysis requirements.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-tools",
+      "hipaa-compliant-ai-tools-empty-hospital-admissions-phone-station.webp",
+      "Empty hospital admissions phone station with ringing phone and intake folders at dusk.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/hipaa-compliant-ai-tools",
+      "hipaa-compliant-ai-tools-four-column-diagram-matching-healthcare.webp",
+      "Four-column diagram matching healthcare AI workloads like scribe audio and intake chat to architectures.",
+      "1600 / 1067",
+    ),
+  ],
   "/careers/": [
     // [0] hero
     studioImg(

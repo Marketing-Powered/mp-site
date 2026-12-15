@@ -753,6 +753,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/on-premise-ai-vs-cloud-ai", file: "resources/on-premise-ai-vs-cloud-ai.md" },
     { href: "/resources/is-ai-hipaa-compliant", file: "resources/is-ai-hipaa-compliant.md" },
     { href: "/resources/ai-hardware-scarcity-small-business", file: "resources/ai-hardware-scarcity-small-business.md" },
+    { href: "/resources/hipaa-compliant-ai-tools", file: "resources/hipaa-compliant-ai-tools.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

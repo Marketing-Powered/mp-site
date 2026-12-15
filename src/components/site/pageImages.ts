@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/n8n-self-hosted-ai-starter-kit/": [
+    // [0] hero
+    studioImg(
+      "resources/n8n-self-hosted-ai-starter-kit",
+      "n8n-self-hosted-ai-starter-kit.webp",
+      "An empty hospital intake desk with a network cabinet visible through an interior doorway.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/n8n-self-hosted-ai-starter-kit",
+      "n8n-self-hosted-ai-starter-kit-unbranded-local-network-equipment-cable.webp",
+      "Unbranded local network equipment and cable runs in an internal equipment room.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/n8n-self-hosted-ai-starter-kit",
+      "n8n-self-hosted-ai-starter-kit-four-step-diagram-showing-trusted-source.webp",
+      "A four-step diagram showing a trusted source, local embedding, Qdrant storage, and an Ollama answer inside an internal boundary.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/n8n-self-hosted-ai-starter-kit",
+      "n8n-self-hosted-ai-starter-kit-blank-incident-folders-status-tabs-desk.webp",
+      "Blank incident folders, status tabs, and a desk phone arranged for internal workflow review.",
+      "3 / 2",
+    ),
+  ],
   "/resources/how-llms-work/": [
     // [0] hero
     studioImg(

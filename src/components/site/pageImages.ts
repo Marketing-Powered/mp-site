@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/on-premise-ai-vs-cloud-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-vs-cloud-ai",
+      "on-premise-ai-vs-cloud-ai.webp",
+      "Locked server rack in a healthcare IT closet showing physical on-premise hardware",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-vs-cloud-ai",
+      "on-premise-ai-vs-cloud-ai-two-column-comparison-premise-ai-versus.webp",
+      "Two-column comparison of on-premise AI versus cloud AI showing model location, data handling, model types and cost structure",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-vs-cloud-ai",
+      "on-premise-ai-vs-cloud-ai-architecture-diagram-contrasting-local.webp",
+      "Architecture diagram contrasting local network inference versus cloud API round trips for live intake call classification",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai-vs-cloud-ai",
+      "on-premise-ai-vs-cloud-ai-empty-hospital-corridor-leading-secure.webp",
+      "Empty hospital corridor leading to secure server room door",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/best-local-llm-models/": [
     // [0] hero
     studioImg(

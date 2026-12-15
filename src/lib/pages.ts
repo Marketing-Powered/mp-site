@@ -748,6 +748,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/42-cfr-part-2-and-ai", file: "resources/42-cfr-part-2-and-ai.md" },
     { href: "/resources/private-ai-for-business", file: "resources/private-ai-for-business.md" },
     { href: "/resources/ai-server-cost", file: "resources/ai-server-cost.md" },
+    { href: "/resources/private-ai-vs-chatgpt", file: "resources/private-ai-vs-chatgpt.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

@@ -86,6 +86,15 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/private-ai-vs-chatgpt/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-vs-chatgpt",
+      "private-ai-vs-chatgpt.webp",
+      "Comparison table showing core differences between ChatGPT hosted endpoints and private owned inference across data processing, retention, billing and model control.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/ai-server-cost/": [
     // [0] hero
     studioImg(

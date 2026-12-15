@@ -528,6 +528,7 @@ const VALID = new Set<string>([
   "/resources/42-cfr-part-2-and-ai",
   "/resources/private-ai-for-business",
   "/resources/ai-server-cost",
+  "/resources/private-ai-vs-chatgpt",
 ]);
 
 const REMAP: Record<string, string> = {

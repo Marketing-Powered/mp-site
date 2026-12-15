@@ -741,6 +741,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/responsible-ai-framework", file: "resources/responsible-ai-framework.md" },
     { href: "/resources/air-gapped-ai-deployment-checklist", file: "resources/air-gapped-ai-deployment-checklist.md" },
     { href: "/resources/on-premise-ai-for-financial-services", file: "resources/on-premise-ai-for-financial-services.md" },
+    { href: "/resources/private-ai-for-marketing-teams", file: "resources/private-ai-for-marketing-teams.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

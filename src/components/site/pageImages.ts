@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/private-ai-for-marketing-teams/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-for-marketing-teams",
+      "private-ai-for-marketing.webp",
+      "An on-premises server rack and network cables in an internal equipment room.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/private-ai-for-marketing-teams",
+      "private-ai-for-marketing-closed-folders-audio-cable-face-down.webp",
+      "Closed folders, an audio cable, and a face-down checklist on a hospital marketing meeting table.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/private-ai-for-marketing-teams",
+      "private-ai-for-marketing-staff-member-places-removable-drive.webp",
+      "A staff member places a removable drive beside separate trays for internal files and de-identified summaries.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/private-ai-for-marketing-teams",
+      "private-ai-for-marketing-three-lane-diagram-shows-local.webp",
+      "A three-lane diagram shows local processing of inquiry transcripts, location pages, and campaign notes into reviewed outputs.",
+      "3 / 2",
+    ),
+  ],
   "/resources/guides/ai-discovery-optimization-what-replaces-traditional-seo/": [
     // [0] hero
     studioImg(

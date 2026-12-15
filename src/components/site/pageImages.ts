@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/private-ai-call-transcript-analysis/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-call-transcript-analysis",
+      "ai-call-transcript-analysis-hipaa.webp",
+      "An unbranded server rack and audio-recording device in a healthcare IT room.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/private-ai-call-transcript-analysis",
+      "ai-call-transcript-analysis-hipaa-telephone-headset-admissions-counter.webp",
+      "A telephone and headset on an admissions counter in a hospital access center.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/private-ai-call-transcript-analysis",
+      "ai-call-transcript-analysis-hipaa-six-step-diagram-showing-controlled-call.webp",
+      "A six-step diagram showing a controlled call transcript pipeline from capture to CRM join.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/private-ai-call-transcript-analysis",
+      "ai-call-transcript-analysis-hipaa-hand-places-blank-green-status-card.webp",
+      "A hand places a blank green status card into a clear sorter with blue and white cards.",
+      "3 / 2",
+    ),
+  ],
   "/resources/hipaa-compliant-ai-tools/": [
     // [0] hero
     studioImg(

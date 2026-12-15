@@ -754,6 +754,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/is-ai-hipaa-compliant", file: "resources/is-ai-hipaa-compliant.md" },
     { href: "/resources/ai-hardware-scarcity-small-business", file: "resources/ai-hardware-scarcity-small-business.md" },
     { href: "/resources/hipaa-compliant-ai-tools", file: "resources/hipaa-compliant-ai-tools.md" },
+    { href: "/resources/private-ai-call-transcript-analysis", file: "resources/private-ai-call-transcript-analysis.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/42-cfr-part-2-and-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/42-cfr-part-2-and-ai",
+      "42-cfr-part-2-ai.webp",
+      "An unbranded treatment program entrance at dusk with an interior equipment room visible behind glass.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/42-cfr-part-2-and-ai",
+      "42-cfr-part-2-ai-ringing-desk-telephone-beside-blank.webp",
+      "A ringing desk telephone beside a blank intake folder and recording equipment.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/42-cfr-part-2-and-ai",
+      "42-cfr-part-2-ai-hand-places-two-blank-document-sleeves.webp",
+      "A hand places two blank document sleeves together inside a clear folder.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/42-cfr-part-2-and-ai",
+      "42-cfr-part-2-ai-six-step-flow-diagram-reviewing-local.webp",
+      "A six-step flow diagram for reviewing local inference controls for SUD records.",
+      "3 / 2",
+    ),
+  ],
   "/resources/best-ai-server-for-business/": [
     // [0] hero
     studioImg(

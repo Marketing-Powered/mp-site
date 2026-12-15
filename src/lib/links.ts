@@ -525,6 +525,7 @@ const VALID = new Set<string>([
   "/resources/self-hosted-ai",
   "/resources/turnkey-ai-server",
   "/resources/best-ai-server-for-business",
+  "/resources/42-cfr-part-2-and-ai",
 ]);
 
 const REMAP: Record<string, string> = {

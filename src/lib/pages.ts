@@ -745,6 +745,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/self-hosted-ai", file: "resources/self-hosted-ai.md" },
     { href: "/resources/turnkey-ai-server", file: "resources/turnkey-ai-server.md" },
     { href: "/resources/best-ai-server-for-business", file: "resources/best-ai-server-for-business.md" },
+    { href: "/resources/42-cfr-part-2-and-ai", file: "resources/42-cfr-part-2-and-ai.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

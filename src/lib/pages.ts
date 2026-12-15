@@ -760,6 +760,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/vmware-private-ai-alternative", file: "resources/vmware-private-ai-alternative.md" },
     { href: "/resources/on-premise-ai-for-law-firms", file: "resources/on-premise-ai-for-law-firms.md" },
     { href: "/resources/shadow-ai-in-healthcare", file: "resources/shadow-ai-in-healthcare.md" },
+    { href: "/resources/how-to-run-an-llm-locally", file: "resources/how-to-run-an-llm-locally.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

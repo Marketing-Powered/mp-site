@@ -86,6 +86,15 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/how-to-run-an-llm-locally/": [
+    // [0] hero
+    studioImg(
+      "resources/how-to-run-an-llm-locally",
+      "run-llm-locally.webp",
+      "IT and operations leaders reviewing a secure local AI deployment plan.",
+      "16 / 9",
+    ),
+  ],
   "/resources/shadow-ai-in-healthcare/": [
     // [0] hero
     studioImg(

@@ -86,6 +86,15 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/best-ai-server-for-business/": [
+    // [0] hero
+    studioImg(
+      "resources/best-ai-server-for-business",
+      "best-ai-server-for-business.webp",
+      "IT leaders scoping private AI infrastructure in a secure server room.",
+      "16 / 9",
+    ),
+  ],
   "/resources/turnkey-ai-server/": [
     // [0] hero
     studioImg(

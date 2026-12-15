@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/shadow-ai-in-healthcare/": [
+    // [0] hero
+    studioImg(
+      "resources/shadow-ai-in-healthcare",
+      "shadow-ai-healthcare.webp",
+      "Coordinator at clinic handoff reviewing referral packets on a personal phone at 6:40 p.m.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/shadow-ai-in-healthcare",
+      "shadow-ai-healthcare-hands-typing-denial-letter-unapproved.webp",
+      "Hands typing a denial letter into an unapproved browser extension at a hospital workstation.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/shadow-ai-in-healthcare",
+      "shadow-ai-healthcare-comparison-table-showing-when-own-ai.webp",
+      "Comparison table showing when to own the AI model versus rent it based on workflow and data sensitivity.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/shadow-ai-in-healthcare",
+      "shadow-ai-healthcare-empty-hospital-break-room-prepared.webp",
+      "Empty hospital break room prepared for sanctioned AI tool pilot with recipe cards and office hours calendar.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/on-premise-ai-for-law-firms/": [
     // [0] hero
     studioImg(

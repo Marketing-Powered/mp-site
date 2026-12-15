@@ -759,6 +759,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/enterprise-ai-server", file: "resources/enterprise-ai-server.md" },
     { href: "/resources/vmware-private-ai-alternative", file: "resources/vmware-private-ai-alternative.md" },
     { href: "/resources/on-premise-ai-for-law-firms", file: "resources/on-premise-ai-for-law-firms.md" },
+    { href: "/resources/shadow-ai-in-healthcare", file: "resources/shadow-ai-in-healthcare.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

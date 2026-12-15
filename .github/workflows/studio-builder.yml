@@ -90,9 +90,11 @@ jobs:
           node scripts/studio-build.mjs prepare
           if ! git diff --quiet "$GITHUB_SHA" HEAD -- scripts/studio-release.json; then
             git push origin "HEAD:refs/heads/studio-ship/${GITHUB_RUN_ID}"
-            gh pr create --draft --base main --head "studio-ship/${GITHUB_RUN_ID}" \
+            if ! gh pr create --draft --base main --head "studio-ship/${GITHUB_RUN_ID}" \
               --title "Review MAIOS website batch ${GITHUB_RUN_ID}" \
-              --body "Prepared from the MAIOS Ship to dev queue by the GitHub site builder. Review all routes and content before merging. This PR does not publish pages."
+              --body "Prepared from the MAIOS Ship to dev queue by the GitHub site builder. Review all routes and content before merging. This PR does not publish pages."; then
+              printf 'GitHub Actions cannot create a PR in this repository. The validated review branch is available at https://github.com/%s/pull/new/studio-ship/%s\n' "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" >> "$GITHUB_STEP_SUMMARY"
+            fi
             printf 'Review branch: `studio-ship/%s`\n' "$GITHUB_RUN_ID" >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Validate the prepared site

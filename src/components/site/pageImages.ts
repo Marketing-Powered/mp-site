@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/self-hosted-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/self-hosted-ai",
+      "self-hosted-ai.webp",
+      "Operations review table with network diagram showing internal systems boundary for self-hosted AI decisions.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/self-hosted-ai",
+      "self-hosted-ai-printed-hhs-business-associate-guidance.webp",
+      "Printed HHS business associate guidance document on desk illustrating PHI boundary decisions for self-hosted AI.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/self-hosted-ai",
+      "self-hosted-ai-comparison-table-apache-2-0-versus-llama.webp",
+      "Comparison table of Apache 2.0 versus Llama 4 Community License requirements for open-weight models.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/self-hosted-ai",
+      "self-hosted-ai-nine-step-flowchart-non-technical-team.webp",
+      "Nine-step flowchart for non-technical team evaluation of self-hosted AI stack.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/private-ai-for-marketing-teams/": [
     // [0] hero
     studioImg(

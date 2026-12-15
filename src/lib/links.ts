@@ -522,6 +522,7 @@ const VALID = new Set<string>([
   "/resources/air-gapped-ai-deployment-checklist",
   "/resources/on-premise-ai-for-financial-services",
   "/resources/private-ai-for-marketing-teams",
+  "/resources/self-hosted-ai",
 ]);
 
 const REMAP: Record<string, string> = {

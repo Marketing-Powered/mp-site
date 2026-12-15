@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/how-llms-work/": [
+    // [0] hero
+    studioImg(
+      "resources/how-llms-work",
+      "how-llms-work.webp",
+      "An on-premises compute rack with organized cables in a dedicated equipment room.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/how-llms-work",
+      "how-llms-work-document-scanner-pulls-unbranded-policy.webp",
+      "A document scanner pulls an unbranded policy page into its feed tray.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/how-llms-work",
+      "how-llms-work-fixed-metal-printing-block-sits-beside.webp",
+      "A fixed metal printing block sits beside removable blank index cards in an archive tray.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/how-llms-work",
+      "how-llms-work-four-step-decision-flow-branches.webp",
+      "A four-step decision flow branches to contracted API or owned inference.",
+      "3 / 2",
+    ),
+  ],
   "/resources/on-premise-ai-for-government/": [
     // [0] hero
     studioImg(

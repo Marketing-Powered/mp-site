@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/ai-server-cost/": [
+    // [0] hero
+    studioImg(
+      "resources/ai-server-cost",
+      "ai-server-cost.webp",
+      "Hospital IT, facilities, and finance leaders reviewing hardware quotes, utility tariffs, and staffing plans on a table.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ai-server-cost",
+      "ai-server-cost-two-column-comparison-3-year-owned-ai.webp",
+      "Two-column comparison of 3-year owned AI server costs versus cloud APIs showing hardware, power, software, labor, and token-based differences.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ai-server-cost",
+      "ai-server-cost-data-center-technician-replacing-failed.webp",
+      "Data-center technician replacing a failed fan inside an open server rack in a corridor.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/ai-server-cost",
+      "ai-server-cost-compliance-officer-director-reviewing.webp",
+      "Compliance officer and IT director reviewing a printed data flow diagram in a hospital corridor.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/private-ai-for-business/": [
     // [0] hero
     studioImg(

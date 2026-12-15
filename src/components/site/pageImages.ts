@@ -86,6 +86,15 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/private-ai-for-business/": [
+    // [0] hero
+    studioImg(
+      "resources/private-ai-for-business",
+      "private-ai-for-business.webp",
+      "Locked server rack in a healthcare data closet showing isolated on-site compute infrastructure.",
+      "16 / 9",
+    ),
+  ],
   "/resources/42-cfr-part-2-and-ai/": [
     // [0] hero
     studioImg(

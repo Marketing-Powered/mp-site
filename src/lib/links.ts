@@ -542,6 +542,7 @@ const VALID = new Set<string>([
   "/resources/on-premise-ai-for-law-firms",
   "/resources/shadow-ai-in-healthcare",
   "/resources/how-to-run-an-llm-locally",
+  "/resources/local-llm-vs-openai-api",
 ]);
 
 const REMAP: Record<string, string> = {

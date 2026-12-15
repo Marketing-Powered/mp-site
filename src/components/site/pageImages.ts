@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/local-llm-vs-openai-api/": [
+    // [0] hero
+    studioImg(
+      "resources/local-llm-vs-openai-api",
+      "local-llm-vs-openai-api.webp",
+      "Hospital IT leaders reviewing local AI inference dashboard in a secure server room.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/local-llm-vs-openai-api",
+      "local-llm-vs-openai-api-local-llm-vs-api-comparison-diagram.webp",
+      "Local LLM vs API comparison diagram showing cost, privacy, limits, and ops differences.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/local-llm-vs-openai-api",
+      "local-llm-vs-openai-api-diagram-token-flow-limits-local.webp",
+      "Diagram of token flow limits for local inference and hosted APIs.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/local-llm-vs-openai-api",
+      "local-llm-vs-openai-api-image-04-photo-security-governance.webp",
+      "Image 04 · Photo · Security and governance in regulated healthcare and enterprise environ",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/how-to-run-an-llm-locally/": [
     // [0] hero
     studioImg(

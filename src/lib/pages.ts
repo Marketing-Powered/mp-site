@@ -761,6 +761,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/on-premise-ai-for-law-firms", file: "resources/on-premise-ai-for-law-firms.md" },
     { href: "/resources/shadow-ai-in-healthcare", file: "resources/shadow-ai-in-healthcare.md" },
     { href: "/resources/how-to-run-an-llm-locally", file: "resources/how-to-run-an-llm-locally.md" },
+    { href: "/resources/local-llm-vs-openai-api", file: "resources/local-llm-vs-openai-api.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

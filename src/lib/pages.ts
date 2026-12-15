@@ -467,6 +467,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/who-we-help/peptide-manufacturers", file: "who-we-help/peptide-manufacturers.md" },
     { href: "/who-we-help/small-business/private-ai", file: "who-we-help/small-business/private-ai.md" },
     { href: "/who-we-help/collagen-peptide-supplement-brands", file: "who-we-help/collagen-peptide-supplement-brands.md" },
+    { href: "/who-we-help/multi-location/private-ai", file: "who-we-help/multi-location/private-ai.md" },
   ],
   "who-we-help/behavioral-health.md": [
     { href: "/who-we-help/behavioral-health/residential-treatment", file: "who-we-help/behavioral-health/residential-treatment.md" },

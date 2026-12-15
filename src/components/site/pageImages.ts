@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/who-we-help/multi-location/private-ai/": [
+    // [0] hero
+    studioImg(
+      "who-we-help/multi-location/private-ai",
+      "private-ai-multi-location.webp",
+      "Regional multi-location healthcare network headquarters building at dawn with empty parking lot.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "who-we-help/multi-location/private-ai",
+      "private-ai-multi-location-ringing-desk-phone-intake-folder-call.webp",
+      "Ringing desk phone and intake folder with call notes on an empty hospital admissions station counter.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "who-we-help/multi-location/private-ai",
+      "private-ai-multi-location-comparison-diagram-showing-retargeting.webp",
+      "Comparison diagram showing retargeting restrictions on public platforms versus available optimization methods with owned infrastructure.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "who-we-help/multi-location/private-ai",
+      "private-ai-multi-location-flow-diagram-five-boundary-review-checks.webp",
+      "Flow diagram of five boundary review checks that marketing and IT should complete together.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/ollama-for-business/": [
     // [0] hero
     studioImg(

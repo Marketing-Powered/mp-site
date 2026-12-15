@@ -160,7 +160,7 @@ export default function MarkdownPage({
             )}
             {author && (
               <p className="mt-6 text-[0.95rem] text-white/55">
-                <span className="text-white/40">By </span>
+                <span className="text-white/60">By </span>
                 <Link
                   href={author.href}
                   rel="author"
@@ -168,7 +168,7 @@ export default function MarkdownPage({
                 >
                   {author.name}
                 </Link>
-                <span className="text-white/40">, {author.jobTitle}</span>
+                <span className="text-white/60">, {author.jobTitle}</span>
               </p>
             )}
             <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">

@@ -9,7 +9,7 @@ on:
       mode:
         description: Check the queue, prepare a review branch, or report a verified release
         type: choice
-        options: [check, prepare, refresh, report]
+        options: [check, prepare, refresh, report, approve]
         default: check
       page_limit:
         description: Maximum pages to prepare (1 to 30)
@@ -30,6 +30,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  approve:
+    if: inputs.mode == 'approve' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      id-token: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/studio-approve-public.mjs
   queue:
     if: github.event_name == 'schedule' || inputs.mode == 'check'
     runs-on: ubuntu-latest

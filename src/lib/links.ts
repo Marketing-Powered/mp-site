@@ -550,6 +550,7 @@ const VALID = new Set<string>([
   "/resources/ai-audit-logs-and-access-control",
   "/resources/soc-2-for-ai-platforms",
   "/resources/supermicro-and-hpe-ai-server-alternatives",
+  "/resources/on-premise-ai-for-manufacturing",
 ]);
 
 const REMAP: Record<string, string> = {

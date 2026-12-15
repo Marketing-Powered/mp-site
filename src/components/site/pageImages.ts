@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/on-premise-ai-for-manufacturing/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-for-manufacturing",
+      "on-premise-ai-for-factories.webp",
+      "Factory press cell with cameras monitoring a fixture and quality technician at HMI panel",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-for-manufacturing",
+      "on-premise-ai-for-factories-reliability-lead-examining-disconnected.webp",
+      "Reliability lead examining disconnected vibration and thermal data beside industrial motor on factory floor",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-for-manufacturing",
+      "on-premise-ai-for-factories-two-column-comparison-showing-local.webp",
+      "Two-column comparison showing local on-floor AI uses for defect detection, maintenance parsing and manuals versus cloud API risks",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai-for-manufacturing",
+      "on-premise-ai-for-factories-numbered-9-step-vertical-checklist.webp",
+      "Numbered 9-step vertical checklist diagram for implementing local AI on plant floor with zones, payloads and WAN test",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/supermicro-and-hpe-ai-server-alternatives/": [
     // [0] hero
     studioImg(

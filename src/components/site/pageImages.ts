@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/careers/": [
+    // [0] hero
+    studioImg(
+      "careers",
+      "marketing-powered-careers.webp",
+      "Wide exterior view of a business entrance with wayfinding, parking access, and a visible reception area.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "careers",
+      "marketing-powered-careers-ringing-desk-telephone-beside-unlabeled.webp",
+      "A ringing desk telephone beside an unlabeled appointment ledger and an open reception doorway.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "careers",
+      "marketing-powered-careers-technician-s-gloved-hand-adjusts-cable.webp",
+      "A technician’s gloved hand adjusts cable routing beside unbranded local computing equipment.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "careers",
+      "marketing-powered-careers-unreadable-role-information-sheet.webp",
+      "An unreadable role-information sheet on a clipboard with an envelope and pen.",
+      "3 / 2",
+    ),
+  ],
   "/resources/ai-hardware-scarcity-small-business/": [
     // [0] hero
     studioImg(

@@ -23,3 +23,13 @@ async function studio(path, method = 'GET') {
 const queue = await studio('queue');
 await studio('heartbeat', 'POST');
 console.log(`Ready: ${queue.ready}. Queued: ${queue.items.length}. Held: ${queue.held.length}. Claimed: ${queue.building.length}.`);
+const held = { approval: 0, nonpublic: 0, existing_page: 0, draft_or_qa: 0, other: 0 };
+for (const item of queue.held) {
+  const reason = String(item.held || '');
+  const category = /human final approval/i.test(reason) ? 'approval'
+    : /internal or nonpublic/i.test(reason) ? 'nonpublic'
+    : /live page already exists/i.test(reason) ? 'existing_page'
+    : /draft|QA/i.test(reason) ? 'draft_or_qa' : 'other';
+  held[category]++;
+}
+console.log(`Held reasons (counts only): ${JSON.stringify(held)}`);

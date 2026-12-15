@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/soc-2-for-ai-platforms/": [
+    // [0] hero
+    studioImg(
+      "resources/soc-2-for-ai-platforms",
+      "soc-2-ai-platform.webp",
+      "IT and compliance leaders reviewing AI platform architecture diagrams in a regulated setting conference room.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/soc-2-for-ai-platforms",
+      "soc-2-ai-platform-diagram-showing-soc-2-attested-controls.webp",
+      "Diagram showing SOC 2-attested controls inside a defined AI system boundary with out of scope areas.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/soc-2-for-ai-platforms",
+      "soc-2-ai-platform-side-side-comparison-soc-2-sectoral-laws.webp",
+      "Side-by-side comparison of SOC 2, sectoral laws, and internal policy responsibilities for AI platforms.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/soc-2-for-ai-platforms",
+      "soc-2-ai-platform-ai-vendor-soc-2-evaluation-checklist-key.webp",
+      "AI vendor SOC 2 evaluation checklist with key items for scope, type, boundary, and contracts.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/ai-audit-logs-and-access-control/": [
     // [0] hero
     studioImg(

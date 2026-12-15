@@ -767,6 +767,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/ehr-and-crm-integration-for-private-ai", file: "resources/ehr-and-crm-integration-for-private-ai.md" },
     { href: "/resources/edge-ai-hardware", file: "resources/edge-ai-hardware.md" },
     { href: "/resources/ai-audit-logs-and-access-control", file: "resources/ai-audit-logs-and-access-control.md" },
+    { href: "/resources/soc-2-for-ai-platforms", file: "resources/soc-2-for-ai-platforms.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

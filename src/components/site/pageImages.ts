@@ -10074,22 +10074,8 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/healthcare-local-seo",
       "healthcare-local-seo.webp",
-      "Healthcare marketing leader reviewing multi-site location maps and reports in a professional office.",
-      "16 / 9",
-    ),
-    // [1] section image
-    studioImg(
-      "services/healthcare-local-seo",
-      "healthcare-local-seo-healthcare-operations-marketing-leaders.webp",
-      "Healthcare operations and marketing leaders discussing multi-site performance reports in an office.",
-      "1600 / 1067",
-    ),
-    // [2] section image
-    studioImg(
-      "services/healthcare-local-seo",
-      "healthcare-local-seo-infographic-how-should-healthcare-local.webp",
-      "Infographic · How should healthcare local SEO be measured against qualified calls an",
-      "1600 / 1067",
+      "Wide exterior view of a multi-site healthcare campus at dusk",
+      "7 / 4",
     ),
   ],
   "/resources/behavioral-health-marketing-strategies/": [

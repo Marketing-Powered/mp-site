@@ -773,6 +773,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/on-premise-ai-for-government", file: "resources/on-premise-ai-for-government.md" },
     { href: "/resources/how-llms-work", file: "resources/how-llms-work.md" },
     { href: "/resources/n8n-self-hosted-ai-starter-kit", file: "resources/n8n-self-hosted-ai-starter-kit.md" },
+    { href: "/resources/business-case-for-on-premise-ai", file: "resources/business-case-for-on-premise-ai.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

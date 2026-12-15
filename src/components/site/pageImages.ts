@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/business-case-for-on-premise-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/business-case-for-on-premise-ai",
+      "business-case-for-on-premises-ai-infrastructure.webp",
+      "Finance and IT leaders in hospital boardroom reviewing printed on-premises AI financial model pages.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/business-case-for-on-premise-ai",
+      "business-case-for-on-premises-ai-infrastructure-process-deciding-premises-ai-workloads.webp",
+      "Process for deciding on on-premises AI: workloads, utilization, TCO, governance, decision.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/business-case-for-on-premise-ai",
+      "business-case-for-on-premises-ai-infrastructure-illustrative-cost-stack-comparison.webp",
+      "Illustrative cost stack comparison for on-premises, cloud, and hybrid AI.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/business-case-for-on-premise-ai",
+      "business-case-for-on-premises-ai-infrastructure-cfo-template-tabs-building-premises-ai.webp",
+      "CFO template tabs for building an on-premises AI business case.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/n8n-self-hosted-ai-starter-kit/": [
     // [0] hero
     studioImg(

@@ -86,6 +86,15 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/aws-bedrock-hipaa-vs-on-premise-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/aws-bedrock-hipaa-vs-on-premise-ai",
+      "aws-bedrock-hipaa-compliant-ai-agents.webp",
+      "Hospital security office with information security officer, infrastructure lead, and intake manager reviewing agent design and AWS accounts.",
+      "16 / 9",
+    ),
+  ],
   "/resources/private-ai-call-transcript-analysis/": [
     // [0] hero
     studioImg(

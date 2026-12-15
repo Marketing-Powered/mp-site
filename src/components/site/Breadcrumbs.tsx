@@ -59,7 +59,7 @@ export default function Breadcrumbs({ url, current }: { url: string; current: st
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <nav
-        className="flex flex-wrap items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-white/35"
+        className="flex flex-wrap items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-white/70"
         style={{ fontFamily: mono }}
         aria-label="Breadcrumb"
       >

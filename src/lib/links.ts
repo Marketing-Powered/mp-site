@@ -547,6 +547,7 @@ const VALID = new Set<string>([
   "/who-we-help/multi-location/private-ai",
   "/resources/ehr-and-crm-integration-for-private-ai",
   "/resources/edge-ai-hardware",
+  "/resources/ai-audit-logs-and-access-control",
 ]);
 
 const REMAP: Record<string, string> = {

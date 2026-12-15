@@ -766,6 +766,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/ollama-for-business", file: "resources/ollama-for-business.md" },
     { href: "/resources/ehr-and-crm-integration-for-private-ai", file: "resources/ehr-and-crm-integration-for-private-ai.md" },
     { href: "/resources/edge-ai-hardware", file: "resources/edge-ai-hardware.md" },
+    { href: "/resources/ai-audit-logs-and-access-control", file: "resources/ai-audit-logs-and-access-control.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

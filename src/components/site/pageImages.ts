@@ -86,6 +86,15 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/ai-audit-logs-and-access-control/": [
+    // [0] hero
+    studioImg(
+      "resources/ai-audit-logs-and-access-control",
+      "ai-audit-logs.webp",
+      "Security and IT leaders reviewing abstracted AI system architecture on a screen during an audit preparation meeting.",
+      "16 / 9",
+    ),
+  ],
   "/resources/edge-ai-hardware/": [
     // [0] hero
     studioImg(

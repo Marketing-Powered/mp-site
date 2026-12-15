@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/enterprise-ai-server/": [
+    // [0] hero
+    studioImg(
+      "resources/enterprise-ai-server",
+      "best-enterprise-ai-server.webp",
+      "Enterprise AI server rack in a data center room",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/enterprise-ai-server",
+      "best-enterprise-ai-server-api-invoice-colo-quote-documents-table.webp",
+      "API invoice and colo quote documents on a table",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/enterprise-ai-server",
+      "best-enterprise-ai-server-comparison-bf16-fp16-versus-int8-4-bit.webp",
+      "Comparison of BF16 FP16 versus INT8 4-bit quantization trade-offs",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/enterprise-ai-server",
+      "best-enterprise-ai-server-five-step-process-deploying-monitoring.webp",
+      "Five-step process for deploying and monitoring owned compute",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/aws-bedrock-hipaa-vs-on-premise-ai/": [
     // [0] hero
     studioImg(

@@ -756,6 +756,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/hipaa-compliant-ai-tools", file: "resources/hipaa-compliant-ai-tools.md" },
     { href: "/resources/private-ai-call-transcript-analysis", file: "resources/private-ai-call-transcript-analysis.md" },
     { href: "/resources/aws-bedrock-hipaa-vs-on-premise-ai", file: "resources/aws-bedrock-hipaa-vs-on-premise-ai.md" },
+    { href: "/resources/enterprise-ai-server", file: "resources/enterprise-ai-server.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

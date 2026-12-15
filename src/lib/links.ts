@@ -537,6 +537,7 @@ const VALID = new Set<string>([
   "/resources/hipaa-compliant-ai-tools",
   "/resources/private-ai-call-transcript-analysis",
   "/resources/aws-bedrock-hipaa-vs-on-premise-ai",
+  "/resources/enterprise-ai-server",
 ]);
 
 const REMAP: Record<string, string> = {

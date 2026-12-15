@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/ollama-for-business/": [
+    // [0] hero
+    studioImg(
+      "resources/ollama-for-business",
+      "ollama-local-llm.webp",
+      "A local server rack with network cables in a small equipment room.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ollama-for-business",
+      "ollama-local-llm-external-storage-drive-compact-computer.webp",
+      "An external storage drive, compact computer chassis, and Ethernet cable on an equipment shelf.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ollama-for-business",
+      "ollama-local-llm-flow-diagram-showing-applications.webp",
+      "A flow diagram showing applications passing through identity and queue controls before reaching Ollama and a local model.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/ollama-for-business",
+      "ollama-local-llm-compact-gpu-server-chassis-above-deeper.webp",
+      "A compact GPU server chassis above a deeper multi-GPU server chassis in an equipment rack.",
+      "3 / 2",
+    ),
+  ],
   "/resources/local-llm-vs-openai-api/": [
     // [0] hero
     studioImg(

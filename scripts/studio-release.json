@@ -1,35 +1,13 @@
 {
-  "release": "93536596-719a-4cf9-8514-2fccf8d3ed43",
-  "batch": "github-49474853941-1",
+  "release": "766eaf1a-6301-4db2-ae35-5d8e5715c398",
+  "batch": "github-49475781700-1",
   "pages": [
     {
-      "id": "744bd4a0-dea7-4f55-96fa-7b37329c71f9",
-      "route": "/resources/how-llms-work/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "6e3dc53a-bc07-4dc4-a21e-dca501d50df0",
-      "route": "/resources/n8n-self-hosted-ai-starter-kit/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well.",
-        "A code block was dropped."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
-    },
-    {
-      "id": "87aae352-2412-4e16-8f91-04357a3c35dd",
-      "route": "/resources/business-case-for-on-premise-ai/",
-      "warnings": [
-        "A table was turned into a bulleted list. Check it reads well.",
-        "A code block was dropped."
-      ],
-      "hub": "added to resources/index.md",
-      "work": "page"
+      "id": "79150277-700f-4594-9821-8c614c99c226",
+      "route": "/services/healthcare-local-seo/",
+      "warnings": [],
+      "hub": null,
+      "work": "graphics_only"
     }
   ]
 }

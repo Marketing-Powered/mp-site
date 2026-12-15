@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/edge-ai-hardware/": [
+    // [0] hero
+    studioImg(
+      "resources/edge-ai-hardware",
+      "edge-ai-hardware.webp",
+      "Locked server closet with edge AI hardware inside a clinic for local inference.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/edge-ai-hardware",
+      "edge-ai-hardware-intake-coordinator-clinic-reception.webp",
+      "Intake coordinator at clinic reception handling a call when internet is unavailable.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/edge-ai-hardware",
+      "edge-ai-hardware-comparison-diagram-public-cloud-versus.webp",
+      "Comparison diagram of public cloud versus local inference for privacy and network isolation.",
+      "1600 / 1067",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/edge-ai-hardware",
+      "edge-ai-hardware-operations-director-lead-reviewing.webp",
+      "Operations director and IT lead reviewing hardware purchase documents in a hospital corridor.",
+      "1600 / 1067",
+    ),
+  ],
   "/resources/ehr-and-crm-integration-for-private-ai/": [
     // [0] hero
     studioImg(

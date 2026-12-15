@@ -86,6 +86,29 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/ehr-and-crm-integration-for-private-ai/": [
+    // [0] hero
+    studioImg(
+      "resources/ehr-and-crm-integration-for-private-ai",
+      "ehr-ai-integration.webp",
+      "Hospital server room showing secure local hardware conduit between EHR and CRM systems.",
+      "16 / 9",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/ehr-and-crm-integration-for-private-ai",
+      "ehr-ai-integration-empty-healthcare-intake-desk-phone-forms.webp",
+      "Empty healthcare intake desk with phone, forms and location schedule showing operational split.",
+      "1600 / 1067",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/ehr-and-crm-integration-for-private-ai",
+      "ehr-ai-integration-comparison-table-showing-which-data.webp",
+      "Comparison table showing which data fields stay in clinical system versus narrow fields allowed to cross to CRM.",
+      "1600 / 1067",
+    ),
+  ],
   "/who-we-help/multi-location/private-ai/": [
     // [0] hero
     studioImg(

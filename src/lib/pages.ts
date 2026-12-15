@@ -770,6 +770,7 @@ export const HUB_CHILDREN: Record<string, { href: string; file: string; tag?: st
     { href: "/resources/soc-2-for-ai-platforms", file: "resources/soc-2-for-ai-platforms.md" },
     { href: "/resources/supermicro-and-hpe-ai-server-alternatives", file: "resources/supermicro-and-hpe-ai-server-alternatives.md" },
     { href: "/resources/on-premise-ai-for-manufacturing", file: "resources/on-premise-ai-for-manufacturing.md" },
+    { href: "/resources/on-premise-ai-for-government", file: "resources/on-premise-ai-for-government.md" },
   ],
   "legal/index.md": [
     { href: "/legal/terms", file: "legal/terms.md" },

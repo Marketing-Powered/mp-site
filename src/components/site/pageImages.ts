@@ -86,6 +86,36 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/on-premise-ai-for-government/": [
+    // [0] hero
+    studioImg(
+      "resources/on-premise-ai-for-government",
+      "on-premise-ai-for-government.webp",
+      "An open government facility equipment room with an on-site server cabinet visible from an empty corridor.",
+      "3 / 2",
+    ),
+    // [1] section image
+    studioImg(
+      "resources/on-premise-ai-for-government",
+      "on-premise-ai-for-government-network-cable-passes-through-wall.webp",
+      "A network cable passes through a wall conduit from an interior agency area toward an exterior service passage.",
+      "3 / 2",
+    ),
+    // [2] section image
+    studioImg(
+      "resources/on-premise-ai-for-government",
+      "on-premise-ai-for-government-electrical-distribution-area-reserved.webp",
+      "An electrical distribution area and reserved floor space in a government building utility room.",
+      "3 / 2",
+    ),
+    // [3] section image
+    studioImg(
+      "resources/on-premise-ai-for-government",
+      "on-premise-ai-for-government-five-step-flow-provisioning-owned.webp",
+      "A five-step flow for provisioning owned systems from data classification through access governance.",
+      "3 / 2",
+    ),
+  ],
   "/resources/on-premise-ai-for-manufacturing/": [
     // [0] hero
     studioImg(

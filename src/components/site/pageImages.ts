@@ -86,6 +86,15 @@ const DECO_WINDOW = decoCover("home-experience-window-light.jpg");
 const DECO_ROWS = decoCover("home-infrastructure-light-rows.jpg");
 
 const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
+  "/resources/turnkey-ai-server/": [
+    // [0] hero
+    studioImg(
+      "resources/turnkey-ai-server",
+      "turnkey-ai-server.webp",
+      "Turnkey AI server being installed in a locked closet next to phone system in a healthcare facility.",
+      "16 / 9",
+    ),
+  ],
   "/resources/self-hosted-ai/": [
     // [0] hero
     studioImg(

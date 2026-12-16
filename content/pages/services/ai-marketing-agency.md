@@ -5,8 +5,8 @@ primary_keyword: ""
 ---
 
 SEO METADATA
-Title tag: AI Marketing Agency: How to Evaluate Real Capabilities
-Meta description: Evaluate an AI marketing agency on paid media accountability, conversion architecture, full-funnel attribution, and owned compute governance.
+Title tag: How to Choose an AI Marketing Agency: What to Look For
+Meta description: Evaluate AI marketing agencies on strategy, campaign accountability, attribution, data control and the infrastructure behind their claims.
 H1: AI Marketing Agency: How to Evaluate Real Capabilities
 Hero image alt: Wide exterior shot of glass entrance doors and stone walkway at a multi-location outpatient facility at dawn.
 

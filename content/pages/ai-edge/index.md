@@ -5,8 +5,8 @@ primary_keyword: ""
 ---
 
 SEO METADATA
-Title tag: Operator-Led AI Marketing Systems | Marketing Powered
-Meta description: Operator-led, AI-native marketing with owned local infrastructure, HIPAA-aware workflows, and admission-level attribution for regulated organizations.
+Title tag: AI Marketing Built on Owned Infrastructure | Marketing Powered
+Meta description: Combine experienced marketing operators, owned AI infrastructure and human review for healthcare and other regulated organizations.
 H1: Operator-led AI marketing systems built for regulated growth
 Hero image alt: A short server rack in a plain equipment room with blue and green indicator lights and bundled cabling.
 

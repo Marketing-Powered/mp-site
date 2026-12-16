@@ -5,8 +5,8 @@ primary_keyword: ""
 ---
 
 SEO METADATA
-Title tag: South Florida Marketing Services | Areas We Serve
-Meta description: Marketing Powered serves Palm Beach Gardens, West Palm Beach, and Jupiter with paid media, local search, conversion pages, and accountable attribution.
+Title tag: South Florida Marketing Agency | Areas We Serve
+Meta description: Explore local SEO, Google Ads, websites and measurement for businesses in Palm Beach Gardens, West Palm Beach and Jupiter.
 H1: South Florida marketing services: Areas we serve
 Hero image alt: A wide sunlit South Florida boulevard with palm trees in Palm Beach Gardens under a clear sky.
 

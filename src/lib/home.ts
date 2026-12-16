@@ -22,9 +22,9 @@
 
 export const homeContent = {
   seo: {
-    title: "Experienced Growth Marketing Agency | Marketing Powered",
+    title: "Healthcare & Growth Marketing Agency | Marketing Powered",
     description:
-      "Marketing leadership for hospitals, health systems, and multi-location organizations, with owned technology and execution tied to measurable growth.",
+      "Connect paid media, SEO, websites and measurement with experienced marketing leadership for healthcare and multi-location organizations.",
   },
 
   /* Field patch merged into the existing Organization entity. */

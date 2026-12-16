@@ -6,8 +6,8 @@ author: "mike-hulick"
 ---
 
 SEO METADATA
-Title tag: Mental Health Marketing Playbook for Operators
-Meta description: Build mental health marketing around clinical capacity, Google and Meta ad rules, HIPAA boundaries, and admission-level attribution.
+Title tag: Mental Health Marketing Playbook: Ads, Intake & Measurement
+Meta description: Build a mental health marketing plan around clinical capacity, ad policies, privacy boundaries and tracking from inquiry to admission.
 H1: Mental Health Marketing Playbook
 Hero image alt: Exterior view of a modern healthcare facility entrance at sunrise with stone paving and green foliage.
 

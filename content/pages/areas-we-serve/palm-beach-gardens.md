@@ -6,8 +6,8 @@ secondary_keywords: "digital marketing agency Palm Beach Gardens"
 ---
 
 SEO METADATA
-Title tag: Marketing Agency Palm Beach Gardens | Marketing Powered
-Meta description: Local search, Google Ads, websites and attribution for Palm Beach Gardens businesses. Choose a starting point and request a strategy call.
+Title tag: Marketing Agency in Palm Beach Gardens | Marketing Powered
+Meta description: Grow your local visibility with Google Ads, local SEO, websites and measurement tailored to Palm Beach Gardens businesses.
 H1: A marketing agency Palm Beach Gardens businesses can evaluate
 Hero image alt: A business owner and a marketing lead reviewing a printed inquiry log next to a laptop showing a call log.
 

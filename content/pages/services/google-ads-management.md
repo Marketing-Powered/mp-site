@@ -5,8 +5,8 @@ primary_keyword: ""
 ---
 
 SEO METADATA
-Title tag: Google Ads for Treatment Centers | Marketing Powered
-Meta description: Operator-led Google Ads management for treatment centers built for sensitive healthcare rules, LegitScript workflows, and admission attribution.
+Title tag: Google Ads for Treatment Centers | Reach Qualified Patients
+Meta description: Put treatment center ad spend to work with policy-aware Google Ads, LegitScript workflows and measurement tied to admissions.
 H1: Google Ads management for treatment centers
 Hero image alt: Exterior entrance of a modern healthcare facility at dusk with subtle accent lighting and landscaped greenery.
 

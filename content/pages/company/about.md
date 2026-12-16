@@ -5,8 +5,8 @@ primary_keyword: ""
 ---
 
 SEO METADATA
-Title tag: About Marketing Powered | Leadership and Experience
-Meta description: Operator-led marketing for healthcare and regulated markets, founded by a former healthcare CMO with large-scale paid media and attribution experience.
+Title tag: About Marketing Powered | Healthcare Marketing Experience
+Meta description: Meet the operator-led marketing firm helping healthcare and multi-location organizations connect strategy, campaigns and measurement.
 H1: About Marketing Powered: Leadership and Experience
 Hero image alt: Former healthcare CMO standing in office corridor reviewing documents.
 

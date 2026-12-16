@@ -6,8 +6,8 @@ secondary_keywords: "patient acquisition, admissions marketing"
 ---
 
 SEO METADATA
-Title tag: Patient Acquisition Marketing That Connects to Revenue
-Meta description: Patient acquisition marketing measured against admissions and open capacity, not inquiry volume alone. For treatment centers and health systems.
+Title tag: Patient Acquisition Marketing for Health Systems & Treatment
+Meta description: Align patient acquisition with open capacity, qualified inquiries and measurable admissions or kept appointments.
 H1: Patient Acquisition Marketing Tied to Revenue
 Hero image alt: Marketing and admissions leaders review a planning sheet together.
 

@@ -6,8 +6,8 @@ secondary_keywords: "hospital marketing agency, health system marketing"
 ---
 
 SEO METADATA
-Title tag: Hospital Digital Marketing Services | Marketing Powered
-Meta description: Hospital digital marketing: Improve service-line demand, location reporting and patient acquisition planning with an operator-led healthcare marketing agency.
+Title tag: Hospital Marketing for Service Lines & Patient Acquisition
+Meta description: Connect hospital marketing to service-line demand, location needs and patient acquisition with operator-led campaigns and reporting.
 H1: Hospital Digital Marketing Services
 Hero image alt: Hospital marketing leaders reviewing operational service line capacity and campaign analytics in a conference room.
 

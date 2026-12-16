@@ -6,8 +6,8 @@ secondary_keywords: "SEO for therapists, therapist SEO, local SEO for therapists
 ---
 
 SEO METADATA
-Title tag: SEO for Therapists and Group Practices
-Meta description: Drive qualified patient inquiries and scheduled appointments with technical and local SEO built specifically for private therapy practices.
+Title tag: SEO for Therapists & Group Practices | Marketing Powered
+Meta description: Help people find the right therapist with local and technical SEO built for private practices, provider visibility and patient inquiries.
 H1: SEO for Therapists: Get Your Practice Found Locally
 Hero image alt: A practice founder reviews intake schedules on a desktop monitor in a brightly lit outpatient clinic office.
 

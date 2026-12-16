@@ -6,8 +6,8 @@ author: "mike-hulick"
 ---
 
 SEO METADATA
-Title tag: Healthcare PPC: Structuring Search for Qualified Demand
-Meta description: Structure healthcare PPC for qualified patient demand using intent-segmented campaigns, compliant landing pages, and intake-level attribution.
+Title tag: Healthcare PPC Guide: Reach More Qualified Patients
+Meta description: Learn how to structure healthcare paid search around patient intent, landing pages, policy requirements and intake-level measurement.
 H1: Healthcare PPC: structuring search for qualified patient demand
 Hero image alt: Exterior view of a modern outpatient medical center with glass doors and manicured landscaping under a clear morning sky.
 

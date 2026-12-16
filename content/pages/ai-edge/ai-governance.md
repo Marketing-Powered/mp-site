@@ -5,8 +5,8 @@ primary_keyword: ""
 ---
 
 SEO METADATA
-Title tag: AI Governance for Healthcare Marketing | Marketing Powered
-Meta description: AI governance for healthcare marketing: data boundaries, model selection, human review, and audit trails for HIPAA-aware, LegitScript-aware teams.
+Title tag: AI Governance for Healthcare Marketing: A Practical Guide
+Meta description: Build a practical AI governance process with data boundaries, model selection, human review and audit trails for healthcare marketing teams.
 H1: AI Governance for Healthcare Marketing Leaders
 Hero image alt: Empty hospital corridor at night representing AI governance for healthcare marketing leaders
 

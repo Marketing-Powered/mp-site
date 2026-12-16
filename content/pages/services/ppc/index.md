@@ -5,8 +5,8 @@ primary_keyword: ""
 ---
 
 SEO METADATA
-Title tag: AI PPC Agency for Regulated Markets | Marketing Powered
-Meta description: Operator-led AI PPC agency for healthcare and regulated firms. Built on owned local AI infrastructure and attribution tracked to admission or revenue.
+Title tag: AI PPC Agency for Healthcare & Regulated Markets
+Meta description: Make PPC spend more accountable with expert-led campaigns, owned AI infrastructure and measurement tied to admissions or revenue.
 H1: AI PPC agency built for regulated and multi-location growth
 Hero image alt: A wide exterior photo of a multi-specialty healthcare facility at sunrise with open sky on the left.
 

@@ -5,8 +5,8 @@ primary_keyword: ""
 ---
 
 SEO METADATA
-Title tag: Marketing Agency in Jupiter, Florida | Marketing Powered
-Meta description: Operator-led marketing for Jupiter, FL businesses and healthcare groups: paid search, local SEO, landing pages, and attribution tied to real outcomes.
+Title tag: Marketing Agency in Jupiter, FL | Marketing Powered
+Meta description: Connect local SEO, paid search and landing pages to qualified inquiries with marketing services for Jupiter businesses and healthcare groups.
 H1: Marketing services for Jupiter businesses
 Hero image alt: Exterior view of a modern two-story commercial building in Jupiter under morning sunlight with palm trees and green landscaping.
 

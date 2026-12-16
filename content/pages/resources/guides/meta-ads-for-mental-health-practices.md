@@ -6,8 +6,8 @@ author: "mike-hulick"
 ---
 
 SEO METADATA
-Title tag: Meta Ads for Mental Health Practices: Rules and Setup
-Meta description: Practical rules for Meta ads at mental health practices: personal attributes, health-data limits, creative, landing pages, and attribution.
+Title tag: Meta Ads for Mental Health: Rules, Creative & Tracking
+Meta description: Plan Facebook and Instagram ads for mental health practices with guidance on personal attributes, health data, creative and measurement.
 H1: Meta Ads for Mental Health Practices
 Hero image alt: Small marketing team standing and reviewing campaign data together in a calm office.
 

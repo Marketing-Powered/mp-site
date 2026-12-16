@@ -6,8 +6,8 @@ secondary_keywords: "behavioral health landing page optimization, treatment cent
 ---
 
 SEO METADATA
-Title tag: Healthcare CRO for qualified intakes | Marketing Powered
-Meta description: First-visit healthcare CRO for qualified intakes, HIPAA-aware measurement, Google Health remarketing limits, and admission-level attribution.
+Title tag: Healthcare Conversion Rate Optimization for Better Intake
+Meta description: Improve the path from first visit to qualified inquiry with healthcare landing pages, intake handoffs and privacy-aware measurement.
 H1: Healthcare conversion rate optimization built for qualified intakes
 Hero image alt: Exterior view of a modern healthcare clinic building at twilight with an illuminated glass entrance and concrete walkway.
 

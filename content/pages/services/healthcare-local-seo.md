@@ -6,8 +6,8 @@ secondary_keywords: "local seo for healthcare, healthcare seo"
 ---
 
 SEO METADATA
-Title tag: Healthcare Local SEO | Marketing Powered
-Meta description: Healthcare local SEO for multi-site practices: ownership, listings, and measurement from inquiry to admission.
+Title tag: Healthcare Local SEO for Multi-Location Providers
+Meta description: Help patients find the right location with accurate Google profiles, local pages and measurement from search to qualified inquiry.
 H1: Healthcare Local SEO for Multi-Site Practices
 Hero image alt: Healthcare marketing leader reviewing multi-site location maps and reports in a professional office.
 

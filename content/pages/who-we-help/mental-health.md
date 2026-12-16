@@ -6,8 +6,8 @@ secondary_keywords: "mental health marketing, mental health marketing services, 
 ---
 
 SEO METADATA
-Title tag: Mental Health Marketing Agency | Marketing Powered
-Meta description: Mental health marketing agency for practices and multi-site providers. Connect campaigns to qualified inquiries and scheduled appointments.
+Title tag: Mental Health Marketing Agency for Practices & Groups
+Meta description: Connect paid media, websites and measurement to qualified inquiries and scheduled appointments for mental health practices and multi-site providers.
 H1: Mental Health Marketing Agency for Providers
 Hero image alt: Practice leader and admissions coordinator review scheduling capacity together.
 

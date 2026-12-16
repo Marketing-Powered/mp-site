@@ -6,8 +6,8 @@ secondary_keywords: "website design for treatment centers, behavioral health web
 ---
 
 SEO METADATA
-Title tag: Addiction Treatment Website Design for Admissions
-Meta description: Addiction treatment website design that ties page structure to qualified calls, intake completion, and scheduled assessments.
+Title tag: Addiction Treatment Website Design Built for Intake
+Meta description: Help qualified visitors take the next step with treatment center websites built around clear information, calls and assessment requests.
 H1: Addiction Treatment Website Design That Supports Admissions
 Hero image alt: A behavioral health operations leader and admissions coordinator review intake workflows on a monitor in a modern administrative office.
 

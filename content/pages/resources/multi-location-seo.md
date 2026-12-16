@@ -7,8 +7,8 @@ author: "mike-hulick"
 ---
 
 SEO METADATA
-Title tag: Multi-Location SEO: Rank Every Site Without Duplicate Content
-Meta description: Scale multi-location SEO across every market without duplicate content penalties. Learn URL architecture, profile alignment, schema, and review systems.
+Title tag: Multi-Location SEO Guide: Build Visibility Across Locations
+Meta description: Learn how to organize location pages, business profiles, structured data and reviews for a stronger multi-location search strategy.
 H1: Multi-Location SEO: How to Rank Every Location Without Duplicate Content
 Hero image alt: A healthcare marketing director reviews multi-facility performance metrics on an office display.
 

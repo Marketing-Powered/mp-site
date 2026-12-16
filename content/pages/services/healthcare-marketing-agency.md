@@ -6,8 +6,8 @@ secondary_keywords: "healthcare digital marketing agency, medical marketing agen
 ---
 
 SEO METADATA
-Title tag: Healthcare Marketing Agency: Vetting & Strategy Guide
-Meta description: Learn what to expect from a healthcare marketing agency. Evaluate attribution, HIPAA compliance, and paid media performance without vanity metrics.
+Title tag: How to Choose a Healthcare Marketing Agency | Guide
+Meta description: Compare healthcare marketing partners on campaign strategy, data handling, attribution and the patient outcomes they can actually measure.
 H1: Healthcare Marketing Agency: What to Expect and How to Choose One
 Hero image alt: Hospital marketing director and clinical administrator reviewing ambulatory service-line scheduling data on a tablet.
 

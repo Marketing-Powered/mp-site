@@ -6,8 +6,8 @@ secondary_keywords: "Meta ads for mental health, rehab social ads, policy-safe c
 ---
 
 SEO METADATA
-Title tag: Mental Health Facebook Ads Management | Marketing Powered
-Meta description: Mental health facebook ads with policy-reviewed creative, qualified inquiries, and measurement through a scheduled appointment.
+Title tag: Mental Health Facebook Ads Management for Practices
+Meta description: Reach the right audience with policy-reviewed Facebook and Instagram ads, then connect inquiries to scheduled appointments where data allows.
 H1: Meta Ads Management for Mental Health and Treatment Providers
 Hero image alt: Healthcare marketing leader reviewing Meta ads performance data in a professional office setting.
 

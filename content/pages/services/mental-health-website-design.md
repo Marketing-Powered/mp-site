@@ -6,8 +6,8 @@ secondary_keywords: "website design for mental health professionals (210 / KD8),
 ---
 
 SEO METADATA
-Title tag: Mental Health Website Design | Provider Conversion
-Meta description: Mental health website design focused on intake paths, secure forms, and attribution. Convert paid search traffic into qualified patient demand and admissions.
+Title tag: Mental Health Website Design for Clinics & Group Practices
+Meta description: Give patients a clearer path to care with mental health websites built around service information, intake and measurement.
 H1: Mental Health Website Design That Turns Visitors Into Patients
 Hero image alt: Clinical leadership team reviewing website intake performance on a monitor in a bright healthcare office.
 

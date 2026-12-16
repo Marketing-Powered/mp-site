@@ -6,8 +6,8 @@ author: "mike-hulick"
 ---
 
 SEO METADATA
-Title tag: Google Ads Compliance for Mental Health | Guide
-Meta description: How mental health and addiction advertisers work inside Google Ads healthcare rules, certification requirements, and search-only targeting.
+Title tag: Google Ads for Mental Health: Policy & Certification Guide
+Meta description: Understand Google Ads rules for mental health and addiction treatment, including certification, audience restrictions and campaign setup.
 H1: Google Ads Compliance for Mental and Behavioral Health
 Hero image alt: Exterior entrance of a modern healthcare facility at sunrise with concrete walkways and architectural pillars.
 

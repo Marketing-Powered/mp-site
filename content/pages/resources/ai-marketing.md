@@ -6,8 +6,8 @@ author: "mike-hulick"
 ---
 
 SEO METADATA
-Title tag: AI Marketing: Strategy, Teams, Budgets and Owned Systems
-Meta description: How leaders in healthcare and regulated markets should structure AI marketing: strategy, team design, budget allocation and owned infrastructure.
+Title tag: AI Marketing Strategy: How to Build Your Team, Budget & Stack
+Meta description: Plan AI marketing around business goals. Explore team structure, budgets, data control and owned infrastructure for regulated organizations.
 H1: AI Marketing: Strategy, Teams, Budgets and Owned Systems
 Hero image alt: Infographic comparing four capital allocation categories for AI marketing: working media, data infrastructure, AI capability, and governance
 

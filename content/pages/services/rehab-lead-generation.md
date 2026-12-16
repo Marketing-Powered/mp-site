@@ -6,8 +6,8 @@ secondary_keywords: "drug rehab lead generation (260 / KD3), treatment center le
 ---
 
 SEO METADATA
-Title tag: Rehab Lead Generation Measured to Admissions
-Meta description: Rehab lead generation focused on call quality, intake conversion and admissions reporting, not simply more unqualified leads.
+Title tag: Rehab Lead Generation That Connects to Admissions
+Meta description: Connect paid media, SEO and intake reporting to the calls, assessments and admissions your treatment programs can serve.
 H1: Rehab Lead Generation You Can Trace to Admissions
 Hero image alt: Marketing and admissions leaders review a laptop together.
 

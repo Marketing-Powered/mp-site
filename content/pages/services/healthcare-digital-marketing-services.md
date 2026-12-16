@@ -6,8 +6,8 @@ secondary_keywords: "healthcare marketing services, healthcare marketing firm, p
 ---
 
 SEO METADATA
-Title tag: Healthcare Digital Marketing Services | Provider Growth
-Meta description: Healthcare digital marketing services spanning paid search, SEO, web conversion, analytics and intake-aware growth measurement.
+Title tag: Healthcare Digital Marketing Services Built Around Patients
+Meta description: Connect paid search, SEO, websites and analytics to the appointments and admissions that matter to your organization.
 H1: Healthcare Digital Marketing Services for Provider Growth
 Hero image alt: Healthcare marketing leader and admissions coordinator reviewing performance data in a hospital office.
 

@@ -6,8 +6,8 @@ author: "mike-hulick"
 ---
 
 SEO METADATA
-Title tag: Mental Health Paid Media Guide for Leaders
-Meta description: Separate fixed Google and Meta limits from fixable choices in mental health paid media, including certification, structure, and admission attribution.
+Title tag: Mental Health Paid Media Guide: Google & Meta Ads
+Meta description: Navigate mental health advertising with a practical guide to platform rules, campaign structure, creative and admission attribution.
 H1: Mental Health Paid Media: The Complete Guide for Marketing Leaders
 Hero image alt: Marketing leader standing and reviewing abstracted paid media performance charts on a large monitor in a modern office.
 

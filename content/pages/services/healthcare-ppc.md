@@ -6,8 +6,8 @@ secondary_keywords: "healthcare PPC agency, healthcare PPC services, PPC service
 ---
 
 SEO METADATA
-Title tag: Healthcare PPC Agency | Patient Acquisition
-Meta description: Healthcare PPC focused on qualified inquiries, policy review and location-level acquisition measurement, where authorized data supports it.
+Title tag: Healthcare PPC Agency for Qualified Patient Inquiries
+Meta description: Make healthcare ad spend work harder with search campaigns built around patient fit, policy review and location-level measurement.
 H1: Healthcare PPC Agency for Patient Acquisition
 Hero image alt: Healthcare marketing and admissions leads review a laptop together.
 

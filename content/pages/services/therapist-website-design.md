@@ -6,8 +6,8 @@ secondary_keywords: "therapy website design, website design for mental health pr
 ---
 
 SEO METADATA
-Title tag: Therapist Website Design for Practices and Groups
-Meta description: Therapist website design engineered for group practices. Drive qualified patient inquiries, streamline intake conversion, and maintain privacy compliance.
+Title tag: Therapist Website Design for Practices & Groups
+Meta description: Show patients your specialties, providers and next steps with therapy websites designed for clear inquiries and intake.
 H1: Therapist Website Design for Solo and Group Practices
 Hero image alt: Modern outpatient group therapy practice reception area with natural daylight and comfortable seating.
 

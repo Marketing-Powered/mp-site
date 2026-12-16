@@ -6,8 +6,8 @@ secondary_keywords: "drug rehab SEO company, addiction treatment SEO, SEO for re
 ---
 
 SEO METADATA
-Title tag: Drug Rehab SEO Agency | Organic Admissions
-Meta description: Drug rehab SEO for treatment providers. Connect location visibility, clinical content and technical SEO with qualified inquiries and admissions measurement.
+Title tag: Drug Rehab SEO for Treatment Centers | Marketing Powered
+Meta description: Build treatment center visibility with local and technical SEO, useful clinical content and measurement beyond rankings and traffic.
 H1: Drug Rehab SEO for Treatment Providers
 Hero image alt: Marketing and admissions leaders review a laptop together in a meeting room.
 

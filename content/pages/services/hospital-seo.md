@@ -6,8 +6,8 @@ secondary_keywords: "hospital local SEO, healthcare SEO"
 ---
 
 SEO METADATA
-Title tag: Hospital SEO and Service-Line Visibility | Marketing Powered
-Meta description: Hospital SEO: capture high-intent clinical demand, govern multi-location provider entities, and attribute organic search to completed patient appointments.
+Title tag: Hospital SEO for Service Lines & Patient Discovery
+Meta description: Make hospital services and locations easier to find with SEO built around provider information, service lines and patient acquisition.
 H1: Hospital SEO and Service-Line Visibility
 Hero image alt: Hospital marketing leadership and clinical directors reviewing digital patient acquisition and service line performance.
 

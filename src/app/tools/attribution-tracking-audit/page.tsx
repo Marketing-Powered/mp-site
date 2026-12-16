@@ -15,13 +15,13 @@ import ScoredAssessment, {
 const URL = "/tools/attribution-tracking-audit";
 
 export const metadata: Metadata = {
-  title: "Attribution Audit Tool | Accurate Tracking Insights",
-  description: "Audit your attribution and tracking setup in minutes: find broken conversions, missing call tracking, and gaps costing you ad spend visibility.",
+  title: "Marketing Attribution Self-Assessment | Free Audit Tool",
+  description: "Review your conversion tracking, call tracking and offline attribution with a free self-assessment. Identify gaps to investigate.",
   alternates: { canonical: `${URL}/` },
   openGraph: {
     type: "website",
-    title: "Attribution Audit Tool | Accurate Tracking Insights",
-    description: "Audit your attribution and tracking setup in minutes: find broken conversions, missing call tracking, and gaps costing you ad spend visibility.",
+    title: "Marketing Attribution Self-Assessment | Free Audit Tool",
+    description: "Review your conversion tracking, call tracking and offline attribution with a free self-assessment. Identify gaps to investigate.",
     url: `${URL}/`,
   },
 };

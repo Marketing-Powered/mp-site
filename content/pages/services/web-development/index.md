@@ -14,8 +14,8 @@ Word count target: 1000-1500 words
 
 
 SEO METADATA
-Title tag (46 chars): Healthcare Web Development | Marketing Powered
-Meta description (152 chars): Websites for hospitals, health systems, multi-location organizations, and behavioral health providers, built around location structure and intake paths.
+Title tag: Healthcare Web Development for More Effective Patient Journeys
+Meta description: Build a clearer path from search to inquiry with websites for hospitals, health systems and multi-location healthcare providers.
 H1: Web Development Built Around Acquisition and Intake
 Hero image alt: Decorative (empty alt)
 

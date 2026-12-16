@@ -6,8 +6,8 @@ secondary_keywords: "best google ads agency, google adsense, google ads login, g
 ---
 
 SEO METADATA
-Title tag: Google Ads Agency: Vetting Criteria and Deliverables
-Meta description: Discover what a specialist Google Ads agency delivers, how to verify account ownership, and how to track search spend directly to admissions and revenue.
+Title tag: How to Choose a Google Ads Agency | What to Look For
+Meta description: Know what a Google Ads agency should deliver. Compare account ownership, campaign controls and measurement beyond clicks and impressions.
 H1: How to Vet a Google Ads Agency: Deliverables and Governance
 Hero image alt: Marketing director and paid media strategist reviewing search ad performance metrics in a sunlit conference room.
 

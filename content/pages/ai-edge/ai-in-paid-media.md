@@ -5,8 +5,8 @@ primary_keyword: ""
 ---
 
 SEO METADATA
-Title tag: AI in paid media for accountable spend and attribution
-Meta description: Learn how marketing teams use AI in paid media to raise conversion value per cost, align attribution to revenue, and stay within healthcare ad policies.
+Title tag: AI in Paid Media: Bidding, Attribution & Ad Spend
+Meta description: See how AI supports bidding, landing page testing and budget decisions—and why conversion data and human oversight still matter.
 H1: Turning paid media spend into accountable revenue with AI
 Hero image alt: Empty auction hall at dawn with rows of wooden bidding seats facing a vacant podium.
 

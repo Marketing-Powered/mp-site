@@ -6,8 +6,8 @@ author: "mike-hulick"
 ---
 
 SEO METADATA
-Title tag: LLM Advertising Explained: A Complete Guide
-Meta description: How ads show in AI answers, which campaigns are eligible, and how to measure blended placements without losing policy control.
+Title tag: LLM Advertising: Where AI Ads Appear & How They Work
+Meta description: See where ads appear in AI answers, which campaigns are eligible, and what advertisers can and can't measure or control.
 H1: LLM Advertising Explained: A Complete Guide
 Hero image alt: An empty executive office suite at dusk with a desk phone and notebook beside floor-to-ceiling windows.
 

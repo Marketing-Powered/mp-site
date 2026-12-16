@@ -5,8 +5,8 @@ primary_keyword: ""
 ---
 
 SEO METADATA
-Title tag: Owned AI Marketing Systems for Regulated Healthcare
-Meta description: Why healthcare organizations run marketing on owned AI infrastructure: data control, HIPAA-aware inference, and attribution to admission, not just lead.
+Title tag: Owned AI Systems for Healthcare Marketing | Data & Control
+Meta description: Explore how owned AI infrastructure can support healthcare marketing with defined data boundaries, human oversight and privacy-aware workflows.
 H1: Owned AI Marketing Systems for Regulated Healthcare
 Hero image alt: Empty healthcare marketing operations room with owned infrastructure hardware at dawn
 

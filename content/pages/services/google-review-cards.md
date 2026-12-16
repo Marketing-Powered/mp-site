@@ -6,8 +6,8 @@ secondary_keywords: "nfc review cards, google review tap card, review cards for 
 ---
 
 SEO METADATA
-Title tag: Google Review Cards: NFC & QR Physical Cards Guide
-Meta description: Discover how Google review cards use NFC tap and dynamic QR technology to capture point-of-service customer reviews and drive multi-location local search rank.
+Title tag: Google Review Cards: How NFC & QR Review Cards Work
+Meta description: Explore how tap and scan review cards help businesses invite customer feedback, plus what to consider when using them across locations.
 H1: Google Review Cards: Capturing Point-of-Service Feedback for Multi-Location Growth
 Hero image alt: A client taps a smartphone against an acrylic Google review stand at a modern outpatient clinic reception desk.
 

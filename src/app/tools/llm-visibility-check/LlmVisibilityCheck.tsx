@@ -4,23 +4,7 @@ import { useMemo, useState } from "react";
 import { serif, mono, accentLight, green } from "@/components/site/theme";
 import { ModalCta } from "@/components/site/LeadModal";
 
-/* ------------------------------------------------------------------ */
-/*  LLM Visibility Check                                               */
-/*                                                                     */
-/*  ASSUMPTION / SCOPE NOTE: the brief describes a tool that queries   */
-/*  live AI platforms (ChatGPT, Claude, Gemini, Perplexity) and parses */
-/*  their responses for brand mentions. That requires server-side AI   */
-/*  API calls, which are out of scope here (client-side only, no       */
-/*  backend). Instead this implements a transparent, deterministic     */
-/*  ESTIMATOR built from the exact citation factors the brief lists —  */
-/*  "source authority, content structure, citation frequency across    */
-/*  the web, and semantic relevance." The user rates each signal; the  */
-/*  tool weights them per platform (models weight signals differently) */
-/*  to produce a 0-100 visibility score, a platform-by-platform        */
-/*  breakdown, a context tier, a category benchmark comparison, and    */
-/*  prioritized recommendations. Swap in a live API later without      */
-/*  changing the result UI.                                            */
-/* ------------------------------------------------------------------ */
+/* A client-side self-assessment, not a measurement of live AI responses. */
 
 type SignalKey = "entity" | "press" | "schema" | "content" | "brandAge" | "mentions";
 
@@ -64,41 +48,9 @@ const SIGNALS: { key: SignalKey; label: string; help: string; options: [string, 
     },
   ];
 
-// model-specific weighting of the six signals (each profile sums to 1)
-const PLATFORMS: { name: string; w: Record<SignalKey, number> }[] = [
-  {
-    name: "ChatGPT",
-    w: { entity: 0.3, press: 0.2, content: 0.2, brandAge: 0.2, mentions: 0.1, schema: 0 },
-  },
-  {
-    name: "Claude",
-    w: { entity: 0.25, content: 0.25, press: 0.2, brandAge: 0.15, mentions: 0.1, schema: 0.05 },
-  },
-  {
-    name: "Gemini",
-    w: { schema: 0.25, mentions: 0.2, press: 0.15, entity: 0.15, content: 0.15, brandAge: 0.1 },
-  },
-  {
-    name: "Perplexity",
-    w: { press: 0.3, mentions: 0.25, content: 0.2, schema: 0.1, entity: 0.1, brandAge: 0.05 },
-  },
-];
-
-const CATEGORY_BENCHMARK: Record<string, { label: string; score: number }> = {
-  "behavioral-health": { label: "Behavioral Health", score: 38 },
-  healthcare: { label: "Healthcare", score: 42 },
-  "b2b-saas": { label: "B2B SaaS", score: 55 },
-  "b2b-services": { label: "B2B Services", score: 48 },
-  ecommerce: { label: "Ecommerce", score: 46 },
-  "financial-services": { label: "Financial Services", score: 50 },
-  legal: { label: "Legal Services", score: 44 },
-  "local-services": { label: "Local Services", score: 36 },
-  other: { label: "Other / General", score: 45 },
-};
-
 const REC: Record<SignalKey, string> = {
   entity:
-    "Build authoritative entity signals — a Wikipedia/Wikidata presence and a Google knowledge panel models can anchor to.",
+    "Make your organization, services and contact information clear and consistent across your public profiles.",
   press:
     "Earn citations in industry publications and authoritative third-party sources that models retrieve from.",
   schema:
@@ -121,12 +73,8 @@ function tierFor(score: number) {
   return { label: "Category Leader", color: green, context: "a default recommendation" };
 }
 
-const selectCls =
-  "w-full rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 text-[0.98rem] text-white outline-none transition-colors focus:border-[#0090F0]/60 appearance-none";
-
 export default function LlmVisibilityCheck() {
   const [brand, setBrand] = useState("");
-  const [category, setCategory] = useState("behavioral-health");
   // each signal 0 | 1 | 2 -> normalized 0 / 0.5 / 1; default to the middle (1)
   const [signals, setSignals] = useState<Record<SignalKey, number>>({
     entity: 1,
@@ -139,23 +87,15 @@ export default function LlmVisibilityCheck() {
 
   const result = useMemo(() => {
     if (!brand.trim()) return null;
-    const norm = (k: SignalKey) => signals[k] / 2; // 0, 0.5, 1
-    const platforms = PLATFORMS.map((p) => {
-      let s = 0;
-      (Object.keys(p.w) as SignalKey[]).forEach((k) => {
-        s += norm(k) * p.w[k];
-      });
-      return { name: p.name, score: Math.round(s * 100) };
-    });
-    const overall = Math.round(platforms.reduce((a, p) => a + p.score, 0) / platforms.length);
-    const benchmark = CATEGORY_BENCHMARK[category];
+    const values = Object.values(signals);
+    const overall = Math.round((values.reduce((sum, value) => sum + value, 0) / (values.length * 2)) * 100);
     const tier = tierFor(overall);
     // two weakest signals -> recommendations
     const weakest = (Object.keys(signals) as SignalKey[])
       .sort((a, b) => signals[a] - signals[b])
       .slice(0, 2);
-    return { platforms, overall, benchmark, tier, recs: weakest.map((k) => REC[k]) };
-  }, [brand, category, signals]);
+    return { overall, tier, recs: weakest.map((k) => REC[k]) };
+  }, [brand, signals]);
 
   return (
     <div
@@ -163,7 +103,7 @@ export default function LlmVisibilityCheck() {
       style={{ background: "rgba(255,255,255,0.02)" }}
     >
       <div className="space-y-6 p-7 md:p-9">
-        <div className="grid gap-6 md:grid-cols-2">
+        <div>
           <label className="block">
             <span
               className="mb-2 block text-[11px] uppercase tracking-[0.2em] text-white/45"
@@ -178,25 +118,6 @@ export default function LlmVisibilityCheck() {
               className="w-full rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 text-[0.98rem] text-white placeholder:text-white/30 outline-none transition-colors focus:border-[#0090F0]/60"
             />
           </label>
-          <label className="block">
-            <span
-              className="mb-2 block text-[11px] uppercase tracking-[0.2em] text-white/45"
-              style={{ fontFamily: mono }}
-            >
-              Primary category
-            </span>
-            <select
-              value={category}
-              onChange={(e) => setCategory(e.target.value)}
-              className={selectCls}
-            >
-              {Object.entries(CATEGORY_BENCHMARK).map(([k, v]) => (
-                <option key={k} value={k} style={{ background: "#0A1322" }}>
-                  {v.label}
-                </option>
-              ))}
-            </select>
-          </label>
         </div>
 
         <div className="space-y-4">
@@ -204,7 +125,7 @@ export default function LlmVisibilityCheck() {
             className="text-[11px] uppercase tracking-[0.2em] text-white/45"
             style={{ fontFamily: mono }}
           >
-            Rate your brand&apos;s AI-citation signals
+            Rate your brand&apos;s online presence
           </p>
           {SIGNALS.map((sig) => (
             <div
@@ -244,7 +165,7 @@ export default function LlmVisibilityCheck() {
       <div className="border-t border-white/10 p-7 md:p-9">
         {!result ? (
           <p className="text-center text-[0.95rem] text-white/40">
-            Enter your brand name to generate a visibility estimate.
+            Enter your brand name to see your self-assessment score.
           </p>
         ) : (
           <div>
@@ -256,41 +177,11 @@ export default function LlmVisibilityCheck() {
                 {result.overall}
                 <span className="text-[1.4rem] text-white/30">/100</span>
               </div>
-              <span
-                className="rounded-full px-3 py-1 text-[11px] uppercase tracking-[0.18em]"
-                style={{ color: result.tier.color, border: `1px solid ${result.tier.color}55` }}
-              >
-                {result.tier.label}
-              </span>
               <p className="max-w-xl text-[0.98rem] leading-relaxed text-white/60">
-                When buyers ask AI assistants in the {result.benchmark.label} category,{" "}
-                <span className="text-white/85">{brand.trim()}</span> currently reads as{" "}
-                {result.tier.context}. Category benchmark: {result.benchmark.score}/100 (
-                {result.overall >= result.benchmark.score ? "at or above" : "below"} peers).
+                This illustrative score reflects your answers for{" "}
+                <span className="text-white/85">{brand.trim()}</span>. It does not measure
+                AI responses, citations, or performance against other brands.
               </p>
-            </div>
-
-            {/* platform breakdown */}
-            <div className="mt-8 space-y-3">
-              {result.platforms.map((p) => (
-                <div key={p.name} className="flex items-center gap-4">
-                  <span className="w-24 shrink-0 text-[12px] uppercase tracking-[0.14em] text-white/50">
-                    {p.name}
-                  </span>
-                  <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-white/[0.06]">
-                    <div
-                      className="h-full rounded-full"
-                      style={{
-                        width: `${p.score}%`,
-                        background: "linear-gradient(90deg,#7FCBFF,#0090F0)",
-                      }}
-                    />
-                  </div>
-                  <span className="w-10 shrink-0 text-right text-[13px] text-white/70">
-                    {p.score}
-                  </span>
-                </div>
-              ))}
             </div>
 
             {/* recommendations */}
@@ -299,7 +190,7 @@ export default function LlmVisibilityCheck() {
                 className="mb-3 text-[11px] uppercase tracking-[0.2em] text-[#0090F0]"
                 style={{ fontFamily: mono }}
               >
-                Top priorities to close the gap
+                Ideas based on your answers
               </p>
               <ul className="space-y-2.5">
                 {result.recs.map((r) => (
@@ -315,8 +206,8 @@ export default function LlmVisibilityCheck() {
               className="mt-6 text-[11px] leading-relaxed text-white/30"
               style={{ fontFamily: mono }}
             >
-              Signal-based estimate. A full check queries live AI platforms for actual brand
-              citations across prompts, geographies, and competitors.
+              Self-assessment only. Testing actual AI visibility requires checking responses
+              on the relevant platforms using a consistent set of prompts.
             </p>
 
             <div className="mt-6">

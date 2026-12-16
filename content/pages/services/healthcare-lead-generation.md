@@ -7,7 +7,7 @@ secondary_keywords: "healthcare lead generation, healthcare digital marketing se
 
 SEO METADATA
 Title tag: Healthcare Lead Generation for Multi-Location Providers
-Meta description: Healthcare lead generation measured by location fit, capacity, and admissions or booked appointments. Request an acquisition audit.
+Meta description: Bring demand and capacity together with healthcare lead generation measured by location fit, booked appointments and admissions.
 H1: Healthcare Lead Generation Across Every Location
 Hero image alt: Healthcare marketing leader and admissions director reviewing performance data together in a conference room.
 

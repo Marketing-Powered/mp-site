@@ -6,8 +6,8 @@ secondary_keywords: "mental health seo company, seo for mental health profession
 ---
 
 SEO METADATA
-Title tag: Mental Health SEO Services for Clinics | Marketing Powered
-Meta description: Mental health SEO for group practices and outpatient clinics. Connect local visibility, qualified inquiries and scheduled appointments. Request an audit.
+Title tag: Mental Health SEO for Practices & Clinics | Marketing Powered
+Meta description: Help patients find your practice with local SEO that connects accurate service information to qualified inquiries and appointments.
 H1: Mental Health SEO Services for Clinics
 Hero image alt: Two staff members review a call log and scheduling screen together at a bright clinic reception counter, with empty waiting room chairs in the background.
 

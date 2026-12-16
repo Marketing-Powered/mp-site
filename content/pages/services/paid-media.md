@@ -5,8 +5,8 @@ primary_keyword: ""
 ---
 
 SEO METADATA
-Title tag: Healthcare Paid Media and Attribution | Marketing Powered
-Meta description: Operator-led healthcare paid media across Google Search and Meta, built for non-retargeting verticals and measured by conversion value per cost.
+Title tag: Healthcare Paid Media: Google & Meta Ads That Connect to Intake
+Meta description: Connect healthcare paid search and social campaigns to qualified demand and admissions with policy-aware management and attribution.
 H1: Healthcare paid media: search, social, and attribution
 Hero image alt: Exterior view of a modern healthcare facility entrance illuminated by early morning sunlight.
 

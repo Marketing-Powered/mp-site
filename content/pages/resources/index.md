@@ -5,8 +5,8 @@ primary_keyword: ""
 ---
 
 SEO METADATA
-Title tag: Behavioral Health Marketing Resources | Marketing Powered
-Meta description: Practical behavioral health marketing resources covering ad policies, compliance logs, admission-level measurement, and multi-site operations.
+Title tag: Healthcare & Behavioral Health Marketing Guides | Resources
+Meta description: Find practical guides to healthcare advertising, patient intake, measurement and marketing across multiple locations.
 H1: Behavioral Health Marketing Resources
 Hero image alt: An exterior view of a modern healthcare facility entrance in early morning sunlight with empty sky on one side.
 

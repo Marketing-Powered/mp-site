@@ -6,8 +6,8 @@ secondary_keywords: "cost per qualified call, cost per admission, PPC bid optimi
 ---
 
 SEO METADATA
-Title tag: Lower CPA PPC Agency | Healthcare Patient Acquisition
-Meta description: Lower cpa ppc agency: Build a qualified demand campaign strategy with policy-aware testing, offline conversion tracking, and verified patient admissions.
+Title tag: Reduce Healthcare CPA Without Sacrificing Lead Quality
+Meta description: Find where healthcare ad spend is lost and improve patient acquisition with better search targeting, intake data and admission tracking.
 H1: Reduce Healthcare CPA Without Sacrificing Lead Quality
 Hero image alt: Healthcare executives reviewing admission performance dashboards in a conference room.
 

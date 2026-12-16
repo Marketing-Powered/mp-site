@@ -6,8 +6,8 @@ secondary_keywords: "addiction treatment PPC, PPC for addiction treatment center
 ---
 
 SEO METADATA
-Title tag: Drug Rehab PPC Agency | Marketing Powered
-Meta description: Drug rehab PPC focused on qualified inquiries, admissions measurement and policy-reviewed paid search. Request an acquisition audit.
+Title tag: Drug Rehab PPC Management Focused on Qualified Inquiries
+Meta description: Put rehab ad spend to work with policy-reviewed paid search and measurement from inquiry to assessment and admission.
 H1: Rehab PPC Agency | Addiction Treatment Paid Search
 Hero image alt: Treatment center leaders reviewing a weekly report together in a bright conference room.
 

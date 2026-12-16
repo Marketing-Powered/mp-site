@@ -5,8 +5,8 @@ primary_keyword: ""
 ---
 
 SEO METADATA
-Title tag: Healthcare attribution to admission | Marketing Powered
-Meta description: Connect healthcare ad spend to verified admissions, not raw leads. Operator-led attribution built for HIPAA-aware workflows and multi-location growth.
+Title tag: Healthcare Marketing Attribution From Click to Admission
+Meta description: See which campaigns drive qualified inquiries and admissions with privacy-aware healthcare attribution for multi-location organizations.
 H1: Healthcare marketing attribution tracked to admission
 Hero image alt: A desk phone and stacked intake folders resting on a physical admissions desk.
 

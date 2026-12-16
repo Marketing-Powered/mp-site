@@ -11,13 +11,12 @@ export const SITE_NAME = "Marketing Powered";
 
 export const SITE_TAGLINE = "AI Marketing Agency for Behavioral Health";
 
-/* Homepage search title and description from the November 2026 homepage
-   package: 55 and 148 characters. Editorial limits, not Google display
-   limits — search engines may rewrite or truncate either. */
-export const SITE_TITLE = "Experienced Growth Marketing Agency | Marketing Powered";
+/* Homepage search title and description. Search engines may rewrite or
+   truncate either. */
+export const SITE_TITLE = "Healthcare & Growth Marketing Agency | Marketing Powered";
 
 export const SITE_DESCRIPTION =
-  "Marketing leadership for hospitals, health systems, and multi-location organizations, with owned technology and execution tied to measurable growth.";
+  "Connect paid media, SEO, websites and measurement with experienced marketing leadership for healthcare and multi-location organizations.";
 
 /** Absolute URL for a site-relative path. */
 export function absoluteUrl(path = "/") {

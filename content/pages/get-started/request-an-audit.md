@@ -6,8 +6,8 @@ secondary_keywords: "marketing audit request, local visibility review"
 ---
 
 SEO METADATA
-Title tag: Free Marketing Audit & Review | Marketing Powered
-Meta description: Request a free marketing audit and local visibility review. Get an operator-led written evaluation with three prioritized operational actions.
+Title tag: Free Marketing Audit & Local Visibility Review
+Meta description: Request an operator-led written review of your local visibility and marketing opportunities, with three prioritized actions to consider.
 H1: Request a Free Marketing Audit and Local Visibility Review
 Hero image alt: Marketing operator reviewing business intake metrics and local search analytics on a desktop display.
 

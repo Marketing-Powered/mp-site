@@ -6,8 +6,8 @@ secondary_keywords: "Google Business Profile management, multi-location local SE
 ---
 
 SEO METADATA
-Title tag: Local SEO Services for Palm Beach County Service Businesses
-Meta description: Local SEO services for Palm Beach County businesses. Google Business Profile management, listings, reviews, local content, and reporting by location.
+Title tag: Local SEO Services in Palm Beach County | Marketing Powered
+Meta description: Get found in local search with Google Business Profile management, listings, reviews and location reporting for Palm Beach County businesses.
 H1: Local SEO Services That Get Palm Beach County Businesses Found
 Hero image alt: A service business owner and colleague review a laptop and phone at a desk.
 

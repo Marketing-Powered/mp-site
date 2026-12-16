@@ -6,8 +6,8 @@ secondary_keywords: "performance max company, performance max google ads, perfor
 ---
 
 SEO METADATA
-Title tag: Performance Max Agency: What to Expect and How to Vet
-Meta description: Learn what an expert performance max agency delivers, how automated bidding works, and five questions to vet your paid media partner.
+Title tag: Performance Max Agency: What to Expect Before You Hire
+Meta description: See how Performance Max agencies manage automation, campaign controls and measurement—and the questions to ask before choosing a partner.
 H1: Performance Max Agency: Specialist Governance for Regulated Search
 Hero image alt: An executive marketing director and paid media operator reviewing multi-channel campaign architectures on dual monitors.
 

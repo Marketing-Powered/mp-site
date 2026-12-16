@@ -7,8 +7,8 @@ author: "mike-hulick"
 ---
 
 SEO METADATA
-Title tag: Marketing Attribution Guide: Real Answers for Growth Teams
-Meta description: Move beyond flawed last-click reporting. Learn how to build an accountable marketing attribution framework that connects ad spend to verified business revenue.
+Title tag: Marketing Attribution Guide: Connect Ad Spend to Revenue
+Meta description: Understand attribution models and build a measurement framework that connects marketing activity to qualified leads and revenue.
 H1: Marketing Attribution: A Practical Guide for Teams That Need Real Answers
 Hero image alt: Two marketing professionals reviewing a data dashboard together in a bright office setting.
 

@@ -6,8 +6,8 @@ secondary_keywords: "hospital paid search, healthcare PPC"
 ---
 
 SEO METADATA
-Title tag: Hospitals PPC Agency for Patient Acquisition
-Meta description: Partner with a hospitals ppc agency that builds accountable, privacy-safe search systems tied to scheduled encounters and clinical utilization.
+Title tag: Hospital PPC Management for Patient Acquisition
+Meta description: Connect hospital paid search to service lines, location needs and clinical capacity with privacy-aware campaign management.
 H1: Hospital PPC for Service-Line Patient Acquisition
 Hero image alt: Hospital marketing executive and clinical director reviewing service-line scheduling plans in a modern administrative conference room.
 

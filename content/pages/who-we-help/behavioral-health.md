@@ -6,8 +6,8 @@ secondary_keywords: "behavioral health digital marketing, behavioral health mark
 ---
 
 SEO METADATA
-Title tag: Behavioral Health Marketing Agency | Admissions Growth
-Meta description: Behavioral health marketing agency focused on qualified inquiries, intake performance, and admissions economics by program and location.
+Title tag: Behavioral Health Marketing Agency | From Inquiry to Intake
+Meta description: Connect behavioral health campaigns to qualified inquiries, intake performance and admissions by program and location.
 H1: A Behavioral Health Marketing Agency Focused on Admissions
 Hero image alt: Healthcare executives and admissions leaders discussing facility capacity and inquiry trends in a modern office.
 

@@ -6,8 +6,8 @@ secondary_keywords: "digital marketing agency West Palm Beach"
 ---
 
 SEO METADATA
-Title tag: Marketing Agency West Palm Beach | Marketing Powered
-Meta description: Local search, Google Ads, websites and attribution for West Palm Beach businesses. Choose your starting point and request a strategy call.
+Title tag: Marketing Agency in West Palm Beach | Marketing Powered
+Meta description: Get a clearer view of what drives inquiries with local SEO, Google Ads, websites and attribution for West Palm Beach businesses.
 H1: Marketing services for West Palm Beach businesses
 Hero image alt: Two colleagues in a bright office review a printed service page together at a table, with one laptop open beside them.
 

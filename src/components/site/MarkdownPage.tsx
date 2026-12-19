@@ -16,6 +16,7 @@ import { Kicker, PrimaryCta, GoldRule } from "./ui";
 import { siteContent as s } from "@/lib/content";
 import { getAuthor, authorPersonSchema } from "@/lib/authors";
 import { SITE_URL } from "@/lib/site";
+import { relatedToolsForRoute } from "@/lib/relatedTools";
 import Link from "next/link";
 
 const KICKERS: Record<string, string> = {
@@ -99,6 +100,7 @@ export default function MarkdownPage({
   // child pages cross-link 3 siblings under the same hub (cyclic neighbors),
   // so every child is reachable from several internal pages, not just the hub
   const related = relatedSiblings(file);
+  const relatedTools = relatedToolsForRoute(url);
 
   // image-slot insertion points among the sections
   const n = page.sections.length;
@@ -311,6 +313,7 @@ export default function MarkdownPage({
       <FaqAccordion items={page.faq} />
 
       {/* ---------- sibling pages under the same hub ---------- */}
+      {relatedTools.length > 0 && <RelatedCards kicker="Try a related free tool" items={relatedTools} />}
       {related && <RelatedCards kicker={related.kicker} items={related.items} />}
 
       {/* ---------- CTA ---------- */}

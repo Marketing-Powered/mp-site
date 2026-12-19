@@ -14,7 +14,7 @@ Hero image alt: An empty healthcare admissions intake desk in a quiet facility c
 PAGE COPY
 
 Conversion rate optimization company for healthcare and regulated growth
-High-intent search traffic in healthcare, multi-location services, and regulated markets costs too much to lose between the ad click and the intake desk. Marketing Powered is an operator-led conversion rate optimization company focused on raising conversion value per cost through disciplined landing architecture, multi variant optimization, and attribution tracked to admission rather than form volume. Our conversion rate optimization services connect paid media intent, privacy-aware engineering, and real downstream pipeline so existing acquisition budgets produce verified revenue.
+High-intent search traffic in healthcare, multi-location services, and regulated markets costs too much to lose between the ad click and the intake desk. Marketing Powered is an operator-led conversion rate optimization company focused on raising conversion value per cost through disciplined landing architecture, multivariate optimization, and attribution tracked to admission rather than form volume. Our conversion rate optimization services connect paid media intent, privacy-aware engineering, and real downstream pipeline so existing acquisition budgets produce verified revenue.
 [CTA] Request a Free Audit → /get-started/request-an-audit
 Why conversion rate optimization breaks in regulated industries
 Standard conversion rate optimization playbooks break in healthcare and regulated industries because they rely on aggressive retargeting, invasive session-tracking scripts, and low-friction form gimmicks that erode inquiry quality. In markets with strict platform and privacy rules, a landing page must earn trust and complete intake on the first visit without exposing sensitive visitor data.
@@ -44,7 +44,7 @@ Marketing Powered runs conversion rate optimization as a repeatable engineering 
 * Acquisition and intake audit: Strategists review paid search query logs, organic landing performance, mobile page speed, and call handling data alongside intake managers to locate exactly where qualified visitors stall or hang up.
 * Policy and measurement review: Engineers audit existing tags, forms, and disclosures to establish LegitScript-aware and HIPAA-aware tracking before any page variant launches.
 * Message match and layout engineering: Designers and developers rebuild priority entry pages with clear headlines, verifiable credentials above the fold, tappable click-to-call buttons, and short qualifying forms calibrated to the service line.
-* Controlled experiments and multi variant optimization: Incoming traffic routes across structured page variants to isolate which proof blocks, form structures, and call placements increase qualified engagement without inflating non-converting call volume.
+* Controlled experiments and multivariate optimization: Incoming traffic routes across structured page variants to isolate which proof blocks, form structures, and call placements increase qualified engagement without inflating non-converting call volume.
 * Admission-level attribution and iteration: Analysts reconcile phone calls and web submissions against CRM qualification and verified admissions, promoting winning variants and retiring layouts that generate noise.
 Because each step documents the hypothesis, traffic source, and downstream outcome, internal stakeholders see why a page changed and how that change affected qualified demand.
 Operator credentials built in high-stakes healthcare paid search
@@ -59,7 +59,7 @@ Marketing Powered solves this with modular landing page architecture built for m
 * Centralized conversion standards: Core page hierarchy, speed optimization, accessibility, and privacy controls stay consistent across every market.
 * Location-specific trust signals: Each facility page surfaces local provider credentials, regional accreditations, facility details, and clear directions right beside the intake call to action.
 * Direct local call routing: Tappable mobile phone numbers and location-tagged forms route inquiries directly to the right regional intake team while preserving unified corporate attribution.
-* Cross-location testing insights: Proven layout improvements identified through multi variant optimization in high-volume markets can be evaluated and deployed methodically across regional pages.
+* Cross-location testing insights: Proven layout improvements identified through multivariate optimization in high-volume markets can be evaluated and deployed methodically across regional pages.
 This structure gives multi-location operators visibility into which facilities convert traffic efficiently and which markets suffer from local intake bottlenecks rather than page defects.
 
 FAQ
@@ -68,6 +68,6 @@ A: Conversion rate optimization is the structured process of improving landing p
 Q: Why does CRO work differently in healthcare and regulated markets?
 A: Healthcare and regulated markets restrict standard tactics like cross-site retargeting and unregulated third-party tracking scripts. Marketing Powered builds LegitScript-aware and HIPAA-aware landing pages engineered for Google's sensitive healthcare vertical, where retargeting is not permitted, meaning pages must establish immediate credibility and convert qualified visitors cleanly on the first visit.
 Q: What determines the scope of a CRO engagement?
-A: Engagement scope depends on monthly traffic volume, number of service lines or physical locations, current analytics and CRM readiness, and the technical condition of existing landing pages. Organizations with active paid search spend, multiple regional facilities, or fragmented call tracking typically start with an acquisition and conversion audit to prioritize high-impact pages before launching multi variant optimization.
+A: Engagement scope depends on monthly traffic volume, number of service lines or physical locations, current analytics and CRM readiness, and the technical condition of existing landing pages. Organizations with active paid search spend, multiple regional facilities, or fragmented call tracking typically start with an acquisition and conversion audit to prioritize high-impact pages before launching multivariate optimization.
 Q: How does Marketing Powered measure whether a landing page test worked?
 A: Marketing Powered evaluates landing page tests using attribution tracked to admission, not just lead, alongside conversion value per cost. By reconciling phone calls and web submissions against verified CRM qualification, the team confirms that a winning layout produces real consultations and revenue rather than unverified form fills. [Request an acquisition audit](/get-started/request-an-audit/)

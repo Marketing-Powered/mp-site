@@ -1,7 +1,7 @@
 ---
 title: "Local SEO vs Google Ads: Where to Invest First | MP"
 url: "/resources/local-seo-vs-google-ads/"
-primary_keyword: "local seo vs google ads"
+primary_keyword: "local seo vs Google Ads"
 secondary_keywords: "local seo vs national seo, local seo vs geo, seo vs ppc, local seo strategy"
 author: "mike-hulick"
 ---
@@ -16,7 +16,7 @@ Hero image alt: Two healthcare marketing leaders review localized search engine 
 PAGE COPY
 
 Local SEO vs Google Ads: Where to Invest First
-Multi-location operators evaluating digital marketing face a persistent tension between rapid patient or customer volume and durable local authority. Deciding between local seo vs google ads is not about selecting a single winner, but about understanding the timing of your cash flow, your baseline location prominence, and how prospective clients evaluate your reputation before booking.
+Multi-location operators evaluating digital marketing face a persistent tension between rapid patient or customer volume and durable local authority. Deciding between local seo vs Google Ads is not about selecting a single winner, but about understanding the timing of your cash flow, your baseline location prominence, and how prospective clients evaluate your reputation before booking.
 [CTA] Request a Free Audit → /get-started/request-an-audit
 Local SEO vs Google Ads: The Strategic Tradeoff
 Paid search and local search serve different commercial functions on the same search engine results page. Google Ads buys instantaneous ad placement above the fold through a competitive auction. In contrast, local search engine optimization focuses on organic presence in the Google Local 3-Pack and localized organic search results below the map.

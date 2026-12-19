@@ -38,11 +38,11 @@ Marketing Powered builds campaigns around those real-world boundaries:
 * Accurate, non-stigmatizing copy: Healthcare and behavioral health messaging prioritizes factual clarity and never implies medical diagnosis or clinical outcomes.
 * Controlled data handling: Marketing workflows separate identifiable patient or intake records from third-party advertising platforms and respect strict organizational privacy boundaries.
 How does Marketing Powered run an LLM advertising program?
-Marketing Powered runs LLM advertising programs as an integrated acquisition system led by experienced media operators rather than automated black-box scripts. The team pairs paid search engineering with landing page multi variant optimization and privacy-aware AI workflows to capture qualified demand measured by conversion value per cost.
+Marketing Powered runs LLM advertising programs as an integrated acquisition system led by experienced media operators rather than automated black-box scripts. The team pairs paid search engineering with landing page multivariate optimization and privacy-aware AI workflows to capture qualified demand measured by conversion value per cost.
 Execution follows a four-step operating sequence built for multi-location and regulated teams:
 * Demand and policy audit: Operators review active paid search accounts, facility coverage, regulatory constraints, and how conversational search tools currently describe the organization's services.
 * Campaign and content alignment: Media specialists refine account structures and verifiable service pages so paid placements and organic citations reinforce the same accurate facts.
-* Landing page multi variant optimization: Conversion engineers route incoming traffic to intent-matched landing pages, testing message match and intake friction to raise conversion value per cost, where higher is better.
+* Landing page multivariate optimization: Conversion engineers route incoming traffic to intent-matched landing pages, testing message match and intake friction to raise conversion value per cost, where higher is better.
 * Privacy-aware analysis and governance: Marketing Powered operates owned, local AI infrastructure for HIPAA-aware inference on sensitive analytical and drafting workflows where local execution is appropriate. Paid ad delivery still runs on external media platforms under strict data-handling rules, and agency hardware ownership remains completely separate from client data ownership.
 How do you measure AI search spend against real revenue?
 Measuring AI search spend against real revenue requires attribution tracked to admission or signed commercial engagement rather than stopping at impressions or raw form fills. Without downstream CRM and call-tracking integration, leadership cannot verify whether conversational search traffic produces profitable demand or unqualified inquiries.
@@ -60,7 +60,7 @@ FAQ
 Q: Do LLM advertising services replace existing Google Ads campaigns?
 A: No, LLM advertising services extend existing paid search programs rather than replacing them. Conversational AI placements operate alongside traditional search demand, so both channels share landing page architecture and budget allocation tied to conversion value per cost.
 Q: Can healthcare providers advertise in AI search without retargeting?
-A: Yes, healthcare and behavioral health organizations can capture high-intent demand without relying on retargeting. Because retargeting is not permitted in Google's sensitive healthcare vertical, campaigns depend on sharp query alignment and multi variant optimization that converts qualified visitors during their first session.
+A: Yes, healthcare and behavioral health organizations can capture high-intent demand without relying on retargeting. Because retargeting is not permitted in Google's sensitive healthcare vertical, campaigns depend on sharp query alignment and multivariate optimization that converts qualified visitors during their first session.
 Q: Does Marketing Powered keep all campaign data on local hardware?
 A: No, paid media platforms still process ad delivery and platform-side auction signals. Marketing Powered uses owned, local AI infrastructure for HIPAA-aware inference on designated analytical and content tasks, while ownership of client data stays entirely with the hiring organization.
 Q: Is Marketing Powered HIPAA-certified?

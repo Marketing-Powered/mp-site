@@ -2,7 +2,7 @@
 title: "Mental Health Advertising: Channels and Guardrails"
 url: "/resources/mental-health-advertising-guide/"
 primary_keyword: "mental health advertising"
-secondary_keywords: "mental health google ads, mental health marketing services"
+secondary_keywords: "mental health Google Ads, mental health marketing services"
 author: "mike-hulick"
 ---
 

@@ -2,7 +2,7 @@
 title: "First-Party vs Third-Party Data: Advertiser Guide"
 url: "/resources/first-party-data-vs-third-party-data/"
 primary_keyword: "first party data vs third party data"
-secondary_keywords: "first party data and third party data, first party data vs third party cookies, what is first party data, first party data in google ads"
+secondary_keywords: "first party data and third party data, first party data vs third party cookies, what is first party data, first party data in Google Ads"
 author: "mike-hulick"
 ---
 

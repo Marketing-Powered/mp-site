@@ -32,7 +32,7 @@ The audit aligns messaging across [paid media in sensitive healthcare](/services
 * Landing page claims and hierarchy: Audits hero copy, benefit sections, practitioner bios, and testimonials to replace disease-treatment promises or implied regulatory approval with plain service descriptions.
 * Disclaimer visibility: Confirms required medical qualifiers sit near the claims they modify instead of buried in low-contrast footer text.
 * Booking and intake flows: Reviews lead forms, appointment schedulers, and button labels so the requested action matches a licensed clinician evaluation.
-* Landing page testing guardrails: Vets variant copy ahead of multi variant optimization tests so every routed landing page stays within the same policy boundaries as the control version.
+* Landing page testing guardrails: Vets variant copy ahead of multivariate optimization tests so every routed landing page stays within the same policy boundaries as the control version.
 Rather than returning vague advice to soften the copy, reviewers tie each flag to the exact sentence and explain how automated crawlers or manual reviewers read that phrasing in context.
 How does a marketing claims review differ from legal review?
 A marketing claims review evaluates advertising platform policies, click-path consistency, and commercial clarity, whereas outside legal counsel assesses statutory liability under federal and state rules. Marketing Powered is not a law firm and does not provide legal advice or regulatory sign-off. The review clears avoidable platform friction before drafts reach attorneys.

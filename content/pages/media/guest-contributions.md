@@ -19,7 +19,7 @@ These guest contribution guidelines define the editorial standard for Marketing 
 What we publish
 Marketing Powered publishes operational marketing articles for leaders at hospitals, health systems, behavioral health organizations, multi-location businesses, and professional services firms. Every accepted piece addresses a concrete decision affecting demand quality, acquisition economics, measurement accuracy, or compliance boundaries.
 Submissions fit within four core subject areas:
-* Paid media and conversion systems. Practical analysis of Google and Meta campaign structure, measuring paid search against conversion value per cost, landing page architecture, and multi variant optimization for high-intent traffic.
+* Paid media and conversion systems. Practical analysis of Google and Meta campaign structure, measuring paid search against conversion value per cost, landing page architecture, and multivariate optimization for high-intent traffic.
 * Attribution and first-party measurement. Connecting ad spend to qualified opportunities, call tracking, CRM workflows, and downstream outcomes, including admissions in healthcare organizations where authorized data supports it.
 * Healthcare and multi-location operations. Marketing governance, intake alignment, local visibility, and review acquisition for hospitals, clinical groups, behavioral health providers, and multi-site operators.
 * Regulated-industry compliance. Advertising policies, privacy boundaries, and risk controls explained by legal, compliance, or intake professionals who work alongside marketing teams.

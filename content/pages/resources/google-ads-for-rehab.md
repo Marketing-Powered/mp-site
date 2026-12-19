@@ -1,8 +1,8 @@
 ---
 title: "Google Ads for Rehab: Policy, Structure & Budgets"
 url: "/resources/google-ads-for-rehab/"
-primary_keyword: "google ads for rehab"
-secondary_keywords: "google ads addiction treatment, rehab ppc, addiction treatment ppc, drug rehab advertising"
+primary_keyword: "Google Ads for rehab"
+secondary_keywords: "Google Ads addiction treatment, rehab ppc, addiction treatment ppc, drug rehab advertising"
 author: "mike-hulick"
 ---
 
@@ -16,7 +16,7 @@ Hero image alt: Admissions director discussing intake paperwork with a family me
 PAGE COPY
 
 Google Ads for Rehab: Policy, Account Structure, and Admissions Economics
-Running google ads for rehab is one of the most volatile and heavily scrutinized investments in behavioral health marketing. High cost-per-click rates and strict platform regulations leave no room for conventional lead generation playbooks. Achieving sustainable unit economics requires rigorous policy compliance, exact-match keyword discipline, and tracking systems tied directly to patient admissions.
+Running Google Ads for rehab is one of the most volatile and heavily scrutinized investments in behavioral health marketing. High cost-per-click rates and strict platform regulations leave no room for conventional lead generation playbooks. Achieving sustainable unit economics requires rigorous policy compliance, exact-match keyword discipline, and tracking systems tied directly to patient admissions.
 [CTA] Request a Free Audit → /get-started/request-an-audit
 The Realities of Google Ads for Rehab: Why Standard Playbooks Fail
 Commercial lead generation typically relies on inexpensive discovery clicks, broad audience interest targeting, and automated remarketing sequences across multiple touchpoints. In substance use disorder marketing, that playbook collapses immediately. A single click on an inpatient detox query often exceeds $50 to $100 in competitive metropolitan areas, and platform privacy protections eliminate standard audience retention tactics.
@@ -24,7 +24,7 @@ The physical environment of an addiction treatment center reveals why this econo
 Addiction treatment marketing carries clinical and financial risks that standard e-commerce campaigns never encounter. If an e-commerce brand buys irrelevant clicks, it loses a few dollars on shopping cart abandonment. When an addiction treatment center buys unqualified search traffic, it depletes marketing reserves that support facility census, misallocates intake staff hours, and risks compliance violations under federal privacy and advertising standards.
 Operating paid search in this environment requires treating Google Ads as an operational filtering mechanism rather than a volume generator. The objective is not to maximize top-of-funnel lead count. The objective is to deploy search budget so precisely that every dollar spent isolates an individual or family member who holds active commercial insurance or private funding, requires the specific clinical level of care you provide, and is ready to enter treatment immediately.
 Regulatory Prerequisites: LegitScript and Google Addiction Treatment Policies
-Before drafting ad copy or selecting keywords, providers must clear extensive regulatory clearance. Google strictly regulates all substance use disorder marketing to eliminate deceptive intake practices, patient brokering, and unverified referral call centers. To deploy [google ads addiction treatment](https://support.google.com/adspolicy/answer/15598649) campaigns targeting users in the United States, an advertiser must complete formal verification through [LegitScript Addiction Treatment Certification](https://www.legitscript.com/services/certification/addiction-treatment/).
+Before drafting ad copy or selecting keywords, providers must clear extensive regulatory clearance. Google strictly regulates all substance use disorder marketing to eliminate deceptive intake practices, patient brokering, and unverified referral call centers. To deploy [Google Ads addiction treatment](https://support.google.com/adspolicy/answer/15598649) campaigns targeting users in the United States, an advertiser must complete formal verification through [LegitScript Addiction Treatment Certification](https://www.legitscript.com/services/certification/addiction-treatment/).
 LegitScript evaluates applicants against comprehensive operational, legal, and clinical standards. The review verifies physical facility licensure, checks medical director credentials, inspects facility ownership structures, reviews commercial insurance billing practices, and verifies that the business operates a brick-and-mortar location capable of providing clinical care. Passing LegitScript requires extensive documentation:
 * Current state facility licenses for each specific level of care offered.
 * Proof of physical facility ownership or an active commercial lease.

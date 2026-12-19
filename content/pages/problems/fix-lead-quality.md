@@ -36,7 +36,7 @@ In behavioral health, bidding on generic rehab queries draws a very different au
 Landing pages perform the next filter through strict message match and plain eligibility details. When visitors see accepted insurance, clinical scope, locations, and admission steps upfront, wrong-fit searchers leave early and right-fit callers arrive informed.
 * Separate campaigns by service line, insurance acceptance, and geographic catchment so sibling locations do not bid against one another.
 * Pair each ad group with a dedicated landing page that puts eligibility, care levels, and service areas above the fold.
-* Apply multi variant optimization to route visitors toward landing page versions that improve conversion value per cost instead of relying on static templates.
+* Apply multivariate optimization to route visitors toward landing page versions that improve conversion value per cost instead of relying on static templates.
 * Pace paid media against real bed inventory, provider availability, and intake staffing so spend adjusts when a location reaches capacity.
 How call tracking, intake routing, and CRM data close the loop
 Call tracking and CRM software improve lead quality only when they link phone outcomes back to the campaigns that generated them. Without that bridge, media buyers optimize for click volume while intake coordinators hear the same insurance and location mismatches every week. Closing the loop turns daily intake calls into reliable bidding signals.
@@ -60,7 +60,7 @@ FAQ
 Q: What is the fastest way to diagnose a lead quality problem?
 A: Audit the last 30 to 60 days of intake dispositions and CRM statuses against the campaigns, keywords, and landing pages that generated them. Mapping out-of-network, out-of-area, and wrong-service calls by source reveals which ad groups inflate lead counts and which deliver strong conversion value per cost.
 Q: How do AI tools and call analytics actually help with lead quality?
-A: Call analytics and machine-learning models surface conversation and conversion patterns across hundreds of inquiries that manual spot checks miss. Call review highlights recurring payer objections and caller intent cues, multi variant optimization routes traffic toward stronger landing pages, and lead scoring works when trained on your own verified outcomes.
+A: Call analytics and machine-learning models surface conversation and conversion patterns across hundreds of inquiries that manual spot checks miss. Call review highlights recurring payer objections and caller intent cues, multivariate optimization routes traffic toward stronger landing pages, and lead scoring works when trained on your own verified outcomes.
 Q: What are the most common causes of unqualified leads in paid search?
 A: Unqualified paid search inquiries usually stem from broad keyword matching, loose geographic targeting, and landing pages that omit eligibility limits. Multi-location accounts without clear catchment rules also bid against themselves, and optimizing ad platforms on raw form submits teaches automated bidding to chase low-intent clicks.
 Q: Does SEO produce better lead quality than paid media?

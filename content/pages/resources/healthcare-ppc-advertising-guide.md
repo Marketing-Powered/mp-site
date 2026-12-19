@@ -1,7 +1,7 @@
 ---
 title: "Healthcare PPC Advertising: Operator Guide"
 url: "/resources/healthcare-ppc-advertising-guide/"
-primary_keyword: "healthcare ppc advertising"
+primary_keyword: "healthcare PPC advertising"
 secondary_keywords: "healthcare PPC management, PPC services for healthcare"
 author: "mike-hulick"
 ---
@@ -193,7 +193,7 @@ Q: What is healthcare PPC advertising?
 A: Healthcare PPC advertising is paid search and related paid media used to reach people looking for care, with the advertiser paying when someone clicks or under the pricing model the platform applies to that campaign type. In healthcare it sits under platform policies that vary by service and location, and under privacy and advertising laws that also vary. The practical goal is an inquiry intake can act on, not a click or a form fill by itself.
 Q: What metrics should be reviewed when scaling healthcare PPC?
 A: Review them in layers. Demand metrics include impression share and cost per click. Relevance metrics include how inquiries classify by theme. Response metrics include answer rate and time to first response. Qualification metrics include qualified-inquiry rate and cost per qualified inquiry. Outcome metrics include cost per admit or scheduled patient, with the sample size shown. Account-health metrics include open disapprovals and the date of the last policy-source review. Increase spend on a theme when qualification and response still hold, not only when cost per click looks low.
-Q: How should healthcare ppc advertising be measured against qualified calls or admissions?
+Q: How should healthcare PPC advertising be measured against qualified calls or admissions?
 A: Join keyword, ad, landing page, call or form, intake disposition, and outcome. Use one written definition so dispositions stay consistent. Calculate cost per qualified inquiry and cost per admit or scheduled patient by campaign group, on a cohort, because the outcome may occur after the inquiry and recent platform cost per acquisition can look worse until delayed conversions arrive. Report the count beside the rate. Treat last-click credit as an assignment of credit, not as proof of cause.
 Q: How is healthcare PPC management different from general PPC management?
 A: The auction is familiar. The constraints are not. Some treatment advertisers need certification before they can promote recovery-oriented drug and alcohol addiction services, and that requirement should not be generalized to every behavioral health advertiser. Personal health content restricts advertiser-curated audiences on Google. Measurement products that accept customer data prohibit health or medical information in enhanced conversions and store sales uploads. The operating routine has to include a policy-source register, sign-off on creative, and a written decision about what is recorded and what is shared.

@@ -35,7 +35,7 @@ Accurate business listings, clear service descriptions, and location-relevant pa
 ### Paid search
 Define the service, geography, landing page, and qualified-inquiry criteria before expanding spend. We measure PPC against conversion value per cost, where higher is better, and build LegitScript-aware and HIPAA-aware campaigns structured for Google's sensitive healthcare vertical, where retargeting is not permitted.
 ### Websites and conversion
-Give prospective buyers enough detail to choose: what you offer, who it fits, where it is available, and a clear mobile contact path. Where traffic supports testing, multi variant optimization routes visitors toward landing experiences that generate stronger qualified inquiries.
+Give prospective buyers enough detail to choose: what you offer, who it fits, where it is available, and a clear mobile contact path. Where traffic supports testing, multivariate optimization routes visitors toward landing experiences that generate stronger qualified inquiries.
 ### Measurement
 Plan beyond clicks and form fills. Identify which first-party CRM or intake records verify qualified opportunities, appointments, or admissions, and keep measured outcomes separated from estimates.
 How does a South Florida engagement start?

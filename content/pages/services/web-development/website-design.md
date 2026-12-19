@@ -49,7 +49,7 @@ In an integrated build, the technical handoff mirrors the human workflow. A pros
 * Intake team handoff; Standard brochure build: Manual email notification; Acquisition-engineered build: Structured CRM and call-tracking integration
 * Script governance; Standard brochure build: Default third-party plugins; Acquisition-engineered build: Audited first-party tracking boundaries
 When website engineering and CRM reporting share the same data definitions, budget decisions shift from guesswork to verifiable pipeline economics.
-How does multi variant optimization improve healthcare conversion rates?
+How does multivariate optimization improve healthcare conversion rates?
 Multi variant optimization uses machine learning to route incoming visitors to the landing page variation most likely to convert based on session context. Rather than waiting months for manual split tests to reach statistical confidence across segmented clinical specialties, automated routing adapts continuously to lift conversion value per cost.
 Traditional A/B testing breaks down quickly on multi-service healthcare sites. Traffic splits across distinct locations, urgent versus planned procedures, commercial insurance versus self-pay audiences, and desktop versus mobile devices. Waiting for a single static test to finish often means burning weeks of paid search budget on an underperforming layout.
 Building a healthcare site on modular page components enables disciplined, ongoing experimentation across high-impact variables:

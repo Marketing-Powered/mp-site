@@ -30,7 +30,7 @@ Several operational signals show when a healthcare organization needs an enterpr
 When these gaps persist, marketing teams make budget cuts based on incomplete lead counts rather than verified downstream census.
 How the click-to-admission attribution pipeline works
 Closed-loop healthcare attribution tracks acquisition performance across five discrete operational stages without exposing protected health information to advertising platforms. Each stage records a timestamped handoff from the first anonymous click through intake qualification to confirmed admission, exposing which campaigns produce verified patients.
-* Anonymous campaign touchpoint: The landing page captures the click identifier, campaign structure, and multi variant optimization landing page assignment at the first visit.
+* Anonymous campaign touchpoint: The landing page captures the click identifier, campaign structure, and multivariate optimization landing page assignment at the first visit.
 * First-party contact capture: Dynamic number insertion or a secure intake form links the inbound call or web inquiry to an anonymized session ID inside controlled tracking infrastructure.
 * Intake qualification: Admissions coordinators verify clinical fit, geographic eligibility, and insurance coverage inside the organization's CRM or intake platform.
 * Scheduled clinical evaluation: Confirmed assessments attach back to the originating anonymous session record instead of sitting isolated inside operational spreadsheets.

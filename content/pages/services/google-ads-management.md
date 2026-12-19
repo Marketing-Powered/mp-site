@@ -33,7 +33,7 @@ What operator history backs Marketing Powered paid media management?
 Marketing Powered is led by a former healthcare CMO who ran marketing for a treatment network that grew from 3 to 24 locations. Across that operating history, the founder managed $1.5 to $2M per month in Google Ads across 11+ behavioral and mental health accounts and serves as a court-certified expert witness in advertising strategy.
 That background shapes how the firm evaluates paid media decisions. Having sat inside executive census meetings and multi-location budget reviews, the team looks past vanity metrics like click-through rate and raw call volume to focus on admissions capacity, bed utilization, and cost per verified admit.
 Behavioral health is a deep vertical specialization rather than the firm's only regulated market. Marketing Powered applies the same first-party data discipline, multi-location architecture, and conversion governance to hospitals, broader healthcare organizations, and professional services firms facing strict advertising and privacy rules.
-How does multi variant optimization improve first-touch conversion rates?
+How does multivariate optimization improve first-touch conversion rates?
 Multi variant optimization uses machine learning to route paid search clicks to the landing page configuration best matched to the visitor's query, device, and clinical intent. In a vertical without retargeting, stronger first-touch message match directly improves conversion value per cost without raising bids.
 Think through the difference between two searches happening in the same hour. One person searches for inpatient alcohol detox that accepts a specific PPO plan; another searches for adolescent mental health outpatient care near a suburban clinic.
 Sending both clicks to a single homepage forces stressed visitors to hunt through navigation menus for relevant details. Multi variant optimization pairs each search intent with a dedicated landing experience showing the matching level of care, accreditation details, insurance verification steps, and a tappable mobile phone number above the fold.
@@ -59,7 +59,7 @@ Every treatment center enters paid search with a different facility footprint, p
 Core areas of focus include:
 * Restructuring Google Ads accounts around level of care, local geography, and live admissions staffing hours.
 * Establishing LegitScript-aware and HIPAA-aware ad copy, landing page standards, and privacy-safe conversion tracking.
-* Deploying multi variant optimization to lift first-touch mobile calls and insurance verification submissions.
+* Deploying multivariate optimization to lift first-touch mobile calls and insurance verification submissions.
 * Connecting Google Ads data to call tracking and CRM stages so attribution reaches verified admissions.
 * Managing ongoing bidding and budget allocation across single or multi-location facilities against conversion value per cost.
 If your current search campaigns produce high inquiry volume without matching admission growth, a structured audit of account architecture, landing page routing, and attribution gaps is the fastest way to see where budget is leaking.

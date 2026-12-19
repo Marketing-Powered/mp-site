@@ -20,7 +20,7 @@ A PPC agency manages pay-per-click campaigns across search platforms like Google
 Generalist vendors treat paid search as an automated bidding setup judged by click volume and raw form counts. For a hospital marketing director or a managing partner at a regional firm, that reporting hides wasted spend behind surface metrics while intake teams sort through off-target calls.
 * Primary metric; Typical automation-first vendor: Clicks and raw form volume; Marketing Powered AI PPC agency: Conversion value per cost (higher is better)
 * Targeting posture; Typical automation-first vendor: Broad match with standard remarketing lists; Marketing Powered AI PPC agency: Policy-aware architecture built without healthcare retargeting
-* Landing page routing; Typical automation-first vendor: Static templates across service lines; Marketing Powered AI PPC agency: Dedicated pages using multi variant optimization
+* Landing page routing; Typical automation-first vendor: Static templates across service lines; Marketing Powered AI PPC agency: Dedicated pages using multivariate optimization
 * AI infrastructure; Typical automation-first vendor: Generic third-party prompt wrappers; Marketing Powered AI PPC agency: Owned, local AI infrastructure for HIPAA-aware inference
 * Commercial reporting; Typical automation-first vendor: Ad-platform dashboard summaries; Marketing Powered AI PPC agency: Attribution tracked to admission or closed revenue
 Why does paid search break in healthcare and regulated sectors?
@@ -33,7 +33,7 @@ Marketing Powered runs Google Ads as a governed acquisition system connecting ke
 Our paid search execution follows five disciplined stages:
 * Service-line and geographic architecture: Campaigns separate brand defense and high-intent local service queries by office or facility so budgets align with real clinical or partner capacity.
 * Policy-aware campaign setup: Keyword lists and tracking configurations are built to be LegitScript-aware and HIPAA-aware from launch, engineered to perform in verticals where retargeting is not permitted.
-* Message-matched landing pages: Dedicated pages reflect the exact search intent behind the click, paired with multi variant optimization to route traffic toward higher-converting message and layout combinations.
+* Message-matched landing pages: Dedicated pages reflect the exact search intent behind the click, paired with multivariate optimization to route traffic toward higher-converting message and layout combinations.
 * Intake and CRM alignment: Paid search tracking links to call logs and CRM stages so sales or admissions staff confirm lead fit before conversion signals guide automated bidding.
 * Conversion value per cost governance: Operators review search-term waste and conversion value per cost across markets every week, where higher ratios confirm stronger commercial return on ad spend.
 What does owned local AI infrastructure actually do for PPC?
@@ -56,7 +56,7 @@ A PPC acquisition audit evaluates how your Google Ads account turns ad budget in
 Our initial review focuses on four practical areas:
 * Spend efficiency: Identifying non-converting queries and unbalanced service-line budgets across markets.
 * Compliance and tracking posture: Reviewing conversion signals and privacy readiness for sensitive categories.
-* Conversion architecture: Checking ad-to-page message alignment and readiness for multi variant optimization.
+* Conversion architecture: Checking ad-to-page message alignment and readiness for multivariate optimization.
 * Attribution accuracy: Auditing how offline intake and CRM outcomes currently guide bidding decisions.
 If your leadership team wants paid search governed around verified revenue and explicit data boundaries, start with a direct account evaluation.
 [CTA] Request an acquisition audit → /get-started/request-an-audit/

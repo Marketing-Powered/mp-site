@@ -37,7 +37,7 @@ Marketing Powered's founder previously served as a healthcare CMO for a treatmen
 Message and landing page research
 Ad platforms test headlines quickly, yet click metrics cannot explain why a buyer calls or leaves. Message research reviews authorized call transcripts and intake notes to catalog real objections from prospects comparing providers.
 Landing page research applies the same discipline after the click. It identifies which claims require substantiation, what form length visitors tolerate, and which pages directly answer the intent behind each query.
-Where volume supports testing, those insights guide multi variant optimization so visitors land on the best-matched page. The result is a message hierarchy built on buyer evidence.
+Where volume supports testing, those insights guide multivariate optimization so visitors land on the best-matched page. The result is a message hierarchy built on buyer evidence.
 Attribution research defines the finish line first
 Decide what you will measure before spending, because retrofitting attribution leaves gaps across calls and intake stages. Attribution research maps the path from click to call or form, qualified contact, show, and admission or signed engagement.
 Marketing Powered tracks attribution to admission, not just lead, tying ad platforms to CRM and call tracking so budgets optimize toward conversion value per cost.

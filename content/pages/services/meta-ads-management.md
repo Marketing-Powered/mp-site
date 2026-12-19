@@ -1,7 +1,7 @@
 ---
 title: "Mental Health Facebook Ads Management | Marketing Powered"
 url: "/services/meta-ads-management/"
-primary_keyword: "mental health facebook ads"
+primary_keyword: "mental health Facebook Ads"
 secondary_keywords: "Meta ads for mental health, rehab social ads, policy-safe creative testing"
 ---
 
@@ -15,14 +15,14 @@ Hero image alt: Healthcare marketing leader reviewing Meta ads performance data 
 PAGE COPY
 
 Meta Ads Management for Mental Health and Treatment Providers
-A practice can fill a form funnel with mental health facebook ads and still have open appointment slots. The ad account records the click and the inquiry. The events that decide whether the schedule fills happen later, in intake, payer checks and a first visit, and health advertisers have fewer ways to send those later events back to the platform.
+A practice can fill a form funnel with mental health Facebook Ads and still have open appointment slots. The ad account records the click and the inquiry. The events that decide whether the schedule fills happen later, in intake, payer checks and a first visit, and health advertisers have fewer ways to send those later events back to the platform.
 [CTA] Request an acquisition audit → /get-started/request-an-audit
 Who should run mental health Facebook ads
 The fit is a practice that can still take the next appropriate patient. A group practice owner and the intake lead review the week's schedule together: phones are covered, services and accepted payers are written down, and someone records which inquiry came from which ad. That clinic can use Meta ads for mental health to describe counseling, psychiatry or a defined program, then judge the channel on who books.
 It is a poor fit when no one owns the first conversation, the schedule is already full, or leadership wants a preset volume of form fills. Hiring help makes sense when creative needs steady policy review, or when tracking has to work around health-data limits. A single-location practice with a marketing lead who has time for those rules can stay in-house. The audit should say so when that is the better answer.
 The firm's founder is a former healthcare CMO who ran marketing for a treatment network that grew from 3 to 24 locations, and a court-certified expert witness in advertising strategy. That history informs the diagnosis. It is not a result for any current engagement.
 What providers should expect
-What should a provider expect from mental health facebook ads? Expect a testing period, creative checked against current ad rules before it runs, reporting that separates inquiries from qualified inquiries, and no preset volume of booked visits. Early weeks show which messages and landing pages deserve more budget. They are not a forecast.
+What should a provider expect from mental health Facebook Ads? Expect a testing period, creative checked against current ad rules before it runs, reporting that separates inquiries from qualified inquiries, and no preset volume of booked visits. Early weeks show which messages and landing pages deserve more budget. They are not a forecast.
 Ads should name the service and who it is for. They should not imply a diagnosis, claim that a treatment works, or suggest the practice already knows something about the person viewing them. Meta's standards say ads must not assert or imply personal attributes, including physical or mental health. The same page allows "Depression counseling" and rejects "Depression getting you down? Get help now." ([Privacy Violations and Personal Attributes](https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/))[[1]](https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/)
 How platform rules shape the work
 Two systems get blurred, and they are not the same.
@@ -34,7 +34,7 @@ How policy-safe creative testing works
 Testing is a written log, not a folder of new images. A coordinator and a reviewer work from the same brief: the service, the city, accepted payers, and the questions intake actually asks. Variants are built on purpose. One states the service. One names the location and how to request a time. One answers a practical question, such as whether the practice sees adults, adolescents with a parent, or both.
 Before submission, the line is read against the personal-attributes rule, and against anything that would put health detail into a URL, an event name or a form field sent to Meta. The log records the variant, the review result, the submission, the platform decision, the stated reason and the revision. A rejection then teaches the next round. The practice approves the message before launch. Marketing Powered does not claim that Meta pre-clears creative.
 From inquiry to a kept appointment
-How should mental health facebook ads be measured against qualified calls or admissions? Follow a chain the practice can see: ad, inquiry, qualified inquiry, scheduled appointment, and kept appointment or admission. Report cost at each stage you can count. Cost per inquiry is fast enough for creative tests. It does not show which ad produced a person who arrived.
+How should mental health Facebook Ads be measured against qualified calls or admissions? Follow a chain the practice can see: ad, inquiry, qualified inquiry, scheduled appointment, and kept appointment or admission. Report cost at each stage you can count. Cost per inquiry is fast enough for creative tests. It does not show which ad produced a person who arrived.
 Later stages live with the intake coordinator and the front desk: who called, whether the service and payer fit, whether a time was booked, and whether the visit was kept or an admission was recorded. Attribution is tracked to admission, not just lead, where the practice authorizes that data. Sending any of it back to Meta is a separate decision. Business-tool rules bar health information, and a health and wellness data source may already limit some lower-funnel events. That decision is made with the practice, and with its counsel where required, before a conversion is built. If the outcome cannot be sent to the platform, it is still reported from records the practice holds.
 Tracking design is covered in [analytics and attribution](/services/analytics-and-attribution).
 Governance and what you approve

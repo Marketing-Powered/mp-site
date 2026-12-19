@@ -1,7 +1,7 @@
 ---
 title: "Mental Health Google Ads | Patient-Centered Campaigns"
 url: "/resources/mental-health-google-ads/"
-primary_keyword: "mental health google ads"
+primary_keyword: "mental health Google Ads"
 secondary_keywords: "healthcare PPC, Google Ads for mental health"
 author: "mike-hulick"
 ---
@@ -16,7 +16,7 @@ Hero image alt: Practice leader and intake lead review a planning sheet together
 PAGE COPY
 
 Mental Health Google Ads: Patient-Centered Campaigns
-Mental health google ads are Search ads that appear when someone looks for therapy, psychiatry, or related outpatient care. Treat the account as one chain, from the query to the ad, the landing page, the first call, and the scheduled intake. A weak campaign can lose value after the click through missed calls, mismatched landing pages, or scheduling friction.
+Mental health Google Ads are Search ads that appear when someone looks for therapy, psychiatry, or related outpatient care. Treat the account as one chain, from the query to the ad, the landing page, the first call, and the scheduled intake. A weak campaign can lose value after the click through missed calls, mismatched landing pages, or scheduling friction.
 [CTA] Request an acquisition audit → /get-started/request-an-audit
 When Google Ads fit a clinic
 Picture a group practice on a weekday morning. The intake coordinator has the adult-therapy calendar open. One caller wants medication management and can be seen this week. Another call, labeled only by the campaign on the tracking screen, is a student asking about counseling jobs. The clinician who sees adolescents is booked for several weeks. Paid search does not create that open slot, and it does not sort those callers by itself.
@@ -88,7 +88,7 @@ Call tracking, form tracking, and intake logs each miss some activity. People se
 FAQ
 Q: How should mental health clinics structure Google Search campaigns?
 A: Separate campaigns by service line you can staff. Use separate campaigns where locations need independent budgets or geographic targeting, and use location-themed ad groups when sites can share settings. Match the ad, the landing page, and the call script to the same service. Review the search terms you can see and add negative keywords for queries you cannot serve. [Google Ads: About the search terms report](https://support.google.com/google-ads/answer/2472708?hl=en)
-Q: How should mental health google ads be measured against qualified calls or admissions?
+Q: How should mental health Google Ads be measured against qualified calls or admissions?
 A: Use cost per qualified inquiry as a working diagnostic, and check it against scheduled and attended intakes and against open capacity. Define "qualified" in writing, record an outcome for each inquiry, and keep that definition stable. Keep patient-level records in the intake system and use aggregate figures for management. Do not upload sensitive health conversion information into enhanced conversions. [Google: Customer data policies](https://support.google.com/adspolicy/answer/7475709)
 Q: Is healthcare PPC the same as Google Ads for mental health?
 A: Healthcare PPC is the broader category. Google Ads for mental health is one application, with its own search behavior and the sensitive-interest limits described above. Structure and measurement ideas can transfer. Costs and certification rules do not transfer automatically, especially if ads promote recovery-oriented drug and alcohol addiction services.

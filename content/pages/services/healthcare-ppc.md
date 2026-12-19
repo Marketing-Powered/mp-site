@@ -1,7 +1,7 @@
 ---
 title: "Healthcare PPC Agency | Patient Acquisition"
 url: "/services/healthcare-ppc/"
-primary_keyword: "healthcare ppc"
+primary_keyword: "healthcare PPC"
 secondary_keywords: "healthcare PPC agency, healthcare PPC services, PPC services for healthcare, healthcare paid search"
 ---
 
@@ -15,7 +15,7 @@ Hero image alt: Healthcare marketing and admissions leads review a laptop togeth
 PAGE COPY
 
 Healthcare PPC Agency for Patient Acquisition
-Your healthcare ppc budget should connect to the patients your organization can serve, not just the inquiries an advertising account records.
+Your healthcare PPC budget should connect to the patients your organization can serve, not just the inquiries an advertising account records.
 [CTA] Request an acquisition audit → /get-started/request-an-audit
 When to bring in a healthcare PPC agency
 Marketing Powered’s healthcare PPC services focus on search intent, intake quality and acquisition economics by location. Attribution extends to admission or appointment outcomes where authorized data supports it.

@@ -2,7 +2,7 @@
 title: "Healthcare Advertising: Google and Meta Policy Guide"
 url: "/resources/healthcare-advertising/"
 primary_keyword: "healthcare advertising"
-secondary_keywords: "google ads healthcare policy, meta health advertising policy, medical advertising rules, healthcare ad restrictions"
+secondary_keywords: "Google Ads healthcare policy, meta health advertising policy, medical advertising rules, healthcare ad restrictions"
 author: "mike-hulick"
 ---
 

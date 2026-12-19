@@ -25,7 +25,7 @@ Pattern selection is a business decision disguised as a technical one. Ask what 
 Event-driven ingestion or log-based change data capture earns its added complexity only when operations depend on sub-hour updates, such as live intake routing. Log-based change data capture reads the database transaction log directly to deliver inserts, updates, and deletes downstream without polling production tables.
 The same rule guides the choice between ETL, which transforms data before loading, and ELT, which lands raw records and transforms them inside the destination warehouse. Both patterns are sound when matched to compliance boundaries and query budgets. Website and app event capture remains a separate discipline under workflow integration and tracking.
 Build validation into delivery, not a later cleanup project
-Quality checks belong inside every pipeline run, not in a quarterly audit. Automated validation catches bad records before they enter executive dashboards, paid media reporting, or multi variant optimization workflows.
+Quality checks belong inside every pipeline run, not in a quarterly audit. Automated validation catches bad records before they enter executive dashboards, paid media reporting, or multivariate optimization workflows.
 * Schema assertions: Fail the run when a source alters a column type or drops a required field.
 * Duplicate detection: Flag repeating rows against the agreed business key before writing to destination tables.
 * Null and range thresholds: Catch missing campaign identifiers, negative spend values, or invalid dates on reporting fields.

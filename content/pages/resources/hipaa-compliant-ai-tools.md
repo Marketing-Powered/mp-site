@@ -72,7 +72,7 @@ Use a data-minimization approach for AI-assisted marketing operations:
 * Keep admission, appointment, and intake records in the authorized reporting environment.
 * Join marketing source data to business outcomes through approved identifiers rather than free-text clinical notes.
 * Run call summarization or quality review in the same controlled environment as the recording when calls may contain PHI.
-* Use multi variant optimization only where the testing setup does not receive health information.
+* Use multivariate optimization only where the testing setup does not receive health information.
 Marketing Powered tracks attribution to admission, not just lead, where an organization authorizes that reporting connection. The objective is accountable acquisition reporting without placing the underlying record into the advertising system.
 Read the BAA as an operating document
 A BAA is a required contract when a vendor is a business associate. It is not a security program. It does not configure identity controls, delete old prompts, review support access, or prevent a workflow from expanding beyond its approved use.

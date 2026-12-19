@@ -1,8 +1,8 @@
 ---
 title: "Google Ads Audit: Checklist to Stop Wasted Spend"
 url: "/resources/google-ads-audit/"
-primary_keyword: "google ads audit"
-secondary_keywords: "ppc audit, google ads audit checklist, adwords audit, ppc account audit"
+primary_keyword: "Google Ads audit"
+secondary_keywords: "ppc audit, Google Ads audit checklist, adwords audit, ppc account audit"
 author: "mike-hulick"
 ---
 
@@ -16,7 +16,7 @@ Hero image alt: A marketing director and paid media analyst review paid search c
 PAGE COPY
 
 Google Ads Audit: A Checklist That Finds Wasted Spend
-Every dollar committed to paid search should buy qualified commercial demand, but uninspected accounts routinely siphon significant marketing capital into irrelevant search queries, phantom conversions, and automated platform defaults. Performing a rigorous google ads audit is the fastest path to reducing customer acquisition costs without suppressing qualified volume. Rather than grading cosmetic account scores, this evaluation begins where money is lost: tracking data integrity, query relevance, network distribution, and bidding feedback loops.
+Every dollar committed to paid search should buy qualified commercial demand, but uninspected accounts routinely siphon significant marketing capital into irrelevant search queries, phantom conversions, and automated platform defaults. Performing a rigorous Google Ads audit is the fastest path to reducing customer acquisition costs without suppressing qualified volume. Rather than grading cosmetic account scores, this evaluation begins where money is lost: tracking data integrity, query relevance, network distribution, and bidding feedback loops.
 [CTA] Request a Free Audit → /get-started/request-an-audit
 Why Conventional Paid Search Audits Look at the Wrong Metrics
 Most digital agency audits start in the wrong place. They inspect Quality Scores, ad copy variations, and campaign symmetry, assigning letter grades to account hygiene while ignoring whether reported conversions actually generate pipeline. An account can show a 10 out of 10 Quality Score and a low cost per acquisition on paper while funneling budget into wrong numbers, spam submissions, or billing inquiries from existing clients.
@@ -41,7 +41,7 @@ Examine whether the account uses Offline Conversion Tracking (OCT) to upload has
 For teams managing sensitive health environments, this infrastructure must be designed carefully. Attribution tracked to admission, not just lead volume, provides the bidding algorithm with true commercial targets while maintaining strict patient data boundaries.
 Step 2: Search Query Intent and Negative Keyword Architecture
 Advertisers do not buy search queries; they bid on keywords that match against queries. Over the past several years, platform changes have broadened keyword match behavior. Broad match and phrase match terms now match against broad conceptual associations, semantic variations, and loose synonyms.
-A thorough google ads audit checklist demands an exhaustive review of the Search Terms Report to determine what percentage of spend goes toward actual intent versus peripheral noise.
+A thorough Google Ads audit checklist demands an exhaustive review of the Search Terms Report to determine what percentage of spend goes toward actual intent versus peripheral noise.
 ### The Search Terms Gap
 According to the [Google Ads Search Terms Report Documentation](https://support.google.com/google-ads/answer/2472708), Google only displays search terms that meet privacy and search volume thresholds. A portion of your search query spend may remain obscured in aggregate reporting.
 Because you cannot review every single query that triggers an impression, proactive negative keyword architecture is mandatory. Check whether the account maintains shared negative keyword lists applied across all relevant campaigns.

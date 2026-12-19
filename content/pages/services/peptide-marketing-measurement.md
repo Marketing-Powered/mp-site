@@ -30,7 +30,7 @@ Legal and compliance counsel should review the completed field map before any cl
 Design a minimal event model around the outcome
 Build every conversion event from the accepted outcome definition, then include only the fields a budget or routing decision actually requires. Default to exclusion so any field without a named operational purpose stays inside the system of record and out of marketing destinations.
 A consultation event can carry a hashed internal identifier, an acquisition source, a timestamp, and a qualification flag without passing a condition, a peptide name, or free-text intake notes. A B2B quote event can carry account type and deal stage without carrying clinical context.
-Apply this discipline across all three funnels even when they share one tag manager and one CRM. Narrow payloads protect patient privacy while preserving the structured signals needed for multi variant optimization on landing pages.
+Apply this discipline across all three funnels even when they share one tag manager and one CRM. Narrow payloads protect patient privacy while preserving the structured signals needed for multivariate optimization on landing pages.
 Separate internal reporting from ad platform feedback
 Internal reporting and ad platform feedback answer two separate questions, and blending them causes both broken reporting and policy risk. Internal reporting shows what happened inside your CRM, call tracking logs, and intake workflow. Platform feedback governs only what an external ad network is permitted to receive.
 * Core question; Internal reporting: Which channels drove accepted outcomes?; Ad platform feedback: Which privacy-safe signals can guide bidding?

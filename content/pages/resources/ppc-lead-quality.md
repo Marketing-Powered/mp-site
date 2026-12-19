@@ -2,7 +2,7 @@
 title: "PPC Lead Quality: Why Cheap Leads Destroy Margin"
 url: "/resources/ppc-lead-quality/"
 primary_keyword: "ppc lead quality"
-secondary_keywords: "cheap leads, low quality leads, lead quality google ads"
+secondary_keywords: "cheap leads, low quality leads, lead quality Google Ads"
 author: "mike-hulick"
 ---
 
@@ -35,7 +35,7 @@ First, segment campaigns strictly by clinical or commercial intent rather than b
 Second, negative keyword architecture must be proactive rather than reactive. Every regulated or high-ticket account should maintain universal negative lists blocking terms related to government assistance programs not accepted, free services, employment inquiries, licensing requirements, and academic research queries.
 This strict approach is necessary in sensitive verticals. Under [Google's personalized advertising policies](https://support.google.com/adspolicy/answer/143465), remarketing is restricted for sensitive health categories, including addiction treatment and mental health conditions. Advertisers in these spaces cannot rely on retargeting lists to nurture low-intent visitors over 90 days. You must capture high intent on the initial search and convert it cleanly on the first visit.
 Diagnosing Lead Quality Google Ads Traps Across Your Funnel
-When an account suffers from poor conversion rates downstream, the breakdown usually stems from three distinct traps inside the advertising funnel. Diagnosing lead quality google ads problems requires an orderly audit of your traffic logs and platform settings.
+When an account suffers from poor conversion rates downstream, the breakdown usually stems from three distinct traps inside the advertising funnel. Diagnosing lead quality Google Ads problems requires an orderly audit of your traffic logs and platform settings.
 * The Search Terms Report: Begin by inspecting the actual search queries triggering your ads, rather than your keyword list. Look for informational prefixes like "how to," "jobs," "free," or "symptoms of." If you manage an out-of-network private clinic and notice impressions matching state Medicaid queries, your keyword match types are too loose.
 * Network Expansion Settings: By default, Google Ads opts newly created search campaigns into the Google Search Partners and Display Network. Display expansion on search campaigns is notorious for draining ad spend on mobile app misclicks and low-intent placements. Navigating to campaign settings and unchecking both Search Partners and Display expansion frequently eliminates immediate junk volume.
 * Frictionless Form Leaks: Inspect the mechanics of your conversion touchpoints. Forms that utilize generic fields with aggressive browser auto-fill often capture outdated contact details or accidental taps. If an inquiry record lists an invalid phone number alongside an immediate bounce, your capture mechanism lacks verification controls.

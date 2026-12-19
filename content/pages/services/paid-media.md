@@ -41,7 +41,7 @@ How landing page routing raises conversion value per cost
 Sending paid clicks to a generic homepage wastes budget when a visitor cannot be reached again through retargeting. Multi variant optimization matches incoming search and social traffic to focused landing pages built around one service line, one location, and one conversion path.
 Inside a disciplined acquisition workflow, media buyers, web engineers, and intake coordinators review real call transcripts alongside page behavior each week. When visitors leave without calling, the team adjusts page structure and proof placement rather than guessing at new ad copy.
 * Match the headline to the query: Mirror the exact service line and geography from the ad so visitors confirm relevance in seconds.
-* Route traffic with multi variant optimization: Use machine-learning landing page routing to direct visitors to page variants that convert qualified inquiries at a higher conversion value per cost.
+* Route traffic with multivariate optimization: Use machine-learning landing page routing to direct visitors to page variants that convert qualified inquiries at a higher conversion value per cost.
 * Place proof and access above the fold: Show credentials, accepted care formats, location details, and a tappable phone number on mobile screens without burying intake options.
 * Shorten intake friction: Keep forms brief and avoid collecting unnecessary clinical details on public web pages, moving sensitive conversations into secure intake channels.
 Tight message match improves both ad relevance and intake conversion rates, allowing the same media budget to produce more qualified conversations.

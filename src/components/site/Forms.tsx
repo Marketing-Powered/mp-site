@@ -75,9 +75,12 @@ export function LeadForm({
     if (submitting) return;
     setSubmitting(true);
     setFailed(false);
-    const payload = Object.fromEntries(new FormData(e.currentTarget).entries());
+    const payload = {
+      ...Object.fromEntries(new FormData(e.currentTarget).entries()),
+      page: window.location.pathname,
+    };
     try {
-      const res = await fetch("/api/contact", {
+      const res = await fetch("/api/contact/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),

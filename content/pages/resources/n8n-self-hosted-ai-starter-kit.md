@@ -85,7 +85,7 @@ The upstream installation path is intentionally short:
 The repository documents separate commands for CPU, NVIDIA GPU, AMD GPU, and Mac or Apple Silicon paths. [n8n starter-kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit/blob/main/README.md)
 For a test host, those commands are appropriate. For a production host, use the upstream stack as a reference architecture, then maintain a reviewed deployment configuration in a private repository.
 Do not treat the example environment file as a secret source. The current file includes example database values plus placeholder values for N8N_ENCRYPTION_KEY and N8N_USER_MANAGEMENT_JWT_SECRET. [Starter-kit environment example](https://raw.githubusercontent.com/n8n-io/self-hosted-ai-starter-kit/main/.env.example) Replace every one before starting the stack.
-n8n uses the encryption key to encrypt credentials in its database. If no key is provided, n8n creates one on first launch. In deployments where multiple n8n processes share a database, each process needs the same encryption key. [n8n encryption-key documentation](https://docs.n8n.io/deploy/host-n8n/configure-n8n/configuration-examples/encryption-key/)
+n8n uses the encryption key to encrypt credentials in its database. If no key is provided, n8n creates one on first launch. In deployments where multiple n8n processes share a database, each process needs the same encryption key. [n8n encryption-key documentation](https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/configuration-examples/set-a-custom-encryption-key)
 Use this deployment sequence:
 * Create deployment-specific secrets. Generate a unique PostgreSQL password, N8N_ENCRYPTION_KEY, and N8N_USER_MANAGEMENT_JWT_SECRET. Store them outside source control.
 * Create persistent storage. Confirm that PostgreSQL, n8n, Ollama, and Qdrant each have persistent storage paths or named volumes. Document the backup method for each.
@@ -177,7 +177,7 @@ Scale deliberately:
 * Establish backup, restore, logging, and access-review procedures.
 * Measure execution time, error rate, and queue depth using synthetic and approved operational tests.
 * Add workers when execution demand supports the change.
-* Keep the same encryption key available to all n8n processes that share the database. [n8n encryption-key documentation](https://docs.n8n.io/deploy/host-n8n/configure-n8n/configuration-examples/encryption-key/)
+* Keep the same encryption key available to all n8n processes that share the database. [n8n encryption-key documentation](https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/configuration-examples/set-a-custom-encryption-key)
 * Separate credentials, retrieval collections, and routing tables by facility or business unit where the access model requires it.
 * Review image updates, model changes, workflow changes, and vendor connections through a documented change process.
 For multi-location organizations, the workflow definition can remain shared while the data model distinguishes locations. Use controlled routing tables for location hours, CRM destinations, callback queues, consent rules, and reporting identifiers. Avoid copying a workflow for every location unless the process truly differs. Copies create configuration drift and make audit review harder.

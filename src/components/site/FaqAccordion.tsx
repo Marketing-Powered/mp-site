@@ -8,8 +8,10 @@ import { splitLongParagraph } from "@/lib/paragraphs";
 
 export default function FaqAccordion({
   items,
+  includeSchema = true,
 }: {
   items: { q: string; a: string }[];
+  includeSchema?: boolean;
 }) {
   const [open, setOpen] = useState<number | null>(0);
   const id = useId();
@@ -17,7 +19,7 @@ export default function FaqAccordion({
 
   return (
     <section className="relative z-10 mx-auto max-w-4xl px-6 py-24 lg:px-12">
-      <script
+      {includeSchema && <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify({
           "@context": "https://schema.org",
@@ -28,7 +30,7 @@ export default function FaqAccordion({
             acceptedAnswer: { "@type": "Answer", text: a },
           })),
         }).replace(/</g, "\\u003c") }}
-      />
+      />}
       <Reveal>
         <h2
           className="mb-12 text-center text-[clamp(1.9rem,3.4vw,2.8rem)]"

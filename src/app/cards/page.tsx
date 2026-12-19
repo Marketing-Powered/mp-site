@@ -98,7 +98,7 @@ export default function Page() {
       <PoweredSystem />
       <HowItWorks />
       <Compliance />
-      <FaqAccordion items={CARDS_FAQ} />
+      <FaqAccordion items={CARDS_FAQ} includeSchema={false} />
 
       <CtaBand
         headline="See your brand on a Powered Card first."

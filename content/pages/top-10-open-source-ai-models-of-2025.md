@@ -51,9 +51,9 @@ Compact models deliver strong unit economics on owned workstations and private o
 ### 7. Gemma 3
 Google's Gemma 3 family brings multimodal text and image capabilities to compact footprints sized for single-GPU systems. Commercial deployment is governed by the [Google Gemma Terms of Use](https://ai.google.dev/gemma/terms), which apply prohibited-use rules rather than an OSI open-source license. Teams use it for local media tagging and document triage.
 ### 8. Phi-4
-Microsoft released Phi-4 under an MIT license via the [Microsoft Phi repository](https://github.com/microsoft/phi), focusing on compact logic, math, and technical reasoning. Its modest memory footprint fits local workflows such as schema validation, conversion-data cleanup, and rule-based QA.
+Microsoft released Phi-4 under an MIT license via the [Microsoft Phi repository](https://github.com/microsoft/PhiCookBook), focusing on compact logic, math, and technical reasoning. Its modest memory footprint fits local workflows such as schema validation, conversion-data cleanup, and rule-based QA.
 ### 9. OLMo 2
-The Allen Institute for AI publishes OLMo 2 under an Apache 2.0 license with open training code and data documentation, outlined by the [Allen Institute for AI](https://allenai.org/blog/olmo-2). Greater training transparency helps healthcare, legal, and financial teams document model provenance during risk reviews.
+The Allen Institute for AI publishes OLMo 2 under an Apache 2.0 license with open training code and data documentation, outlined by the [Allen Institute for AI](https://allenai.org/blog/olmo2). Greater training transparency helps healthcare, legal, and financial teams document model provenance during risk reviews.
 ### 10. IBM Granite 3 series
 IBM designed the Granite 3 family under an Apache 2.0 license for enterprise retrieval, classification, and governed automation. These compact checkpoints plug into internal knowledge bases, call-summary systems, and CRM tagging pipelines where consistent structure matters most.
 * DeepSeek-R1; Developer: DeepSeek; License type: MIT; Primary operational role: Multi-step reasoning and audits; Typical hardware tier: Multi-GPU cluster (distills run locally)

@@ -245,7 +245,7 @@ export default function Page() {
         </p>
       </Prose>
 
-      <FaqAccordion items={FAQ} />
+      <FaqAccordion items={FAQ} includeSchema={false} />
 
       <RelatedCards kicker="More Free Tools" items={relatedTools(URL)} />
 

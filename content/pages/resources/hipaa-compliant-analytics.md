@@ -1,5 +1,5 @@
 ---
-title: "HIPAA Compliant Analytics Guide for Healthcare Websites (53 characters)"
+title: "HIPAA-Aware Analytics for Healthcare Websites"
 url: "/resources/hipaa-compliant-analytics/"
 primary_keyword: "hipaa compliant analytics"
 secondary_keywords: "HIPAA compliant web analytics, HIPAA Google Analytics alternatives"
@@ -7,8 +7,8 @@ author: "mike-hulick"
 ---
 
 SEO METADATA
-Title tag: HIPAA Compliant Analytics Guide for Healthcare Websites (53 characters)
-Meta description: Hipaa compliant analytics is a data-flow decision. Learn how to assess tracking, privacy controls, and measurement limits safely. (124 characters)
+Title tag: HIPAA-Aware Analytics for Healthcare Websites
+Meta description: HIPAA-aware analytics is a data-flow decision. Learn how to assess tracking, privacy controls, and measurement limits safely. (124 characters)
 H1: HIPAA-Aware Analytics for Healthcare Websites
 Hero image alt: Healthcare marketing and privacy leaders reviewing HIPAA-aware analytics data flow in an office setting.
 
@@ -16,7 +16,7 @@ Hero image alt: Healthcare marketing and privacy leaders reviewing HIPAA-aware a
 PAGE COPY
 
 HIPAA-Aware Analytics for Healthcare Websites
-No analytics tool is "HIPAA compliant" on its own. Whether your setup is appropriate depends on what data you collect, who receives it, and the specific agreements governing that exchange. Hipaa compliant analytics is a documented decision process about data flow, not a product purchase or a certification label from a vendor.
+No analytics tool is "HIPAA compliant" on its own. Whether your setup is appropriate depends on what data you collect, who receives it, and the specific agreements governing that exchange. HIPAA-aware analytics is a documented decision process about data flow, not a product purchase or a certification label from a vendor.
 [CTA] Request an acquisition audit → /get-started/request-an-audit
 The core compliance question
 Teams often search for a list of "HIPAA compliant" tools. That approach misses the regulatory reality: HHS does not certify analytics products. Instead, you must determine if your specific configuration creates a risk of disclosing protected health information (PHI). A recognized platform can be configured unsafely, while a basic tool can be set up defensively.

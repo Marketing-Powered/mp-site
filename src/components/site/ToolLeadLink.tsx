@@ -10,7 +10,7 @@ export default function ToolLeadLink({ summary, href = "/get-started/request-an-
   className?: string;
   children: React.ReactNode;
 }) {
-  return <Link href={href} className={className} onClick={() => {
+  return <Link href={href} className={className} data-tool-handoff onClick={() => {
     try {
       sessionStorage.setItem(TOOL_CONTEXT_KEY, JSON.stringify({
         tool: window.location.pathname,

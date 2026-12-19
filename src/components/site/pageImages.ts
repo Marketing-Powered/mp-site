@@ -993,14 +993,14 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "results/case-studies",
       "case-studies-close-up-photograph-hands-holding-blue.webp",
-      "Close-up photograph of hands holding a blue paper audit folder on a dark slate surface.",
+      "Hands holding a blue paper audit folder.",
       "3 / 2",
     ),
     // [3] section image
     studioImg(
       "results/case-studies",
       "case-studies-medium-shot-outpatient-health-clinic.webp",
-      "Medium shot of an outpatient health clinic campus walkway lit by pathway bollards at dusk.",
+      "Walkway outside an outpatient health clinic at dusk.",
       "3 / 2",
     ),
   ],
@@ -1748,7 +1748,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "ai-edge/open-source",
       "open-source.webp",
-      "Wide shot of a tall server rack cabinet in a local compute room with blue patch cables and subtle green status LEDs.",
+      "Server rack with blue cables and green status lights in a local computing room.",
       "7 / 4",
     ),
     // [1] section image
@@ -1801,7 +1801,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/ppc",
       "ppc.webp",
-      "A wide exterior photo of a multi-specialty healthcare facility at sunrise with open sky on the left.",
+      "Multi-specialty healthcare facility at sunrise.",
       "7 / 4",
     ),
   ],
@@ -2697,7 +2697,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/data-governance-consulting",
       "data-governance-consulting-medium-shot-empty-administrative-desk.webp",
-      "Medium shot of an empty administrative desk station with a phone and review ledger in soft daylight.",
+      "Administrative desk with a phone and review ledger.",
       "3 / 2",
     ),
     // [3] section image
@@ -3217,7 +3217,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "resources/peptide-fda-approval-registration-certification",
       "peptide-fda-approved-marketing-claims-close-up-photograph-gloved-hand.webp",
-      "Close-up photograph of a gloved hand positioning a micropipette above clear glass sample vials in an analytical laboratory.",
+      "Gloved hand holding a micropipette above sample vials in a laboratory.",
       "3 / 2",
     ),
     // [3] section image
@@ -3682,7 +3682,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/private-ai-peptide-marketing",
       "private-ai-peptide-marketing-medium-shot-empty-clinical-intake.webp",
-      "Medium shot of an empty clinical intake counter with a multi-line desk phone and closed reconciliation folders in morning light.",
+      "Clinic intake counter with a desk phone and closed folders.",
       "3 / 2",
     ),
     // [2] section image
@@ -3705,14 +3705,14 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "who-we-help/peptide-clinics",
       "peptide-clinics.webp",
-      "A exterior wide shot of a modern glass medical clinic building entrance at morning light with green landscaping.",
+      "Glass-fronted medical clinic entrance with green landscaping.",
       "7 / 4",
     ),
     // [2] section image
     studioImg(
       "who-we-help/peptide-clinics",
       "peptide-clinics-empty-clinical-consultation-room.webp",
-      "An empty clinical consultation room with armchairs and natural window light ready for a patient evaluation.",
+      "Clinic consultation room with armchairs and a window.",
       "3 / 2",
     ),
     // [3] section image
@@ -3841,7 +3841,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/peptide-ad-account-recovery",
       "peptide-ad-account-recovery-wide-outdoor-photograph-metal-guardrail.webp",
-      "Wide outdoor photograph of a metal guardrail running along a paved facility access road at sunrise.",
+      "Metal guardrail along a paved facility access road.",
       "3 / 2",
     ),
   ],
@@ -4603,7 +4603,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/competitive-positioning-research",
       "competitive-positioning-research.webp",
-      "Exterior wide shot of a modern healthcare facility entrance at dawn with concrete walkway and blue glass awning.",
+      "Healthcare facility entrance with a concrete walkway and blue glass awning.",
       "7 / 4",
     ),
     // [1] section image
@@ -4897,7 +4897,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/market-entry-research",
       "market-entry-research.webp",
-      "Architectural wide shot of a modern multi-story commercial healthcare facility at early dawn with wide empty space on the left.",
+      "Multi-story healthcare facility at dawn.",
       "7 / 4",
     ),
     // [2] section image
@@ -4966,7 +4966,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/customer-segmentation",
       "customer-segmentation.webp",
-      "Wide exterior photo of a modern multi-location clinic building at dawn with separate entrance walkways under a clear blue sky.",
+      "Multi-location clinic building with separate entrance walkways.",
       "7 / 4",
     ),
     // [1] section image
@@ -5003,7 +5003,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/business-intelligence-consulting",
       "business-intelligence-consulting-medium-shot-empty-admissions-desk.webp",
-      "Medium shot of an empty admissions desk with a landline telephone and metal clipboard at dusk.",
+      "Admissions desk with a telephone and clipboard.",
       "3 / 2",
     ),
   ],
@@ -5012,7 +5012,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/data-engineering",
       "data-engineering.webp",
-      "A wide exterior photograph of a modern healthcare facility at dusk with fiber optic conduits entering an exterior wall panel.",
+      "Healthcare facility with fiber optic conduits entering an exterior wall panel.",
       "7 / 4",
     ),
     // [2] section image
@@ -5026,7 +5026,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/data-engineering",
       "data-engineering-close-up-photograph-organized-server.webp",
-      "A close-up photograph of organized server rack units with blue patch cables in an enterprise equipment room.",
+      "Server racks with blue patch cables in an equipment room.",
       "3 / 2",
     ),
   ],
@@ -6757,7 +6757,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "resources/hipaa-compliant-ai",
       "hipaa-compliant-ai.webp",
-      "Wide exterior photo of a modern healthcare facility with glass paneling illuminated at dusk.",
+      "Glass-fronted healthcare facility at dusk.",
       "7 / 4",
     ),
   ],
@@ -11120,14 +11120,14 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "services/paid-media",
       "paid-media-close-up-photograph-intake-desk.webp",
-      "Close-up photograph of an intake desk telephone handset on a clinical reception counter.",
+      "Intake desk telephone at a clinic reception counter.",
       "3 / 2",
     ),
     // [3] section image
     studioImg(
       "services/paid-media",
       "paid-media-medium-shot-isolated-server-rack-cabinet.webp",
-      "Medium shot of an isolated server rack cabinet inside a secure compute room.",
+      "Server rack in a secure computing room.",
       "3 / 2",
     ),
   ],
@@ -11899,7 +11899,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "resources/guides/intake-call-quality-scoring-framework",
       "intake-call-quality-scoring-framework-hands-holding-paper-call-scoring-file.webp",
-      "Hands holding a paper call scoring file on a plain desk under natural window light.",
+      "Hands reviewing a paper call scoring file at a desk.",
       "3 / 2",
     ),
   ],
@@ -12027,21 +12027,21 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "resources/guides/marketing-attribution-models-b2b",
       "marketing-attribution-models-b2b.webp",
-      "Wide exterior photograph of a regional healthcare facility entrance at dusk with empty space on the left side.",
+      "Entrance to a regional healthcare facility at dusk.",
       "7 / 4",
     ),
     // [2] section image
     studioImg(
       "resources/guides/marketing-attribution-models-b2b",
       "marketing-attribution-models-b2b-close-up-photograph-networked-server.webp",
-      "Close-up photograph of networked server hardware cables with illuminated blue and green status indicators.",
+      "Networked server hardware with blue and green status lights.",
       "3 / 2",
     ),
     // [3] section image
     studioImg(
       "resources/guides/marketing-attribution-models-b2b",
       "marketing-attribution-models-b2b-medium-photograph-desk-telephone.webp",
-      "Medium photograph of a desk telephone receiver resting on a wooden surface in natural morning light.",
+      "Desk telephone on a wooden surface.",
       "3 / 2",
     ),
   ],
@@ -12219,7 +12219,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "resources/guides/generative-engine-optimization-content",
       "generative-engine-optimization-content.webp",
-      "Exterior entrance of a multi-location healthcare clinic building at dawn with sky blue architectural trim and empty space on the left.",
+      "Entrance to a multi-location healthcare clinic with blue architectural trim.",
       "7 / 4",
     ),
     // [1] section image

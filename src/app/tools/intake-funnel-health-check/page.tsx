@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { publicPageMetadata } from "@/lib/publicPageMetadata";
 import PageShell from "@/components/site/PageShell";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import FaqAccordion from "@/components/site/FaqAccordion";
@@ -14,19 +15,11 @@ import ScoredAssessment, {
 
 const URL = "/tools/intake-funnel-health-check";
 
-export const metadata: Metadata = {
-  title: "Intake Funnel Health Check Tool | Optimize Admissions",
-  description:
-    "Enhance your clinic's admissions with our intake funnel health check tool. Identify gaps and increase effectiveness. Try it today!",
-  alternates: { canonical: `${URL}/` },
-  openGraph: {
-    type: "website",
-    title: "Intake Funnel Health Check Tool | Optimize Admissions",
-    description:
-      "Enhance your clinic's admissions with our intake funnel health check tool. Identify gaps and increase effectiveness. Try it today!",
-    url: `${URL}/`,
-  },
-};
+export const metadata: Metadata = publicPageMetadata(
+  "Intake Funnel Health Check Tool | Optimize Admissions",
+  "Enhance your clinic's admissions with our intake funnel health check tool. Identify gaps and increase effectiveness. Try it today!",
+  URL,
+);
 
 const DIMENSIONS: AssessmentDimension[] = [
   {

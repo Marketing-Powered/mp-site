@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { publicPageMetadata } from "@/lib/publicPageMetadata";
 import PageShell from "@/components/site/PageShell";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import FaqAccordion from "@/components/site/FaqAccordion";
@@ -14,19 +15,11 @@ import ScoredAssessment, {
 
 const URL = "/tools/paid-media-readiness-assessment";
 
-export const metadata: Metadata = {
-  title: "Paid Media Readiness Assessment Tool",
-  description:
-    "Identify your readiness for paid media success. Use our tool to assess maturity and get actionable insights to optimize spend and improve lead quality.",
-  alternates: { canonical: `${URL}/` },
-  openGraph: {
-    type: "website",
-    title: "Paid Media Readiness Assessment Tool",
-    description:
-      "Identify your readiness for paid media success. Use our tool to assess maturity and get actionable insights to optimize spend and improve lead quality.",
-    url: `${URL}/`,
-  },
-};
+export const metadata: Metadata = publicPageMetadata(
+  "Paid Media Readiness Assessment Tool",
+  "Identify your readiness for paid media success. Use our tool to assess maturity and get actionable insights to optimize spend and improve lead quality.",
+  URL,
+);
 
 const DIMENSIONS: AssessmentDimension[] = [
   {

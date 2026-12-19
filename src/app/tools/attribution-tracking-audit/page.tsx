@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { publicPageMetadata } from "@/lib/publicPageMetadata";
 import PageShell from "@/components/site/PageShell";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import FaqAccordion from "@/components/site/FaqAccordion";
@@ -14,17 +15,11 @@ import ScoredAssessment, {
 
 const URL = "/tools/attribution-tracking-audit";
 
-export const metadata: Metadata = {
-  title: "Marketing Attribution Self-Assessment | Free Audit Tool",
-  description: "Review your conversion tracking, call tracking and offline attribution with a free self-assessment. Identify gaps to investigate.",
-  alternates: { canonical: `${URL}/` },
-  openGraph: {
-    type: "website",
-    title: "Marketing Attribution Self-Assessment | Free Audit Tool",
-    description: "Review your conversion tracking, call tracking and offline attribution with a free self-assessment. Identify gaps to investigate.",
-    url: `${URL}/`,
-  },
-};
+export const metadata: Metadata = publicPageMetadata(
+  "Marketing Attribution Self-Assessment | Free Audit Tool",
+  "Review your conversion tracking, call tracking and offline attribution with a free self-assessment. Identify gaps to investigate.",
+  URL,
+);
 
 const DIMENSIONS: AssessmentDimension[] = [
   {

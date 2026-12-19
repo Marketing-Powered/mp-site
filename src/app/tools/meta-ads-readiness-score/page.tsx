@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { publicPageMetadata } from "@/lib/publicPageMetadata";
 import PageShell from "@/components/site/PageShell";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import FaqAccordion from "@/components/site/FaqAccordion";
@@ -14,19 +15,11 @@ import ScoredAssessment, {
 
 const URL = "/tools/meta-ads-readiness-score";
 
-export const metadata: Metadata = {
-  title: "Meta Ads Readiness Score Tool | Marketing Powered",
-  description:
-    "Assess your Meta Ads readiness with our free tool. Get tailored insights to boost campaign efficiency and avoid compliance pitfalls.",
-  alternates: { canonical: `${URL}/` },
-  openGraph: {
-    type: "website",
-    title: "Meta Ads Readiness Score Tool | Marketing Powered",
-    description:
-      "Assess your Meta Ads readiness with our free tool. Get tailored insights to boost campaign efficiency and avoid compliance pitfalls.",
-    url: `${URL}/`,
-  },
-};
+export const metadata: Metadata = publicPageMetadata(
+  "Meta Ads Readiness Score Tool | Marketing Powered",
+  "Assess your Meta Ads readiness with our free tool. Get tailored insights to boost campaign efficiency and avoid compliance pitfalls.",
+  URL,
+);
 
 const DIMENSIONS: AssessmentDimension[] = [
   {

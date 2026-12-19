@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { publicPageMetadata } from "@/lib/publicPageMetadata";
 import PageShell from "@/components/site/PageShell";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import FaqAccordion from "@/components/site/FaqAccordion";
@@ -11,19 +12,11 @@ import CpaCalculator from "./CpaCalculator";
 
 const URL = "/tools/cpa-benchmark-calculator";
 
-export const metadata: Metadata = {
-  title: "CPA Calculator Tool - Marketing Powered",
-  description:
-    "Benchmark your cost per acquisition against behavioral health industry data and see how your ad spend efficiency compares. Free CPA calculator.",
-  alternates: { canonical: `${URL}/` },
-  openGraph: {
-    type: "website",
-    title: "CPA Calculator Tool - Marketing Powered",
-    description:
-      "Benchmark your cost per acquisition against behavioral health industry data and see how your ad spend efficiency compares. Free CPA calculator.",
-    url: `${URL}/`,
-  },
-};
+export const metadata: Metadata = publicPageMetadata(
+  "CPA Calculator Tool - Marketing Powered",
+  "Benchmark your cost per acquisition against behavioral health industry data and see how your ad spend efficiency compares. Free CPA calculator.",
+  URL,
+);
 
 const FAQ = [
   {

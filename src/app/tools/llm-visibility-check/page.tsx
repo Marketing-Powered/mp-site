@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { publicPageMetadata } from "@/lib/publicPageMetadata";
 import PageShell from "@/components/site/PageShell";
 import Breadcrumbs from "@/components/site/Breadcrumbs";
 import FaqAccordion from "@/components/site/FaqAccordion";
@@ -11,19 +12,11 @@ import LlmVisibilityCheck from "./LlmVisibilityCheck";
 
 const URL = "/tools/llm-visibility-check";
 
-export const metadata: Metadata = {
-  title: "AI Search Visibility Self-Assessment | Free Tool",
-  description:
-    "Assess your brand's AI search visibility signals with a free self-assessment based on your answers. Identify areas to investigate further.",
-  alternates: { canonical: `${URL}/` },
-  openGraph: {
-    type: "website",
-    title: "AI Search Visibility Self-Assessment | Free Tool",
-    description:
-      "Assess your brand's AI search visibility signals with a free self-assessment based on your answers. Identify areas to investigate further.",
-    url: `${URL}/`,
-  },
-};
+export const metadata: Metadata = publicPageMetadata(
+  "AI Search Visibility Self-Assessment | Free Tool",
+  "Assess your brand's AI search visibility signals with a free self-assessment based on your answers. Identify areas to investigate further.",
+  URL,
+);
 
 const FAQ = [
   {

@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     url: canonical,
     images: [{ url: imageUrl, width: 880, height: 462, alt: imageAlt }],
     publishedTime: "2026-12-14T00:00:00-05:00",
-    modifiedTime: "2026-12-14T00:00:00-05:00",
+    modifiedTime: "2026-12-19T00:00:00-05:00",
     authors: ["Mike Hulick"],
   },
   twitter: { card: "summary_large_image", title: seoTitle, description, images: [imageUrl] },
@@ -50,7 +50,7 @@ export default function Page() {
     author: authorPersonSchema(AUTHORS["mike-hulick"]),
     publisher: { "@id": `${SITE_URL}/#organization` },
     datePublished: "2026-12-14",
-    dateModified: "2026-12-14",
+    dateModified: "2026-12-19",
   };
 
   return (
@@ -66,6 +66,12 @@ export default function Page() {
           <figure className="featured">
             <Image src={image} alt={imageAlt} width={880} height={462} sizes="(max-width: 1024px) calc(100vw - 40px), 880px" priority />
           </figure>
+          <p className="mt-6 text-sm leading-relaxed text-white/70">
+            Comparing the cost of running a model yourself?{" "}
+            <Link href="/tools/ai-server-tco-calculator/" className="inline-flex min-h-11 items-center font-semibold text-[#7FCBFF] underline underline-offset-4 hover:text-white">
+              Estimate server costs with the free calculator →
+            </Link>
+          </p>
         </header>
         <article className="article-2026-body mx-auto max-w-4xl" dangerouslySetInnerHTML={{ __html: article }} />
         <aside className="mx-auto mt-12 max-w-4xl rounded-2xl border border-white/15 bg-white/[0.03] p-7 sm:p-10" aria-label="Next step">

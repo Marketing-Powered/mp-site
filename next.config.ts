@@ -7,6 +7,23 @@ const longLivedPublicAssetHeaders = [
   },
 ];
 
+// Observe unexpected resource origins before enforcing a CSP. Reports go only
+// to our own endpoint, which logs the directive and blocked origin, not URLs.
+const cspReportOnly = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://snap.licdn.com https://embed.tawk.to https://*.tawk.to",
+  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+  "img-src 'self' data: blob: https:",
+  "font-src 'self' data: https://fonts.gstatic.com",
+  "connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://www.facebook.com https://px.ads.linkedin.com https://*.tawk.to",
+  "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://*.tawk.to",
+  "media-src 'self' blob: https:",
+  "form-action 'self'",
+  "base-uri 'self'",
+  "object-src 'none'",
+  "report-uri /api/csp-report/",
+].join("; ");
+
 const nextConfig: NextConfig = {
   // The canonical URL form is WITH a trailing slash (matching the content SOP).
   // Every page serves 200 at /path/, and /path answers a single 308 to /path/,
@@ -47,6 +64,7 @@ const nextConfig: NextConfig = {
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+          { key: "Content-Security-Policy-Report-Only", value: cspReportOnly },
         ],
       },
       {

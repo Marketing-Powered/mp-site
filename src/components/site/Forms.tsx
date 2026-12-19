@@ -10,6 +10,7 @@ import {
   DEFAULT_FORM_ERROR,
   DEFAULT_FORM_HELPER,
   type LeadField as Field,
+  fieldExample,
 } from "@/lib/leadForms";
 
 const inputCls =
@@ -114,6 +115,7 @@ export function LeadForm({
                   name={f.name}
                   required={f.required}
                   rows={4}
+                  placeholder={fieldExample(f)}
                   className={inputCls}
                   onInvalid={handleInvalid}
                   onInput={handleInput}
@@ -144,6 +146,7 @@ export function LeadForm({
                   type={f.type || "text"}
                   required={f.required}
                   autoComplete={f.autocomplete}
+                  placeholder={fieldExample(f)}
                   className={inputCls}
                   onInvalid={handleInvalid}
                   onInput={handleInput}

@@ -17,6 +17,7 @@ import {
   DEFAULT_FORM_HELPER,
   LEAD_FORMS,
   leadFormKeyForHref,
+  fieldExample,
   type LeadFormKey,
 } from "@/lib/leadForms";
 
@@ -202,6 +203,7 @@ export function LeadModalProvider({ children }: { children: React.ReactNode }) {
                           name={f.name}
                           required={f.required}
                           rows={3}
+                          placeholder={fieldExample(f)}
                           className={inputCls}
                           onInvalid={handleInvalid}
                           onInput={handleInput}
@@ -232,6 +234,7 @@ export function LeadModalProvider({ children }: { children: React.ReactNode }) {
                           type={f.type || "text"}
                           required={f.required}
                           autoComplete={f.autocomplete}
+                          placeholder={fieldExample(f)}
                           className={inputCls}
                           onInvalid={handleInvalid}
                           onInput={handleInput}

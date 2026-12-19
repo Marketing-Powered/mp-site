@@ -268,7 +268,7 @@ function MobileMenuLinks({ onNavigate }: { onNavigate: () => void }) {
             href={item.href}
             prefetch={false}
             onClick={onNavigate}
-            className="block text-[15px] text-white/85"
+            className="flex min-h-11 items-center text-[15px] text-white/85"
             style={{ fontFamily: mono }}
           >
             {item.label}
@@ -281,7 +281,7 @@ function MobileMenuLinks({ onNavigate }: { onNavigate: () => void }) {
                   href={c.href}
                   prefetch={false}
                   onClick={onNavigate}
-                  className="py-1 text-[13px] text-white/50 transition-colors hover:text-[#7FCBFF]"
+                  className="flex min-h-11 items-center text-[13px] text-white/50 transition-colors hover:text-[#7FCBFF]"
                 >
                   {c.label}
                 </Link>

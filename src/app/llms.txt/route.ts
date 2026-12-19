@@ -1,6 +1,6 @@
 import { indexableRoutes } from "@/lib/links";
 import { SITE_URL } from "@/lib/site";
-import { siteContent as s } from "@/lib/content";
+import { SITE_NAME, SITE_DESCRIPTION } from "@/lib/site";
 
 export const dynamic = "force-static";
 
@@ -42,11 +42,24 @@ function titleize(route: string): string {
 }
 
 export function GET() {
-  const routes = indexableRoutes();
+  const featured = new Set([
+    "/", "/services", "/services/paid-media", "/services/analytics-and-attribution",
+    "/services/landing-page-optimization", "/services/local-seo", "/services/llm-advertising",
+    "/who-we-help", "/who-we-help/hospitals-and-health-systems",
+    "/who-we-help/behavioral-health", "/who-we-help/mental-health",
+    "/ai-edge", "/ai-edge/owned-ai-systems", "/ai-edge/data-sovereignty",
+    "/resources", "/resources/guides", "/resources/healthcare-marketing-analytics",
+    "/resources/hipaa-compliant-ai", "/resources/conversion-rate-optimization",
+    "/research", "/tools", "/tools/cpa-benchmark-calculator",
+    "/tools/ai-server-tco-calculator", "/tools/llm-visibility-check",
+    "/results/case-studies", "/company/about", "/get-started",
+    "/get-started/request-an-audit", "/get-started/book-a-call",
+  ]);
+  const routes = indexableRoutes().filter((route) => featured.has(route));
   const lines: string[] = [
-    `# ${s.brand.name}`,
+    `# ${SITE_NAME}`,
     "",
-    `> ${s.brand.tagline}. ${s.seo.description}`,
+    `> ${SITE_DESCRIPTION}`,
     "",
     `- [Home](${SITE_URL}/)`,
   ];

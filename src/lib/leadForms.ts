@@ -13,7 +13,22 @@ export type LeadField = {
   full?: boolean;
   /** HTML autocomplete token (name, organization, email, tel…). */
   autocomplete?: string;
+  placeholder?: string;
 };
+
+export function fieldExample(field: LeadField): string | undefined {
+  if (field.placeholder) return field.placeholder;
+  return {
+    name: "Alex Morgan",
+    email: "alex@example.org",
+    company: "Example Health System",
+    org: "Example Health System",
+    website: "https://example.org",
+    phone: "(555) 123-4567",
+    challenge: "What would you like us to review?",
+    notes: "What would you like to discuss?",
+  }[field.name];
+}
 
 export type LeadFormConfig = {
   title: string;
@@ -46,7 +61,7 @@ export const LEAD_FORMS: Record<LeadFormKey, LeadFormConfig> = {
   audit: {
     title: "Request your free marketing audit",
     intro:
-      "Tell us about your center and we'll review your paid media, landing pages, attribution, and compliance posture. You'll get a written assessment of where the opportunities are, straight to your inbox.",
+      "Tell us about your organization, locations, and growth goals. We'll review your paid media, landing pages, attribution, and compliance posture and send a written assessment.",
     submitLabel: "Request My Audit",
     source: "Request an Audit",
     fields: [

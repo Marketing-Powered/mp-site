@@ -41,20 +41,6 @@ export default function Analytics() {
         configIds={[GOOGLE_TAG_ID, GA4_ID, GOOGLE_ADS_ID]}
       />
 
-      {/* No LinkedIn <noscript> image fallback: px.ads.linkedin.com is
-          disallowed by LinkedIn's robots.txt, so every page was flagged by
-          site audits for a blocked external resource. The JS Insight Tag in
-          DelayedAdPixels still fires for real visitors. */}
-      <noscript>
-        <img
-          height="1"
-          width="1"
-          style={{ display: "none" }}
-          alt=""
-          src={`https://www.facebook.com/tr?id=${META_PIXEL_ID}&ev=PageView&noscript=1`}
-        />
-      </noscript>
-
       <DelayedAdPixels
         linkedInPartnerId={LINKEDIN_PARTNER_ID}
         metaPixelId={META_PIXEL_ID}

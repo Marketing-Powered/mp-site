@@ -17,6 +17,8 @@ export default function HubPage({
   cardKicker = "Explore",
   cards,
   maxSections = 4,
+  formFirst,
+  children,
 }: {
   file: string;
   kicker?: string;
@@ -27,6 +29,8 @@ export default function HubPage({
       show the first four by default; pass Infinity for a hub whose copy is
       meant to be read through to its close. */
   maxSections?: number;
+  formFirst?: { id: string; ctaText: string };
+  children?: React.ReactNode;
 }) {
   const page = getPage(file);
   const url = page.frontmatter.url || "/";
@@ -36,7 +40,7 @@ export default function HubPage({
   };
   const overviewImg = pageImages(url)[1];
 
-  const children =
+  const hubCards =
     cards ||
     (HUB_CHILDREN[file] || []).map((c) => ({
       href: c.href,
@@ -46,7 +50,7 @@ export default function HubPage({
     }));
 
   // A copy sub-heading that names one of the cards links to the same page.
-  const headingLinks = Object.fromEntries(children.map((c) => [c.title, c.href]));
+  const headingLinks = Object.fromEntries(hubCards.map((c) => [c.title, c.href]));
 
   return (
     <PageShell>
@@ -67,13 +71,17 @@ export default function HubPage({
             </p>
           )}
           <div className="mt-9">
-            <PrimaryCta href={heroCta.link}>{heroCta.text}</PrimaryCta>
+            <PrimaryCta href={formFirst ? `#${formFirst.id}` : heroCta.link}>
+              {formFirst?.ctaText ?? heroCta.text}
+            </PrimaryCta>
           </div>
         </div>
       </section>
 
+      {children}
+
       {/* ---------- CARD GRID ---------- */}
-      {children.length > 0 && (
+      {hubCards.length > 0 && (
         <section className="relative z-10 mx-auto max-w-7xl px-6 py-10 lg:px-12">
           {/* h2, not a span: the cards below are h3s, and a bare h1 → h3
               jump is flagged as a broken heading outline */}
@@ -87,7 +95,7 @@ export default function HubPage({
             <GoldRule className="flex-1" />
           </Reveal>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {children.map((c, i) => (
+            {hubCards.map((c, i) => (
               <ServiceCard
                 key={c.href}
                 index={i}
@@ -121,7 +129,7 @@ export default function HubPage({
       ))}
 
       <FaqAccordion items={page.faq} />
-      <CtaBand />
+      <CtaBand ctaLink={formFirst ? `#${formFirst.id}` : undefined} />
     </PageShell>
   );
 }

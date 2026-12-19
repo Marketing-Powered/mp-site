@@ -47,6 +47,7 @@ export const metadata: Metadata = {
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
+  alternates: { canonical: `${SITE_URL}/` },
   openGraph: {
     type: "website",
     siteName: SITE_NAME,

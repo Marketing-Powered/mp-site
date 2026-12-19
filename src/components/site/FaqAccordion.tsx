@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
 import Reveal from "@/components/Reveal";
 import { serif } from "./theme";
 import { RichText } from "./ui";
@@ -12,6 +12,7 @@ export default function FaqAccordion({
   items: { q: string; a: string }[];
 }) {
   const [open, setOpen] = useState<number | null>(0);
+  const id = useId();
   if (!items.length) return null;
 
   return (
@@ -31,6 +32,8 @@ export default function FaqAccordion({
             <div key={f.q}>
               <button
                 onClick={() => setOpen(isOpen ? null : i)}
+                aria-expanded={isOpen}
+                aria-controls={`${id}-answer-${i}`}
                 className="flex w-full items-center justify-between gap-6 py-6 text-left"
               >
                 <span
@@ -47,7 +50,9 @@ export default function FaqAccordion({
                 </span>
               </button>
               <div
-                className="grid transition-all duration-500 ease-out"
+                id={`${id}-answer-${i}`}
+                hidden={!isOpen}
+                className={isOpen ? "grid transition-all duration-500 ease-out" : "hidden"}
                 style={{ gridTemplateRows: isOpen ? "1fr" : "0fr", opacity: isOpen ? 1 : 0 }}
               >
                 <div className="space-y-3 overflow-hidden pb-6">

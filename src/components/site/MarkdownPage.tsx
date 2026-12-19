@@ -239,7 +239,7 @@ export default function MarkdownPage({
       {/* ---------- SECTIONS ---------- */}
       {page.sections.map((sec, i) => {
         const isLast = i === n - 1;
-        const showInlineCta = !isLast && (i + 1) % 3 === 0;
+        const showInlineCta = !formFirst && !isLast && (i + 1) % 3 === 0;
         const inlineCta = showInlineCta ? INLINE_CTAS[ctaCount++ % INLINE_CTAS.length] : null;
         return (
           <div key={i}>
@@ -307,7 +307,7 @@ export default function MarkdownPage({
         />
       )}
 
-      <StickyMobileCta />
+      {!formFirst && <StickyMobileCta />}
     </PageShell>
   );
 }

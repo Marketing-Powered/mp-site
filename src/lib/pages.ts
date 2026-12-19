@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { getAuthor } from "./authors";
 import { cyclicNeighbors } from "./related";
 import { splitLongParagraph } from "./paragraphs";
+import { SITE_NAME, SITE_TITLE, SITE_URL } from "./site";
 
 /* ================================================================== */
 /*  Content layer — parses the Marketing Powered page briefs in        */
@@ -36,14 +37,13 @@ function isCallCta(text: string): boolean {
 }
 
 function normalizeCtaText(text: string): string {
-  if (isCallCta(text)) return "Request a Free Audit";
   return text;
 }
 
 function defaultCtaLink(text: string): string {
+  if (isCallCta(text)) return "/get-started/book-a-call";
   if (/audit/i.test(text)) return "/get-started/request-an-audit";
   if (/contact|question/i.test(text)) return "/company/contact";
-  if (isCallCta(text)) return "/get-started/request-an-audit";
   return "/get-started/request-an-audit";
 }
 
@@ -55,11 +55,6 @@ function cleanCtaLink(link: string, text: string): string {
     .trim();
 
   if (!cleaned) return defaultCtaLink(text);
-
-  const pathOnly = cleaned.split("#")[0]?.replace(/\/+$/, "") || "";
-  if (pathOnly === "/get-started/book-a-call") {
-    return "/get-started/request-an-audit";
-  }
 
   return cleaned;
 }
@@ -255,6 +250,12 @@ export function pageMetadata(file: string): Metadata {
     description,
     ...(author ? { authors: [{ name: author.name, url: author.href }] } : {}),
     ...(url ? { alternates: { canonical: url } } : {}),
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/images/pages/home/og-share.jpg"],
+    },
     ...(noindex
       ? // noindex pages stay followable so they pass link equity (avoids
         // "nofollow page" flags and nofollow inlinks across the site)
@@ -262,9 +263,11 @@ export function pageMetadata(file: string): Metadata {
       : {
           openGraph: {
             type: "website",
+            siteName: SITE_NAME,
             title,
             description,
-            ...(url ? { url } : {}),
+            ...(url ? { url: `${SITE_URL}${url}` } : {}),
+            images: [{ url: "/images/pages/home/og-share.jpg", width: 1200, height: 630, alt: SITE_TITLE }],
           },
         }),
   };

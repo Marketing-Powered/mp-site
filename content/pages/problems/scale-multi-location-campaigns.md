@@ -147,7 +147,7 @@ Consider outside support when vendors cannot reconcile data, account structures 
 Keep the work focused on the constraint: paid media structure, qualified demand, attribution, conversion paths or cross-location governance. Adding another dashboard without resolving ownership leaves the decision problem intact.
 Request an acquisition audit
 Discuss location-level spend, qualified demand, measurement gaps and budget ownership. A location inventory review is a useful starting point.
-[Request an acquisition audit](/company/contact). The first step is a fit conversation about your organization, priorities and current measurement.
+[Request an acquisition audit](/get-started/request-an-audit/). The first step is a fit conversation about your organization, priorities and current measurement.
 Do not submit patient information.
 
 FAQ

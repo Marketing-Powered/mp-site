@@ -15,7 +15,7 @@ PAGE COPY
 
 Request a Strategy Call
 Bring the business problem and we will start there. A strategy call is a focused conversation about where growth is getting stuck, what your leadership team needs to see, and whether a deeper review makes sense. No pitch deck, no pressure.
-[CTA] Request a Free Audit → /get-started/request-an-audit
+[CTA] Request a Strategy Call → /get-started/book-a-call/
 What happens on the call
 You talk with an operator, not a sales rep. We walk through your current acquisition channels, how leads are tracked, and where investment stops connecting to results. You leave with a clear read on your measurement gaps, whether or not we work together.
 Who this conversation is built for

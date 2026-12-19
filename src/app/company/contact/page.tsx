@@ -62,7 +62,7 @@ function ContactDetails() {
 
 export default function Page() {
   return (
-    <MarkdownPage file={FILE} kicker="Contact" hideCta formFirst={{ id: "contact-form" }}>
+    <MarkdownPage file={FILE} kicker="Contact" hideCta formFirst={{ id: "contact-form", ctaText: "Request a Strategy Call" }}>
       {/* shared with the popup lead modal — see src/lib/leadForms.ts */}
       <LeadForm {...LEAD_FORMS.contact} formId="contact-form" />
       <ContactDetails />

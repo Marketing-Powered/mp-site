@@ -5,6 +5,7 @@ import Breadcrumbs from "./Breadcrumbs";
 import Section from "./Section";
 import ServiceCard from "./ServiceCard";
 import HubExplorer from "./HubExplorer";
+import { category } from "./hubCategory";
 import ImageSlot from "./ImageSlot";
 import { pageImages } from "./pageImages";
 import FaqAccordion from "./FaqAccordion";
@@ -97,7 +98,7 @@ export default function HubPage({
             <GoldRule className="flex-1" />
           </Reveal>
           {hubCards.length > 40 && (hubKind === "/services" || hubKind === "/resources") ? (
-            <HubExplorer cards={hubCards} kind={hubKind === "/services" ? "services" : "resources"} />
+            <HubExplorer cards={hubCards.slice(0, 24)} total={hubCards.length} categories={["All", ...new Set(hubCards.map((card) => category(card, hubKind === "/services" ? "services" : "resources")))]} kind={hubKind === "/services" ? "services" : "resources"} />
           ) : <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {hubCards.map((c, i) => (
               <ServiceCard

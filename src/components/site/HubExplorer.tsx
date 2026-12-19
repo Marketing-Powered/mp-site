@@ -1,29 +1,33 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { serif, mono } from "./theme";
+import { category, type HubCard } from "./hubCategory";
 
-type Card = { href: string; title: string; description: string; tag?: string };
+type Card = HubCard;
 
 const PAGE_SIZE = 24;
 
-function category(card: Card, kind: "services" | "resources") {
-  const text = `${card.href} ${card.title}`.toLowerCase();
-  if (/peptide/.test(text)) return "Peptides";
-  if (/ai-|artificial-intelligence|llm|rag-|private-ai|data-sovereignty/.test(text)) return "AI & data";
-  if (/seo|search-engine|content-marketing|local-search/.test(text)) return "SEO & content";
-  if (/google-ads|meta-ads|ppc|paid-media|advertising|campaign/.test(text)) return "Paid media";
-  if (/conversion|landing-page|website|web-development|intake|call-tracking|attribution|analytics/.test(text)) return "Conversion & measurement";
-  if (/hospital|healthcare|health-system|medical|mental-health|rehab|addiction|dentist|therapist|psychiatrist/.test(text)) return "Healthcare";
-  return kind === "services" ? "Research & strategy" : "Business & strategy";
-}
-
-export default function HubExplorer({ cards, kind }: { cards: Card[]; kind: "services" | "resources" }) {
+export default function HubExplorer({ cards: initialCards, total, categories, kind }: { cards: Card[]; total: number; categories: string[]; kind: "services" | "resources" }) {
+  const [cards, setCards] = useState(initialCards);
+  const [loaded, setLoaded] = useState(initialCards.length >= total);
+  const [error, setError] = useState(false);
   const [query, setQuery] = useState("");
   const [selected, setSelected] = useState("All");
   const [limit, setLimit] = useState(PAGE_SIZE);
-  const categories = useMemo(() => ["All", ...new Set(cards.map((card) => category(card, kind)))], [cards, kind]);
+  useEffect(() => {
+    if (!query && selected === "All" && limit <= PAGE_SIZE || loaded || error) return;
+    const controller = new AbortController();
+    fetch(`/api/hub-cards/${kind}/`, { signal: controller.signal })
+      .then((response) => {
+        if (!response.ok) throw new Error("Index unavailable");
+        return response.json() as Promise<Card[]>;
+      })
+      .then((allCards) => { setCards(allCards); setLoaded(true); })
+      .catch((reason) => { if (reason.name !== "AbortError") setError(true); });
+    return () => controller.abort();
+  }, [query, selected, limit, loaded, error, kind]);
   const matches = useMemo(() => {
     const q = query.trim().toLowerCase();
     return cards.filter((card) => (selected === "All" || category(card, kind) === selected) &&
@@ -45,7 +49,8 @@ export default function HubExplorer({ cards, kind }: { cards: Card[]; kind: "ser
             className={`min-h-11 rounded-full border px-4 py-2 text-[13px] transition-colors ${selected === name ? "border-[#7FCBFF] bg-[#0090F0]/20 text-white" : "border-white/15 text-white/70 hover:border-white/40"}`}>{name}</button>)}
         </div>
       </div>
-      <p className="mb-6 text-sm text-white/60" role="status">Showing {visible.length} of {matches.length} {kind === "services" ? "services" : "resources"}</p>
+      <p className="mb-6 text-sm text-white/60" role="status">Showing {visible.length} of {loaded ? matches.length : total} {kind === "services" ? "services" : "resources"}{!loaded && (query || selected !== "All" || limit > PAGE_SIZE) ? " · Loading full index…" : ""}</p>
+      {error && <p role="alert" className="mb-6 text-sm text-rose-200">The full index could not load. Please try again.</p>}
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {visible.map((card) => <Link key={card.href} href={card.href} prefetch={false}
           className="group flex h-full min-h-48 flex-col rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-colors hover:border-[#0090F0]/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7FCBFF]">
@@ -55,8 +60,8 @@ export default function HubExplorer({ cards, kind }: { cards: Card[]; kind: "ser
           <span className="mt-5 text-[12px] uppercase tracking-[0.18em] text-white/60">Explore →</span>
         </Link>)}
       </div>
-      {!matches.length && <p className="py-10 text-center text-white/70">No matches. Try a broader topic.</p>}
-      {limit < matches.length && <div className="mt-10 text-center"><button type="button" onClick={() => setLimit((count) => count + PAGE_SIZE)}
+      {loaded && !matches.length && <p className="py-10 text-center text-white/70">No matches. Try a broader topic.</p>}
+      {(limit < matches.length || !loaded && total > PAGE_SIZE) && <div className="mt-10 text-center"><button type="button" onClick={() => setLimit((count) => count + PAGE_SIZE)}
         className="min-h-11 rounded-full border border-[#7FCBFF]/60 px-8 py-3 text-sm font-semibold text-[#7FCBFF] hover:bg-[#0090F0]/15">
         Show more {kind === "services" ? "services" : "resources"}
       </button></div>}

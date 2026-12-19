@@ -72,7 +72,7 @@ export default function Breadcrumbs({ url, current }: { url: string; current: st
               {isLast || !dest ? (
                 <span className="text-white/55">{c.label}</span>
               ) : (
-                <Link href={dest} className="transition-colors hover:text-[#7FCBFF]">
+                <Link href={dest} className="inline-flex min-h-11 items-center transition-colors hover:text-[#7FCBFF]">
                   {c.label}
                 </Link>
               )}

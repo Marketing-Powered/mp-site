@@ -81,7 +81,7 @@ export default function Footer() {
               <p>
                 <a
                   href={`mailto:${s.brand.email}`}
-                  className="text-[#7FCBFF] transition-colors hover:text-white"
+                  className="inline-flex min-h-11 items-center text-[#7FCBFF] transition-colors hover:text-white"
                 >
                   {s.brand.email}
                 </a>
@@ -129,7 +129,7 @@ export default function Footer() {
           </p>
           <ModalCta
             href="/get-started/request-an-audit"
-            className="text-[12px] uppercase tracking-[0.18em] text-white/55 transition-colors hover:text-[#7FCBFF]"
+            className="inline-flex min-h-11 self-start items-center text-[12px] uppercase tracking-[0.18em] text-white/55 transition-colors hover:text-[#7FCBFF]"
           >
             Request a Free Audit →
           </ModalCta>

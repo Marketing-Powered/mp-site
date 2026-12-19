@@ -62,7 +62,7 @@ export function StickyCallBar({
           href="/"
           prefetch={false}
           aria-label="Marketing Powered home"
-          className={`inline-flex items-center gap-2 rounded-full ${FOCUS_RING}`}
+          className={`inline-flex min-h-11 items-center gap-2 rounded-full ${FOCUS_RING}`}
         >
           <Bolt className="h-5 w-5" />
           <span className="text-[13px] font-bold leading-none tracking-tight text-white">

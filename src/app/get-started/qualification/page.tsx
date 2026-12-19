@@ -8,9 +8,9 @@ export const metadata = pageMetadata(FILE);
 
 export default function Page() {
   return (
-    <MarkdownPage file={FILE} kicker="Get Started" hideCta>
+    <MarkdownPage file={FILE} kicker="Get Started" hideCta formFirst={{ id: "qualification-form", ctaText: "Check My Fit" }}>
       {/* shared with the popup lead modal — see src/lib/leadForms.ts */}
-      <LeadForm {...LEAD_FORMS.qualification} />
+      <LeadForm {...LEAD_FORMS.qualification} formId="qualification-form" />
     </MarkdownPage>
   );
 }

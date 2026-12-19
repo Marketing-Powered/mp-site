@@ -141,7 +141,7 @@ export default function Nav() {
   return (
     <header className="relative z-40 border-b border-white/8">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-12">
-        <Link href="/" prefetch={false} aria-label="Marketing Powered home">
+        <Link href="/" prefetch={false} aria-label="Marketing Powered home" className="inline-flex min-h-11 items-center">
           <Logo tone="light" className="h-9 w-auto lg:h-10" />
         </Link>
 
@@ -209,7 +209,7 @@ export default function Nav() {
           </span>
           <ModalCta
             href="/get-started/request-an-audit"
-            className="group relative hidden overflow-hidden rounded-full border border-white/15 px-4 py-2.5 xl:px-5 text-[12px] uppercase tracking-[0.18em] text-white/80 transition-colors hover:text-black sm:inline-flex"
+            className="group relative hidden min-h-11 items-center overflow-hidden rounded-full border border-white/15 px-4 py-2.5 xl:px-5 text-[12px] uppercase tracking-[0.18em] text-white/80 transition-colors hover:text-black sm:inline-flex"
           >
             <span className="relative z-10">Request Audit</span>
             <span className="absolute inset-0 -z-0 translate-y-full bg-gradient-to-r from-[#7FCBFF] to-[#0090F0] transition-transform duration-300 group-hover:translate-y-0" />
@@ -294,7 +294,7 @@ function MobileMenuLinks({ onNavigate }: { onNavigate: () => void }) {
         <ModalCta
           href="/get-started/request-an-audit"
           onClick={onNavigate}
-          className="inline-flex justify-center rounded-full bg-gradient-to-r from-[#7FCBFF] to-[#0090F0] px-6 py-3 text-[12px] font-semibold uppercase tracking-[0.18em] text-black"
+          className="inline-flex min-h-11 items-center justify-center rounded-full bg-gradient-to-r from-[#7FCBFF] to-[#0090F0] px-6 py-3 text-[12px] font-semibold uppercase tracking-[0.18em] text-black"
         >
           Request Audit
         </ModalCta>

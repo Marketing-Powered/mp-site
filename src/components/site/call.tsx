@@ -60,7 +60,7 @@ export function CallCta({
   compact?: boolean;
   className?: string;
 }) {
-  const base = `inline-flex items-center rounded-full text-[12px] uppercase transition ${
+  const base = `inline-flex min-h-11 items-center rounded-full text-[12px] uppercase transition ${
     compact ? "tracking-[0.1em]" : "tracking-[0.18em]"
   } ${FOCUS_RING}`;
   const skin =

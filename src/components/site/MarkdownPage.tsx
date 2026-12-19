@@ -34,28 +34,6 @@ function kickerFor(url: string) {
   return KICKERS[first] || "Marketing Powered";
 }
 
-/* Rotating set of inline CTAs woven between content sections. */
-const INLINE_CTAS = [
-  {
-    variant: "primary" as const,
-    headline: "Want a straight read on where your budget is leaking?",
-    ctaText: "Request a Free Audit",
-    ctaLink: "/get-started/request-an-audit",
-  },
-  {
-    variant: "email" as const,
-    headline: "Prefer to send the context directly?",
-    ctaText: "Email Us",
-    ctaLink: `mailto:${s.brand.email}`,
-  },
-  {
-    variant: "secondary" as const,
-    headline: "Want to start with a quick message?",
-    ctaText: "Contact Us",
-    ctaLink: "/company/contact",
-  },
-];
-
 export default function MarkdownPage({
   file,
   kicker,
@@ -115,8 +93,8 @@ export default function MarkdownPage({
   const imgs = pageImages(url);
   const heroImg = imgs[0];
 
-  // inline-CTA insertion: after every ~3rd section, never after the last one
-  let ctaCount = 0;
+  // Offer a related tool once, near the middle of a longer guide.
+  const midArticleTool = n >= 7 ? relatedTools[0] : undefined;
 
   /* Article schema for bylined pages, with the author as a stable Person
      entity so search engines tie the piece to the founder named on the
@@ -271,9 +249,7 @@ export default function MarkdownPage({
         </nav>
       )}
       {page.sections.map((sec, i) => {
-        const isLast = i === n - 1;
-        const showInlineCta = !formFirst && !isLast && (i + 1) % 3 === 0;
-        const inlineCta = showInlineCta ? INLINE_CTAS[ctaCount++ % INLINE_CTAS.length] : null;
+        const showInlineCta = !formFirst && midArticleTool && i === Math.floor(n / 2) - 1;
         return (
           <div key={i}>
             <Section id={sec.heading && n >= 7 ? `section-${i + 1}` : undefined} heading={sec.heading} nodes={sec.nodes} />
@@ -308,12 +284,12 @@ export default function MarkdownPage({
                   </div>
                 );
               })()}
-            {inlineCta && (
+            {showInlineCta && midArticleTool && (
               <InlineCta
-                headline={inlineCta.headline}
-                ctaText={inlineCta.ctaText}
-                ctaLink={inlineCta.ctaLink}
-                variant={inlineCta.variant}
+                headline={midArticleTool.description}
+                ctaText={midArticleTool.title}
+                ctaLink={midArticleTool.href}
+                variant="secondary"
               />
             )}
           </div>

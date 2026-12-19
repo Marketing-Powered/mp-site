@@ -979,7 +979,7 @@ const ROUTE_OVERRIDES: Record<string, SlotImg[]> = {
     studioImg(
       "results/case-studies",
       "case-studies.webp",
-      "Wide exterior photo of a modern healthcare center entrance in soft morning daylight with empty space on the left.",
+      "Glass-fronted building entrance with tall columns and a wide paved walkway.",
       "7 / 4",
     ),
     // [1] section image

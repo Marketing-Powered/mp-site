@@ -1,0 +1,32 @@
+name: Check site certificate expiry
+
+on:
+  schedule:
+    - cron: '19 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - id: tls
+        continue-on-error: true
+        run: python3 scripts/check-certificate-expiry.py
+      - name: Open or update certificate alert
+        if: steps.tls.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          issue=$(gh issue list --state open --search 'Site TLS certificate renewal needs attention in:title' --json number --jq '.[0].number // empty')
+          if [ -z "$issue" ]; then
+            gh issue create --title 'Site TLS certificate renewal needs attention' --body 'The scheduled TLS 1.3 certificate check failed. Inspect https://marketingpowered.ai/ and the certificate renewal at the hosting provider. The check alerts 21 days before expiration.'
+          else
+            gh issue comment "$issue" --body 'The scheduled certificate check is still failing. Please inspect the site certificate and renewal.'
+          fi
+          exit 1

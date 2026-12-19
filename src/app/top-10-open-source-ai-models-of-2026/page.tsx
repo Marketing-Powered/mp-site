@@ -68,6 +68,11 @@ export default function Page() {
           </figure>
         </header>
         <article className="article-2026-body mx-auto max-w-4xl" dangerouslySetInnerHTML={{ __html: article }} />
+        <aside className="mx-auto mt-12 max-w-4xl rounded-2xl border border-white/15 bg-white/[0.03] p-7 sm:p-10" aria-label="Next step">
+          <h2 className="text-2xl text-white" style={{ fontFamily: serif }}>Choosing a model for your own organization?</h2>
+          <p className="mt-3 max-w-2xl leading-relaxed text-white/70">Compare model capabilities against your data boundaries, hardware, costs, and the work your team needs to do.</p>
+          <Link href="/services/private-ai-agency/" className="mt-6 inline-flex min-h-11 items-center rounded-full border border-[#7FCBFF]/60 px-6 text-sm font-semibold text-[#7FCBFF] hover:bg-[#0090F0]/15">Explore private AI planning →</Link>
+        </aside>
       </div>
     </PageShell>
   );

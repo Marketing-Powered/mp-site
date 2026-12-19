@@ -4,6 +4,7 @@ import PageShell from "./PageShell";
 import Breadcrumbs from "./Breadcrumbs";
 import Section from "./Section";
 import ServiceCard from "./ServiceCard";
+import HubExplorer from "./HubExplorer";
 import ImageSlot from "./ImageSlot";
 import { pageImages } from "./pageImages";
 import FaqAccordion from "./FaqAccordion";
@@ -34,6 +35,7 @@ export default function HubPage({
 }) {
   const page = getPage(file);
   const url = page.frontmatter.url || "/";
+  const hubKind = url.replace(/\/+$/, "");
   const heroCta = page.heroCta || {
     text: "Request a Free Audit",
     link: "/get-started/request-an-audit",
@@ -94,7 +96,9 @@ export default function HubPage({
             </h2>
             <GoldRule className="flex-1" />
           </Reveal>
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {hubCards.length > 40 && (hubKind === "/services" || hubKind === "/resources") ? (
+            <HubExplorer cards={hubCards} kind={hubKind === "/services" ? "services" : "resources"} />
+          ) : <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {hubCards.map((c, i) => (
               <ServiceCard
                 key={c.href}
@@ -105,7 +109,7 @@ export default function HubPage({
                 tag={c.tag}
               />
             ))}
-          </div>
+          </div>}
         </section>
       )}
 

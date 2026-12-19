@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { serif, mono, accentLight, green } from "@/components/site/theme";
-import { ModalCta } from "@/components/site/LeadModal";
+import ToolLeadLink from "@/components/site/ToolLeadLink";
 
 /* ------------------------------------------------------------------ */
 /*  CPA Benchmark Calculator                                           */
@@ -218,13 +218,13 @@ export default function CpaCalculator() {
             </p>
 
             <div className="mt-7">
-              <ModalCta
-                href="/get-started/request-an-audit"
+              <ToolLeadLink
+                summary={`CPA calculator: ${BENCHMARKS[vertical].label}; monthly ad spend ${usd(Number(spend))}; conversions ${conversions}; calculated CPA ${usd(result.cpa)}. Benchmark ${usd(result.benchmark)} (illustrative).`}
                 className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#7FCBFF] to-[#0090F0] px-7 py-3.5 text-[12px] font-semibold uppercase tracking-[0.18em] text-black"
               >
                 Get a channel-level CPA audit
                 <span aria-hidden>→</span>
-              </ModalCta>
+              </ToolLeadLink>
             </div>
           </div>
         )}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Reveal from "@/components/Reveal";
 import { gtagEvent } from "@/lib/track";
@@ -12,6 +12,7 @@ import {
   type LeadField as Field,
   fieldExample,
 } from "@/lib/leadForms";
+import { TOOL_CONTEXT_KEY } from "./ToolLeadLink";
 
 const inputCls =
   "w-full rounded-xl border border-white/12 bg-white/[0.03] px-4 py-3 text-base text-white/90 sm:text-[15px] outline-none transition-colors placeholder:text-white/25 focus:border-[#0090F0]/60 focus:bg-white/[0.05]";
@@ -48,6 +49,26 @@ export function LeadForm({
   const router = useRouter();
   const [submitting, setSubmitting] = useState(false);
   const [failed, setFailed] = useState(false);
+  const [challenge, setChallenge] = useState("");
+  const [toolSource, setToolSource] = useState("");
+
+  useEffect(() => {
+    if (formId !== "audit-form") return;
+    let timer: number | undefined;
+    try {
+      const raw = sessionStorage.getItem(TOOL_CONTEXT_KEY);
+      if (!raw) return;
+      sessionStorage.removeItem(TOOL_CONTEXT_KEY);
+      const saved = JSON.parse(raw) as { tool?: string; summary?: string };
+      if (typeof saved.summary === "string" && typeof saved.tool === "string" && saved.tool.startsWith("/tools/")) {
+        timer = window.setTimeout(() => {
+          setChallenge(saved.summary!.slice(0, 1500));
+          setToolSource(saved.tool!.slice(0, 200));
+        }, 0);
+      }
+    } catch { /* Ignore invalid or unavailable browser storage. */ }
+    return () => window.clearTimeout(timer);
+  }, [formId]);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -94,9 +115,11 @@ export function LeadForm({
           {title}
         </h2>
         {intro && <p className="mt-4 max-w-xl leading-relaxed text-white/55">{intro}</p>}
+        {toolSource && <p className="mt-4 text-sm text-[#7FCBFF]">Your tool results are included below. You can edit the summary before sending.</p>}
 
         <form onSubmit={onSubmit} className="mt-8 grid gap-5 sm:grid-cols-2">
           <input type="hidden" name="source" value={source} />
+          {toolSource && <input type="hidden" name="tool_source" value={toolSource} />}
           {fields.map((f) => {
             const id = `${formId}-${f.name}`;
             return (
@@ -116,6 +139,7 @@ export function LeadForm({
                   required={f.required}
                   rows={4}
                   placeholder={fieldExample(f)}
+                  {...(f.name === "challenge" ? { value: challenge, onChange: (event: React.ChangeEvent<HTMLTextAreaElement>) => setChallenge(event.target.value) } : {})}
                   className={inputCls}
                   onInvalid={handleInvalid}
                   onInput={handleInput}

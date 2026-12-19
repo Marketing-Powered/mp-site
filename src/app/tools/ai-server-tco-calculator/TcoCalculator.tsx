@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import ToolLeadLink from "@/components/site/ToolLeadLink";
 
 type Field = { name: string; label: string; initial: string; min?: number; max?: number; step?: number };
 
@@ -81,6 +82,11 @@ export default function TcoCalculator() {
             </dl>
           ) : <p className="text-sm text-white">Use nonnegative amounts and a planning period of 1 to 120 whole months.</p>}
         </div>
+        {valid && <ToolLeadLink
+          summary={`AI server TCO estimate over ${months} months: owned total ${currency.format(upfront + ownedMonthly * months)}, cloud total ${currency.format(cloudMonthly * months)}, owned break-even ${breakEven === null ? "no crossover" : `month ${breakEven}`}. Assumptions are visitor supplied and need validation.`}
+          className="inline-flex min-h-11 items-center self-start rounded-full border border-[#7FCBFF]/60 px-6 text-sm font-semibold text-[#7FCBFF] hover:bg-[#0090F0]/15">
+          Discuss these cost assumptions →
+        </ToolLeadLink>}
       </div>
     </section>
   );

@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { serif, mono, green } from "./theme";
-import { ModalCta } from "./LeadModal";
+import ToolLeadLink from "./ToolLeadLink";
 
 /* ------------------------------------------------------------------ */
 /*  Reusable scored questionnaire for tool/assessment pages.           */
@@ -212,13 +212,14 @@ export default function ScoredAssessment({
         </p>
 
         <div className="mt-6">
-          <ModalCta
+          <ToolLeadLink
             href={ctaLink}
+            summary={`Self-assessment: ${result.overall}/100 (${result.tier.label}). ${context ? `Context: ${context}. ` : ""}Risks: ${result.risks.map((item) => item.name).join(", ") || "none"}. Gaps: ${result.gaps.map((item) => item.name).join(", ") || "none"}.`}
             className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#7FCBFF] to-[#0090F0] px-7 py-3.5 text-[12px] font-semibold uppercase tracking-[0.18em] text-black"
           >
             {ctaText}
             <span aria-hidden>→</span>
-          </ModalCta>
+          </ToolLeadLink>
         </div>
       </div>
     </div>

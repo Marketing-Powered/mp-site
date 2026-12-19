@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { serif, mono, accentLight, green } from "@/components/site/theme";
-import { ModalCta } from "@/components/site/LeadModal";
+import ToolLeadLink from "@/components/site/ToolLeadLink";
 
 /* A client-side self-assessment, not a measurement of live AI responses. */
 
@@ -211,13 +211,13 @@ export default function LlmVisibilityCheck() {
             </p>
 
             <div className="mt-6">
-              <ModalCta
-                href="/get-started/request-an-audit"
+              <ToolLeadLink
+                summary={`LLM visibility self-assessment for ${brand.trim()}: ${result.overall}/100. ${result.tier.label}. This score reflects the visitor's answers and is not a live platform measurement.`}
                 className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#7FCBFF] to-[#0090F0] px-7 py-3.5 text-[12px] font-semibold uppercase tracking-[0.18em] text-black"
               >
                 Request a full LLM visibility audit
                 <span aria-hidden>→</span>
-              </ModalCta>
+              </ToolLeadLink>
             </div>
           </div>
         )}

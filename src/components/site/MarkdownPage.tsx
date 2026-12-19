@@ -133,12 +133,29 @@ export default function MarkdownPage({
       }
     : null;
 
+  const serviceJsonLd = url.startsWith("/services/")
+    ? {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        name: page.h1,
+        ...(page.seo.description ? { description: page.seo.description } : {}),
+        url: `${SITE_URL}${url.replace(/\/+$/, "")}/`,
+        provider: { "@id": `${SITE_URL}/#organization` },
+      }
+    : null;
+
   return (
     <PageShell>
       {articleJsonLd && (
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+        />
+      )}
+      {serviceJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd).replace(/</g, "\\u003c") }}
         />
       )}
       {/* ---------- HERO ---------- */}

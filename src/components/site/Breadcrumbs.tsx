@@ -14,6 +14,8 @@ const LABELS: Record<string, string> = {
   "behavioral-health": "Behavioral Health",
   "mental-health": "Mental Health",
   cards: "Powered Cards",
+  "llm-advertising": "LLM Advertising",
+  ppc: "PPC",
 };
 
 function titleize(seg: string) {

@@ -88,6 +88,9 @@ export default function Page() {
             Input your campaign data, compare against industry standards, and identify where your ad
             spend can work harder.
           </p>
+          <div className="mt-7 flex justify-center">
+            <PrimaryCta href="/get-started/request-an-audit/">Request a Free Audit</PrimaryCta>
+          </div>
         </div>
       </section>
 

@@ -11,16 +11,18 @@ import { RichText, GhostCta, SectionHeading } from "./ui";
    page ("Palm Beach Gardens" under "Choose your city") then links to it,
    with an arrow, instead of sitting there as a dead label. */
 export default function Section({
+  id,
   heading,
   nodes,
   headingLinks,
 }: {
+  id?: string;
   heading: string;
   nodes: Node[];
   headingLinks?: Record<string, string>;
 }) {
   return (
-    <section className="relative z-10 mx-auto max-w-3xl px-6 py-12 lg:px-12">
+    <section id={id} className="relative z-10 mx-auto max-w-3xl scroll-mt-28 px-6 py-12 lg:px-12">
       {heading && (
         <Reveal>
           <SectionHeading className="mb-7">{heading}</SectionHeading>

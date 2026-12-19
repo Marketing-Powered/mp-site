@@ -256,13 +256,27 @@ export default function MarkdownPage({
       )}
 
       {/* ---------- SECTIONS ---------- */}
+      {n >= 7 && (
+        <nav aria-label="On this page" className="relative z-10 mx-auto max-w-3xl px-6 py-8 lg:px-12">
+          <p className="mb-4 text-sm font-semibold text-[#7FCBFF]">On this page</p>
+          <ol className="grid gap-2 sm:grid-cols-2">
+            {page.sections.map((sec, i) => sec.heading ? (
+              <li key={i}>
+                <a href={`#section-${i + 1}`} className="inline-flex min-h-11 items-center text-sm text-white/75 underline decoration-white/30 underline-offset-4 hover:text-white">
+                  {sec.heading}
+                </a>
+              </li>
+            ) : null)}
+          </ol>
+        </nav>
+      )}
       {page.sections.map((sec, i) => {
         const isLast = i === n - 1;
         const showInlineCta = !formFirst && !isLast && (i + 1) % 3 === 0;
         const inlineCta = showInlineCta ? INLINE_CTAS[ctaCount++ % INLINE_CTAS.length] : null;
         return (
           <div key={i}>
-            <Section heading={sec.heading} nodes={sec.nodes} />
+            <Section id={sec.heading && n >= 7 ? `section-${i + 1}` : undefined} heading={sec.heading} nodes={sec.nodes} />
             {slots.has(i) &&
               (() => {
                 const label = slotLabels[slotCount % slotLabels.length];

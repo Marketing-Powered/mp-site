@@ -6,7 +6,7 @@ import FaqAccordion from "@/components/site/FaqAccordion";
 import CtaBand from "@/components/site/CtaBand";
 import RelatedCards from "@/components/site/RelatedCards";
 import { relatedTools } from "@/lib/tools";
-import { Kicker, GoldRule } from "@/components/site/ui";
+import { Kicker, GoldRule, PrimaryCta } from "@/components/site/ui";
 import { serif, green } from "@/components/site/theme";
 import ScoredAssessment, {
   type AssessmentDimension,
@@ -178,6 +178,9 @@ export default function Page() {
             Understand where your Meta Ads strategy stands before you spend another dollar on
             campaigns that underperform.
           </p>
+          <div className="mt-7 flex justify-center">
+            <PrimaryCta href="/get-started/request-an-audit/">Request a Free Audit</PrimaryCta>
+          </div>
         </div>
       </section>
 

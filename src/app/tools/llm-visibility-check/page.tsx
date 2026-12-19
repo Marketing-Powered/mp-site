@@ -6,7 +6,7 @@ import FaqAccordion from "@/components/site/FaqAccordion";
 import CtaBand from "@/components/site/CtaBand";
 import RelatedCards from "@/components/site/RelatedCards";
 import { relatedTools } from "@/lib/tools";
-import { Kicker, GoldRule } from "@/components/site/ui";
+import { Kicker, GoldRule, PrimaryCta } from "@/components/site/ui";
 import { serif } from "@/components/site/theme";
 import LlmVisibilityCheck from "./LlmVisibilityCheck";
 
@@ -95,6 +95,9 @@ export default function Page() {
             Review your brand&apos;s online presence with a quick self-assessment. Your answers
             produce an illustrative score; the tool does not check live AI responses.
           </p>
+          <div className="mt-7 flex justify-center">
+            <PrimaryCta href="/get-started/request-an-audit/">Request a Free Audit</PrimaryCta>
+          </div>
         </div>
       </section>
 

@@ -6,7 +6,7 @@ import FaqAccordion from "@/components/site/FaqAccordion";
 import CtaBand from "@/components/site/CtaBand";
 import RelatedCards from "@/components/site/RelatedCards";
 import { relatedTools } from "@/lib/tools";
-import { Kicker, GoldRule } from "@/components/site/ui";
+import { Kicker, GoldRule, PrimaryCta } from "@/components/site/ui";
 import { serif, green } from "@/components/site/theme";
 import ScoredAssessment, {
   type AssessmentDimension,
@@ -178,6 +178,9 @@ export default function Page() {
             Identify the gaps costing you admissions. This free diagnostic pinpoints exactly where
             your intake process loses qualified leads.
           </p>
+          <div className="mt-7 flex justify-center">
+            <PrimaryCta href="/get-started/request-an-audit/">Request a Free Audit</PrimaryCta>
+          </div>
         </div>
       </section>
 

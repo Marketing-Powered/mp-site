@@ -65,7 +65,7 @@ function tierFor(variancePct: number) {
 }
 
 const inputCls =
-  "w-full rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3.5 text-[1.05rem] text-white placeholder:text-white/30 outline-none transition-colors focus:border-[#0090F0]/60";
+  "w-full rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3.5 text-[1.05rem] text-white placeholder:text-white/70 outline-none transition-colors focus:border-[#0090F0]/60";
 
 export default function CpaCalculator() {
   const [spend, setSpend] = useState("");
@@ -90,13 +90,13 @@ export default function CpaCalculator() {
       <div className="grid gap-6 p-7 md:grid-cols-2 md:p-9">
         <label className="block">
           <span
-            className="mb-2 block text-[11px] uppercase tracking-[0.2em] text-white/45"
+            className="mb-2 block text-[11px] uppercase tracking-[0.2em] text-white/75"
             style={{ fontFamily: mono }}
           >
             Total ad spend
           </span>
           <div className="relative">
-            <span className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-white/40">
+            <span className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-white/75">
               $
             </span>
             <input
@@ -113,7 +113,7 @@ export default function CpaCalculator() {
 
         <label className="block">
           <span
-            className="mb-2 block text-[11px] uppercase tracking-[0.2em] text-white/45"
+            className="mb-2 block text-[11px] uppercase tracking-[0.2em] text-white/75"
             style={{ fontFamily: mono }}
           >
             Conversions (leads / sales / admissions)
@@ -131,7 +131,7 @@ export default function CpaCalculator() {
 
         <label className="block md:col-span-2">
           <span
-            className="mb-2 block text-[11px] uppercase tracking-[0.2em] text-white/45"
+            className="mb-2 block text-[11px] uppercase tracking-[0.2em] text-white/75"
             style={{ fontFamily: mono }}
           >
             Industry vertical
@@ -153,7 +153,7 @@ export default function CpaCalculator() {
       {/* ---------- result ---------- */}
       <div className="border-t border-white/10 p-7 md:p-9">
         {!result ? (
-          <p className="text-center text-[0.95rem] text-white/40">
+          <p className="text-center text-[0.95rem] text-white/75">
             Enter your spend and conversions above to see your CPA against the{" "}
             {BENCHMARKS[vertical].label} benchmark.
           </p>
@@ -173,7 +173,7 @@ export default function CpaCalculator() {
                 >
                   {usd(result.cpa)}
                 </div>
-                <p className="mt-3 text-[11px] uppercase tracking-[0.18em] text-white/45">
+                <p className="mt-3 text-[11px] uppercase tracking-[0.18em] text-white/75">
                   Your CPA
                 </p>
               </div>
@@ -184,7 +184,7 @@ export default function CpaCalculator() {
                 >
                   {usd(result.benchmark)}
                 </div>
-                <p className="mt-3 text-[11px] uppercase tracking-[0.18em] text-white/45">
+                <p className="mt-3 text-[11px] uppercase tracking-[0.18em] text-white/75">
                   {BENCHMARKS[vertical].label} benchmark
                 </p>
               </div>
@@ -196,7 +196,7 @@ export default function CpaCalculator() {
                   {result.variancePct > 0 ? "+" : ""}
                   {result.variancePct.toFixed(0)}%
                 </div>
-                <p className="mt-3 text-[11px] uppercase tracking-[0.18em] text-white/45">
+                <p className="mt-3 text-[11px] uppercase tracking-[0.18em] text-white/75">
                   Variance vs benchmark
                 </p>
               </div>
@@ -212,7 +212,7 @@ export default function CpaCalculator() {
               <p className="text-[0.98rem] leading-relaxed text-white/60">{result.tier.msg}</p>
             </div>
 
-            <p className="mt-5 text-[11px] leading-relaxed text-white/30" style={{ fontFamily: mono }}>
+            <p className="mt-5 text-[11px] leading-relaxed text-white/75" style={{ fontFamily: mono }}>
               Benchmarks are illustrative aggregated averages and vary by channel, geography, and
               compliance constraints.
             </p>
